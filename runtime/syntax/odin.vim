@@ -4,13 +4,7 @@ vim9script
 # Language: Odin
 # Maintainer: Maxim Kim <habamax@gmail.com>
 # Website: https://github.com/habamax/vim-odin
-<<<<<<< HEAD
 # Last Change: 2026-02-02
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# Last Change: 2025-03-28
-=======
-# Last Change: 2025-12-06
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists("b:current_syntax")
   finish

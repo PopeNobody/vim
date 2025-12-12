@@ -264,7 +264,6 @@ get_yank_register(int regname, int writing)
     // When clipboard is not available, use register 0 instead of '+'
     else if (clip_plus.available && regname == '+')
     {
-<<<<<<< HEAD
 # ifdef FEAT_CLIPBOARD_PROVIDER
 	// We want to use the actual + register, since PLUS_REGISTER may be
 	// pointing to STAR_REGISTER.
@@ -284,29 +283,6 @@ get_yank_register(int regname, int writing)
     else if (regname == '+')
     {
 	i = REAL_PLUS_REGISTER;
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	i = PLUS_REGISTER;
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-	// We want to use the actual + register, since PLUS_REGISTER may be
-	// pointing to STAR_REGISTER.
-	if (clipmethod == CLIPMETHOD_PROVIDER)
-	    i = REAL_PLUS_REGISTER;
-	else
-#endif
-	    i = PLUS_REGISTER;
-	ret = TRUE;
-    }
-#elif defined(FEAT_CLIPBOARD_PROVIDER)
-    else if (regname == '*')
-    {
-	i = STAR_REGISTER;
-	ret = TRUE;
-    }
-    else if (regname == '+')
-    {
-	i = REAL_PLUS_REGISTER;
->>>>>>> 2ea917e02 (updated to match vim/master)
 	ret = TRUE;
     }
 #endif
@@ -1448,7 +1424,6 @@ op_yank(oparg_T *oap, int deleting, int mess)
 	    decl(&curbuf->b_op_end);
     }
 
-<<<<<<< HEAD
 #ifdef FEAT_CLIPBOARD_PROVIDER
     inc_clip_provider();
     if (curr == &y_regs[REAL_PLUS_REGISTER] || (!deleting && oap->regname == 0
@@ -1460,29 +1435,7 @@ op_yank(oparg_T *oap, int deleting, int mess)
     }
     if (curr == &y_regs[STAR_REGISTER] || (!deleting && oap->regname == 0
 		&& (clip_unnamed & CLIP_UNNAMED)))
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifdef FEAT_CLIPBOARD
-    // If we were yanking to the '*' register, send result to clipboard.
-    // If no register was specified, and "unnamed" in 'clipboard', make a copy
-    // to the '*' register.
-    if (clip_star.available
-	    && (curr == &(y_regs[STAR_REGISTER])
-		|| (!deleting && oap->regname == 0
-		   && ((clip_unnamed | clip_unnamed_saved) & CLIP_UNNAMED))))
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    inc_clip_provider();
-    if (curr == &y_regs[REAL_PLUS_REGISTER])
-	call_clip_provider_set('+');
-    else if (curr == &y_regs[STAR_REGISTER])
-	call_clip_provider_set('*');
-#endif
-
-#ifdef FEAT_CLIPBOARD
-    if (clipmethod != CLIPMETHOD_PROVIDER)
->>>>>>> 2ea917e02 (updated to match vim/master)
     {
-<<<<<<< HEAD
 	if (curr != &(y_regs[STAR_REGISTER]))
 	    copy_yank_reg(&(y_regs[STAR_REGISTER]));
 	call_clip_provider_set('*');
@@ -1499,51 +1452,6 @@ op_yank(oparg_T *oap, int deleting, int mess)
 		&& (curr == &(y_regs[STAR_REGISTER])
 		    || (!deleting && oap->regname == 0
 			&& ((clip_unnamed | clip_unnamed_saved) & CLIP_UNNAMED))))
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	if (curr != &(y_regs[STAR_REGISTER]))
-	    // Copy the text from register 0 to the clipboard register.
-	    copy_yank_reg(&(y_regs[STAR_REGISTER]));
-
-	clip_own_selection(&clip_star);
-	clip_gen_set_selection(&clip_star);
-# ifdef FEAT_X11
-	did_star = TRUE;
-# endif
-    }
-
-# ifdef FEAT_X11
-    // If we were yanking to the '+' register, send result to selection.
-    // Also copy to the '*' register, in case auto-select is off.  But not when
-    // 'clipboard' has "unnamedplus" and not "unnamed"; and not when
-    // deleting and both "unnamedplus" and "unnamed".
-    if (clip_plus.available
-	    && (curr == &(y_regs[PLUS_REGISTER])
-		|| (!deleting && oap->regname == 0
-		  && ((clip_unnamed | clip_unnamed_saved) &
-							  CLIP_UNNAMED_PLUS))))
-    {
-	if (curr != &(y_regs[PLUS_REGISTER]))
-	    // Copy the text from register 0 to the clipboard register.
-	    copy_yank_reg(&(y_regs[PLUS_REGISTER]));
-
-	clip_own_selection(&clip_plus);
-	clip_gen_set_selection(&clip_plus);
-	if (!clip_isautosel_star()
-		&& !clip_isautosel_plus()
-		&& !((clip_unnamed | clip_unnamed_saved) == CLIP_UNNAMED_PLUS)
-		&& !(deleting && (clip_unnamed | clip_unnamed_saved)
-					 == (CLIP_UNNAMED | CLIP_UNNAMED_PLUS))
-		&& !did_star
-		&& curr == &(y_regs[PLUS_REGISTER]))
-=======
-	// If we were yanking to the '*' register, send result to clipboard. If
-	// no register was specified, and "unnamed" in 'clipboard', make a copy
-	// to the '*' register.
-	if (clip_star.available
-		&& (curr == &(y_regs[STAR_REGISTER])
-		    || (!deleting && oap->regname == 0
-			&& ((clip_unnamed | clip_unnamed_saved) & CLIP_UNNAMED))))
->>>>>>> 2ea917e02 (updated to match vim/master)
 	{
 	    if (curr != &(y_regs[STAR_REGISTER]))
 		// Copy the text from register 0 to the clipboard register.
@@ -1696,20 +1604,9 @@ do_put(
     pos_T	orig_end = curbuf->b_op_end;
     unsigned int cur_ve_flags = get_ve_flags();
 
-<<<<<<< HEAD
 #ifdef HAVE_CLIPMETHOD
     adjust_clip_reg(&regname);
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifdef FEAT_CLIPBOARD
-    // Adjust register name for "unnamed" in 'clipboard'.
-    adjust_clip_reg(&regname);
-    (void)may_get_selection(regname);
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    call_clip_provider_request(regname);
->>>>>>> 2ea917e02 (updated to match vim/master)
 #endif
-<<<<<<< HEAD
 #ifdef FEAT_CLIPBOARD_PROVIDER
     call_clip_provider_request(regname);
 #endif
@@ -1719,18 +1616,6 @@ do_put(
 	(void)may_get_selection(regname);
 #endif
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_CLIPBOARD
-    if (clipmethod != CLIPMETHOD_PROVIDER)
-    {
-	// Adjust register name for "unnamed" in 'clipboard'.
-	adjust_clip_reg(&regname);
-	(void)may_get_selection(regname);
-    }
-#endif
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 
     curbuf->b_op_start = curwin->w_cursor;	// default for '[ mark
     curbuf->b_op_end = curwin->w_cursor;	// default for '] mark
@@ -2589,7 +2474,6 @@ ex_display(exarg_T *eap)
 		)
 	    continue;	    // did not ask for this register
 
-<<<<<<< HEAD
 #ifdef HAVE_CLIPMETHOD
 	adjust_clip_reg(&name);
 #endif
@@ -2602,27 +2486,6 @@ ex_display(exarg_T *eap)
 	    // When it's a clipboard register, fill it with the current contents
 	    // of the clipboard.
 	    (void)may_get_selection(name);
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifdef FEAT_CLIPBOARD
-	// Adjust register name for "unnamed" in 'clipboard'.
-	// When it's a clipboard register, fill it with the current contents
-	// of the clipboard.
-	adjust_clip_reg(&name);
-	(void)may_get_selection(name);
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-	call_clip_provider_request(name);
-#endif
-#ifdef FEAT_CLIPBOARD
-	if (clipmethod != CLIPMETHOD_PROVIDER)
-	{
-	    // Adjust register name for "unnamed" in 'clipboard'.
-	    // When it's a clipboard register, fill it with the current contents
-	    // of the clipboard.
-	    adjust_clip_reg(&name);
-	    (void)may_get_selection(name);
-	}
->>>>>>> 2ea917e02 (updated to match vim/master)
 #endif
 
 	if (i == -1)
@@ -2743,19 +2606,11 @@ ex_display(exarg_T *eap)
 	dis_msg(expr_line, FALSE);
     }
 #endif
-<<<<<<< HEAD
 
 #ifdef FEAT_CLIPBOARD_PROVIDER
     dec_clip_provider();
 #endif
     silence_w23_w24_msg--;
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    dec_clip_provider();
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 }
 
 /*
@@ -2828,7 +2683,6 @@ get_reg_type(int regname, long *reglen)
 	    return MCHAR;
     }
 
-<<<<<<< HEAD
 #ifdef FEAT_CLIPBOARD_PROVIDER
     call_clip_provider_request(regname);
 #endif
@@ -2836,19 +2690,6 @@ get_reg_type(int regname, long *reglen)
     if (clipmethod != CLIPMETHOD_PROVIDER)
 	regname = may_get_selection(regname);
 #endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifdef FEAT_CLIPBOARD
-    regname = may_get_selection(regname);
-# endif
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    call_clip_provider_request(regname);
-#endif
-# ifdef FEAT_CLIPBOARD
-    if (clipmethod != CLIPMETHOD_PROVIDER)
-	regname = may_get_selection(regname);
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
     if (regname != NUL && !valid_yank_reg(regname, FALSE))
 	return MAUTO;
@@ -2925,16 +2766,9 @@ get_reg_contents(int regname, int flags)
     if (regname != NUL && !valid_yank_reg(regname, FALSE))
 	return NULL;
 
-<<<<<<< HEAD
 # ifdef FEAT_CLIPBOARD_PROVIDER
     call_clip_provider_request(regname);
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    call_clip_provider_request(regname);
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 # ifdef FEAT_CLIPBOARD
     if (clipmethod != CLIPMETHOD_PROVIDER)
 	regname = may_get_selection(regname);
@@ -3102,18 +2936,10 @@ write_reg_contents_lst(
     str_to_reg(y_current, yank_type, (char_u *)strings, -1, block_len, TRUE);
 
     finish_write_reg(name, old_y_previous, old_y_current);
-<<<<<<< HEAD
 
 # ifdef FEAT_CLIPBOARD_PROVIDER
     call_clip_provider_set(name);
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    call_clip_provider_set(name);
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 }
 
     void
@@ -3188,18 +3014,10 @@ write_reg_contents_ex(
     str_to_reg(y_current, yank_type, str, len, block_len, FALSE);
 
     finish_write_reg(name, old_y_previous, old_y_current);
-<<<<<<< HEAD
 
 # ifdef FEAT_CLIPBOARD_PROVIDER
     call_clip_provider_set(name);
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    call_clip_provider_set(name);
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 }
 #endif	// FEAT_EVAL
 

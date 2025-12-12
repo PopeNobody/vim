@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *options.txt*	For Vim version 9.1.  Last change: 2026 Jan 30
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*options.txt*	For Vim version 9.1.  Last change: 2025 Jun 18
-=======
-*options.txt*	For Vim version 9.1.  Last change: 2025 Dec 11
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -1822,14 +1816,8 @@ A jump table for the options with a short description can be found at |Q_op|.
 						  for X-windows, "" otherwise)
 			global
 			{only in GUI versions or when the |+xterm_clipboard|
-<<<<<<< HEAD
 			or |+wayland_clipboard| features or
 			|+clipboard_provider| features are included}
-||||||| parent of 2ea917e02 (updated to match vim/master)
-			feature is included}
-=======
-			or |+wayland_clipboard| features are included}
->>>>>>> 2ea917e02 (updated to match vim/master)
 	This option is a list of comma-separated names.
 	Note: if one of the items is "exclude:", then you can't add an item
 	after that.  Therefore do not append an item with += but use ^= to
@@ -1861,27 +1849,12 @@ A jump table for the options with a short description can be found at |Q_op|.
 			register.  When "unnamed" is also included to the
 			option, yank operations (but not delete, change or
 			put) will additionally copy the text into register
-<<<<<<< HEAD
 			'*'.  If Wayland is being used and the compositor does
 			not support the primary selection then the regular
 			selection is used in its place.  Only available with
 			the |+X11| or |+wayland_clipboard| feature.
 			Availability can be checked with: >
 			if has('unnamedplus')
-||||||| parent of 2ea917e02 (updated to match vim/master)
-			'*'.
-			Only available with the |+X11| feature.
-			Availability can be checked with: >
-				if has('unnamedplus')
-=======
-			'*'.  If Wayland is being used and the compositor does
-			not support the primary selection then the regular
-			selection is used in its place.  Only available with
-			the |+X11| or
-			|+wayland_clipboard| feature.  Availability can be
-			checked with: >
-			if has('unnamedplus')
->>>>>>> 2ea917e02 (updated to match vim/master)
 <
 						*clipboard-autoselect*
 	autoselect	Works like the 'a' flag in 'guioptions': If present,
@@ -4561,35 +4534,19 @@ A jump table for the options with a short description can be found at |Q_op|.
 								*'go-c'*
 	  'c'	Use console dialogs instead of popup dialogs for simple
 		choices.
-<<<<<<< HEAD
 								*'go-C'*
 	  'C'	Use |hl-TitleBar| and |hl-TitleBarNC| if available.
 		Currently only works for MS-Windows GUI.
 		See |gui-w32-title-bar| for details.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-								*'go-C'*
-	  'C'	Use |hl-TitleBar| and |hl-TitleBarNC| if available.
-		Currently only works for MS-Window GUI.
-		See |gui-w32-title-bar| for details.
->>>>>>> 2ea917e02 (updated to match vim/master)
 								*'go-d'*
-<<<<<<< HEAD
 	  'd'	Use dark theme variant if available.  Currently only works for
 		MS-Windows and GTK+ GUI.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	  'd'	Use dark theme variant if available. Currently only works for
-		GTK+ GUI.
-=======
-	  'd'	Use dark theme variant if available.  Currently only works for
-		Win32 and GTK+ GUI.
->>>>>>> 2ea917e02 (updated to match vim/master)
 								*'go-e'*
 	  'e'	Add tab pages when indicated with 'showtabline'.
 		'guitablabel' can be used to change the text in the labels.
 		When 'e' is missing a non-GUI tab pages line may be used.
-		The GUI tabs are only supported on some systems, currently GTK,
-		Motif, Mac OS/X, Haiku, and MS-Windows.
+		The GUI tabs are only supported on some systems, currently
+		GTK, Motif, Mac OS/X, Haiku, and MS-Windows.
 								*'go-f'*
 	  'f'	Foreground: Don't use fork() to detach the GUI from the shell
 		where it was started.  Use this for programs that wait for the
@@ -6079,7 +6036,6 @@ A jump table for the options with a short description can be found at |Q_op|.
 	used.
 	Also see 'maxmem'.
 
-<<<<<<< HEAD
 						*'maxsearchcount'* *'msc'*
 'maxsearchcount' 'msc'	number	(default 99)
 			global
@@ -6090,18 +6046,6 @@ A jump table for the options with a short description can be found at |Q_op|.
 	The value must be between 1 and 9999.  See also the |searchcount()|
 	function.
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-						*'maxsearchcount'* *'msc'*
-'maxsearchcount' 'msc'	number	(default 99)
-			global
-	Maximum number of matches shown for the search count status |shm-S|
-	When the number of matches exceeds this value, Vim shows ">" instead
-	of the exact count to keep searching fast.
-	Note: larger values may impact performance.
-	The value must be between 1 and 9999.
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 						*'menuitems'* *'mis'*
 'menuitems' 'mis'	number	(default 25)
 			global
@@ -7923,16 +7867,9 @@ A jump table for the options with a short description can be found at |Q_op|.
 		is shown), the "search hit BOTTOM, continuing at TOP" and
 		"search hit TOP, continuing at BOTTOM" messages are only
 		indicated by a "W" (Mnemonic: Wrapped) letter before the
-<<<<<<< HEAD
 		search count statistics.  The maximum limit can be set with
 		the 'maxsearchcount' option, see also |searchcount()|
 		function.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-		search count statistics.
-=======
-		search count statistics.  The maximum limit can be set with
-		the 'maxsearchcount' option.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 	This gives you the opportunity to avoid that a change between buffers
 	requires you to hit <Enter>, but still gives as useful a message as
@@ -8813,16 +8750,8 @@ A jump table for the options with a short description can be found at |Q_op|.
 	This option cannot be set in a modeline when 'modelineexpr' is off.
 
 	You can use |g:actual_curtabpage| within a function assigned to
-<<<<<<< HEAD
 	tabpanel.  |g:actual_curtabpage| represents current tab's label number.
 	The option value can contain "\n" to force line breaks: >
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	tabpanel. |g:actual_curtabpage| represents current tab's label number.
-	The option value can contain line breaks: >
-=======
-	tabpanel.  |g:actual_curtabpage| represents current tab's label number.
-	The option value can contain line breaks: >
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 		set tabpanel=%!TabPanel()
 		function! TabPanel() abort
@@ -9959,8 +9888,9 @@ A jump table for the options with a short description can be found at |Q_op|.
 	to get a shorter or longer flash.
 
 	Note: Vim will limit the bell to once per half a second.  This avoids
-	having to wait for the flashing to finish when there are lots of bells,
-	e.g. on key repeat.  This also happens without 'visualbell' set.
+	having to wait for the flashing to finish when there are lots of
+	bells, e.g. on key repeat.  This also happens without 'visualbell'
+	set.
 
 	In the GUI, 't_vb' defaults to "<Esc>|f", which inverts the display
 	for 20 msec.  If you want to use a different time, use "<Esc>|40f",

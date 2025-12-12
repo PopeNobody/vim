@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *builtin.txt*	For Vim version 9.1.  Last change: 2026 Feb 2
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*builtin.txt*	For Vim version 9.1.  Last change: 2025 Jun 07
-=======
-*builtin.txt*	For Vim version 9.1.  Last change: 2025 Dec 11
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -8840,7 +8834,6 @@ readfile({fname} [, {type} [, {max}]])			*readfile()*
 <
 		Return type: list<string> or list<any>
 
-<<<<<<< HEAD
 
 redraw_listener_add({opts})				*redraw_listener_add()*
 		Add a listener that holds callback functions that will be
@@ -8884,10 +8877,6 @@ redraw_listener_remove({id})			*redraw_listener_remove()*
 		Return type: |Number|
 
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 reduce({object}, {func} [, {initial}])			*reduce()* *E998*
 		{func} is called for every item in {object}, which can be a
 		|String|, |List|, |Tuple| or a |Blob|.  {func} is called with

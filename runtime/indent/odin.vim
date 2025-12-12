@@ -4,13 +4,7 @@ vim9script
 # Language: Odin
 # Maintainer: Maxim Kim <habamax@gmail.com>
 # Website: https://github.com/habamax/vim-odin
-<<<<<<< HEAD
 # Last Change: 2026-02-02
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# Last Change: 2024-01-15
-=======
-# Last Change: 2025-10-15
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists("b:did_indent")
     finish

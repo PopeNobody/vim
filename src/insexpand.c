@@ -278,16 +278,8 @@ static void ins_compl_add_list(list_T *list);
 static void ins_compl_add_dict(dict_T *dict);
 static int get_userdefined_compl_info(colnr_T curs_col, callback_T *cb, int *startcol);
 static void get_cpt_func_completion_matches(callback_T *cb);
-<<<<<<< HEAD
 static callback_T *get_callback_if_cpt_func(char_u *p, int idx);
 #endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-static callback_T *get_callback_if_cpt_func(char_u *p);
-# endif
-=======
-static callback_T *get_callback_if_cpt_func(char_u *p, int idx);
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 static int setup_cpt_sources(void);
 static int is_cpt_func_refresh_always(void);
 static void cpt_sources_clear(void);
@@ -3393,7 +3385,6 @@ set_buflocal_ofu_callback(buf_T *buf UNUSED)
 }
 
 /*
-<<<<<<< HEAD
  * Free an array of 'complete' F{func} callbacks and set the pointer to NULL.
  */
     void
@@ -3512,127 +3503,6 @@ set_cpt_callbacks(optset_T *args)
 }
 
 /*
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
- * Free an array of 'complete' F{func} callbacks and set the pointer to NULL.
- */
-    void
-clear_cpt_callbacks(callback_T **callbacks, int count)
-{
-    if (callbacks == NULL || *callbacks == NULL)
-	return;
-
-    for (int i = 0; i < count; i++)
-	free_callback(&(*callbacks)[i]);
-
-    VIM_CLEAR(*callbacks);
-}
-
-/*
- * Copies a list of callback_T structs from src to *dest, clearing any existing
- * entries and allocating memory for the destination.
- */
-    static int
-copy_cpt_callbacks(callback_T **dest, int *dest_cnt, callback_T *src, int cnt)
-{
-    if (cnt == 0)
-	return OK;
-
-    clear_cpt_callbacks(dest, *dest_cnt);
-    *dest_cnt = 0;
-
-    *dest = ALLOC_CLEAR_MULT(callback_T, cnt);
-    if (*dest == NULL)
-	return FAIL;
-
-    *dest_cnt = cnt;
-
-    for (int i = 0; i < cnt; i++)
-	if (src[i].cb_name != NULL && *(src[i].cb_name) != NUL)
-	    copy_callback(&(*dest)[i], &src[i]);
-
-    return OK;
-}
-
-/*
- * Copy global 'complete' F{func} callbacks into the given buffer's local
- * callback array. Clears any existing buffer-local callbacks first.
- */
-    void
-set_buflocal_cpt_callbacks(buf_T *buf UNUSED)
-{
-#ifdef FEAT_EVAL
-    if (buf == NULL || cpt_cb_count == 0)
-	return;
-    (void)copy_cpt_callbacks(&buf->b_p_cpt_cb, &buf->b_p_cpt_count, cpt_cb,
-	    cpt_cb_count);
-#endif
-}
-
-/*
- * Parse 'complete' option and initialize F{func} callbacks.
- * Frees any existing callbacks and allocates new ones.
- * Only F{func} entries are processed; others are ignored.
- */
-    int
-set_cpt_callbacks(optset_T *args)
-{
-    char_u  buf[LSIZE];
-    char_u  *p;
-    int	    idx = 0;
-    int	    slen;
-    int	    count;
-    int	    local = (args->os_flags & OPT_LOCAL) != 0;
-
-    if (curbuf == NULL)
-	return FAIL;
-
-    clear_cpt_callbacks(&curbuf->b_p_cpt_cb, curbuf->b_p_cpt_count);
-    curbuf->b_p_cpt_count = 0;
-
-    count = get_cpt_sources_count();
-    if (count == 0)
-	return OK;
-
-    curbuf->b_p_cpt_cb = ALLOC_CLEAR_MULT(callback_T, count);
-    if (curbuf->b_p_cpt_cb == NULL)
-	return FAIL;
-    curbuf->b_p_cpt_count = count;
-
-    for (p = curbuf->b_p_cpt; *p != NUL; )
-    {
-	while (*p == ',' || *p == ' ')
-	    p++; // Skip delimiters
-
-	if (*p != NUL)
-	{
-	    slen = copy_option_part(&p, buf, LSIZE, ","); // Advance p
-	    if (slen > 0 && buf[0] == 'F' && buf[1] != NUL)
-	    {
-		char_u	*caret;
-		caret = vim_strchr(buf, '^');
-		if (caret != NULL)
-		    *caret = NUL;
-
-		if (option_set_callback_func(buf + 1, &curbuf->b_p_cpt_cb[idx])
-			!= OK)
-		    curbuf->b_p_cpt_cb[idx].cb_name = NULL;
-	    }
-	    idx++;
-	}
-    }
-
-    if (!local) // ':set' used instead of ':setlocal'
-	// Cache the callback array
-	if (copy_cpt_callbacks(&cpt_cb, &cpt_cb_count, curbuf->b_p_cpt_cb,
-		    curbuf->b_p_cpt_count) != OK)
-	    return FAIL;
-
-    return OK;
-}
-
-/*
->>>>>>> 2ea917e02 (updated to match vim/master)
  * Parse the 'thesaurusfunc' option value and set the callback function.
  * Invoked when the 'thesaurusfunc' option is set. The option value can be a
  * name of a function (string), or function(<name>) or funcref(<name>) or a
@@ -4160,7 +4030,6 @@ get_complete_info(list_T *what_list, dict_T *retdict)
 {
     int		ret = OK;
     listitem_T	*item;
-<<<<<<< HEAD
 # define CI_WHAT_MODE		    0x01
 # define CI_WHAT_PUM_VISIBLE	    0x02
 # define CI_WHAT_ITEMS		    0x04
@@ -4169,24 +4038,6 @@ get_complete_info(list_T *what_list, dict_T *retdict)
 # define CI_WHAT_MATCHES		    0x20
 # define CI_WHAT_PREINSERTED_TEXT    0x40
 # define CI_WHAT_ALL		    0xff
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#define CI_WHAT_MODE		0x01
-#define CI_WHAT_PUM_VISIBLE	0x02
-#define CI_WHAT_ITEMS		0x04
-#define CI_WHAT_SELECTED	0x08
-#define CI_WHAT_COMPLETED	0x10
-#define CI_WHAT_MATCHES		0x20
-#define CI_WHAT_ALL		0xff
-=======
-#define CI_WHAT_MODE		    0x01
-#define CI_WHAT_PUM_VISIBLE	    0x02
-#define CI_WHAT_ITEMS		    0x04
-#define CI_WHAT_SELECTED	    0x08
-#define CI_WHAT_COMPLETED	    0x10
-#define CI_WHAT_MATCHES		    0x20
-#define CI_WHAT_PREINSERTED_TEXT    0x40
-#define CI_WHAT_ALL		    0xff
->>>>>>> 2ea917e02 (updated to match vim/master)
     int		what_flag;
 
     if (what_list == NULL)

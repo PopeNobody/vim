@@ -13,16 +13,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Vim Ukrainian\n"
-<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2026-01-05 17:56+0200\n"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-23 18:03+0200\n"
-=======
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-25 19:14+0200\n"
->>>>>>> 2ea917e02 (updated to match vim/master)
 "PO-Revision-Date: 2023-12-24 17:01+0200\n"
 "Last-Translator: Анатолій Сахнік <sakhnik@gmail.com>\n"
 "Language-Team: Ukrainian\n"

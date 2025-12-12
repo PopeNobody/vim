@@ -128,13 +128,7 @@ check_changed(buf_T *buf, int flags)
 
 #if defined(FEAT_GUI_DIALOG) || defined(FEAT_CON_DIALOG)
 
-<<<<<<< HEAD
 # if defined(FEAT_BROWSE)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_BROWSE) || defined(PROTO)
-=======
-#if defined(FEAT_BROWSE)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * When wanting to write a file without a file name, ask the user for a name.
  */

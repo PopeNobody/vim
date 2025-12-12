@@ -187,7 +187,6 @@ while 1
   endif
 endwhile
 
-<<<<<<< HEAD
 " Check that the eventual continuation of 'msgstr' is well formed
 " final '""', '\n"', ' "' '/"' '."' '-"' are OK
 " Beware, it can give false positives if the message is split
@@ -246,67 +245,6 @@ while 1
   endif
 endwhile
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-" Check that the eventual continuation of 'msgstr' is well formed
-" final '""', '\n"', ' "' '/"' '."' '-"' are OK
-" Beware, it can give false positives if the message is split
-" in the middle of a word
-1
-keeppatterns /^"MIME-Version:
-while 1
-  let lnum = search('^msgid\>')
-  if lnum <= 0
-    break
-  endif
-  " "msgstr" goes from strlnum to end-1
-  let strlnum = search('^msgstr\>')
-  let end = search('^$')
-  if end <= 0
-    let end = line('$') + 1
-  endif
-  " only if there is a continuation line...
-  if end > strlnum + 1
-    let ilnum = strlnum
-    while ilnum < end - 1
-      let iltype = 0
-      if getline( ilnum ) =~ "^msgid_plural"
-        let iltype = 2
-      endif
-      if getline( ilnum ) =~ "^msgstr["
-        let iltype = 2
-      endif
-      if getline( ilnum ) =~ "\"\""
-        let iltype = 1
-      endif
-      if getline( ilnum ) =~ " \"$"
-        let iltype = 1
-      endif
-      if getline( ilnum ) =~ "-\"$"
-        let iltype = 1
-      endif
-      if getline( ilnum ) =~ "/\"$"
-        let iltype = 1
-      endif
-      if getline( ilnum ) =~ "\\.\"$"
-        let iltype = 1
-      endif
-      if getline( ilnum ) =~ "\\\\n\"$"
-        let iltype = 1
-      endif
-      if iltype == 0
-        echomsg 'Possibly incorrect final at line: ' . ilnum
-        " TODO: make this an error
-        " if error == 0
-        "   let error = ilnum
-        " endif
-      endif
-      let ilnum += 1
-    endwhile
-  endif
-endwhile
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 " Check that the file is well formed according to msgfmts understanding
 if executable("msgfmt")
   let filename = expand("%")

@@ -773,13 +773,7 @@ chartabsize(char_u *p, colnr_T col)
     RET_WIN_BUF_CHARTABSIZE(curwin, curbuf, p, col)
 }
 
-<<<<<<< HEAD
 #if defined(FEAT_LINEBREAK) || defined(FEAT_PROP_POPUP)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_LINEBREAK) || defined(PROTO)
-=======
-#if defined(FEAT_LINEBREAK)
->>>>>>> 2ea917e02 (updated to match vim/master)
     int
 win_chartabsize(win_T *wp, char_u *p, colnr_T col)
 {

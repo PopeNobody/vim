@@ -2203,13 +2203,7 @@ decr_quickfix_busy(void)
 # endif
 }
 
-<<<<<<< HEAD
 # if defined(EXITFREE)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(EXITFREE) || defined(PROTO)
-=======
-#if defined(EXITFREE)
->>>>>>> 2ea917e02 (updated to match vim/master)
     void
 check_quickfix_busy(void)
 {
@@ -7137,13 +7131,7 @@ unload_dummy_buffer(buf_T *buf, char_u *dirname_start)
     restore_start_dir(dirname_start);
 }
 
-<<<<<<< HEAD
 # if defined(FEAT_EVAL)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_EVAL) || defined(PROTO)
-=======
-#if defined(FEAT_EVAL)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Copy the specified quickfix entry items into a new dict and append the dict
  * to 'list'.  Returns OK on success.
@@ -8580,13 +8568,7 @@ ex_cbuffer(exarg_T *eap)
     decr_quickfix_busy();
 }
 
-<<<<<<< HEAD
 # if defined(FEAT_EVAL)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_EVAL) || defined(PROTO)
-=======
-#if defined(FEAT_EVAL)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Return the autocmd name for the :cexpr Ex commands.
  */

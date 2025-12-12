@@ -2745,7 +2745,6 @@ mainwin_realize(GtkWidget *widget UNUSED, gpointer data UNUSED)
 
     if (vim_strchr(p_go, GO_ICON) != NULL)
     {
-<<<<<<< HEAD
 	GtkIconTheme *icon_theme;
 
 	icon_theme = gtk_icon_theme_get_default();
@@ -2769,39 +2768,6 @@ mainwin_realize(GtkWidget *widget UNUSED, gpointer data UNUSED)
 	    g_list_foreach(icons, (GFunc)(void *)&g_object_unref, NULL);
 	    g_list_free(icons);
 	}
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	/*
-	 * Add an icon to the main window. For fun and convenience of the user.
-	 */
-	gtk_window_set_icon_name(GTK_WINDOW(gui.mainwin), "gvim");
-=======
-	GtkIconTheme *icon_theme;
-
-	icon_theme = gtk_icon_theme_get_default();
-
-	if (icon_theme && gtk_icon_theme_has_icon(icon_theme, "gvim"))
-	{
-	    gtk_window_set_icon_name(GTK_WINDOW(gui.mainwin), "gvim");
-	}
-	else
-	{
-	    /*
-	     * Add an icon to the main window. For fun and convenience of the user.
-	     */
-	    GList *icons = NULL;
-
-	    icons = g_list_prepend(icons, gdk_pixbuf_new_from_xpm_data((const char **)vim16x16));
-	    icons = g_list_prepend(icons, gdk_pixbuf_new_from_xpm_data((const char **)vim32x32));
-	    icons = g_list_prepend(icons, gdk_pixbuf_new_from_xpm_data((const char **)vim48x48));
-
-	    gtk_window_set_icon_list(GTK_WINDOW(gui.mainwin), icons);
-
-	    // TODO: is this type cast OK?
-	    g_list_foreach(icons, (GFunc)(void *)&g_object_unref, NULL);
-	    g_list_free(icons);
-	}
-	g_object_unref(icon_theme);
->>>>>>> 2ea917e02 (updated to match vim/master)
     }
 
 #if !defined(USE_GNOME_SESSION)

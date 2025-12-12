@@ -1106,7 +1106,6 @@ def Test_cindent_1()
   }
   }
 
-<<<<<<< HEAD
   void foo() {
   float a[5],
   b;
@@ -1133,14 +1132,6 @@ def Test_cindent_1()
   a();
   }
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-  void foo() {
-  float a[5],
-  b;
-  }
-
->>>>>>> 2ea917e02 (updated to match vim/master)
   /* end of AUTO */
   [CODE]
 
@@ -2118,7 +2109,6 @@ def Test_cindent_1()
   	}
   }
 
-<<<<<<< HEAD
   void foo() {
   	float a[5],
   		  b;
@@ -2145,14 +2135,6 @@ def Test_cindent_1()
   		a();
   }
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-  void foo() {
-  	float a[5],
-  		  b;
-  }
-
->>>>>>> 2ea917e02 (updated to match vim/master)
   /* end of AUTO */
 
   [CODE]

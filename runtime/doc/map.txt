@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *map.txt*	For Vim version 9.1.  Last change: 2026 Feb 04
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*map.txt*       For Vim version 9.1.  Last change: 2024 Oct 08
-=======
-*map.txt*	For Vim version 9.1.  Last change: 2025 Nov 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -1665,15 +1659,9 @@ completion can be enabled:
 	-complete=scriptnames	sourced script names
 	-complete=shellcmd	Shell command
 	-complete=shellcmdline	First is a shell command and subsequent ones
-<<<<<<< HEAD
 				are filenames.  The same behavior as |:!cmd|.
 				To get correct completion, |:command-nargs|
 				should be '*' or '+'
-||||||| parent of 2ea917e02 (updated to match vim/master)
-				are filenames. The same behavior as |:!cmd|
-=======
-				are filenames.  The same behavior as |:!cmd|
->>>>>>> 2ea917e02 (updated to match vim/master)
 	-complete=sign		|:sign| suboptions
 	-complete=syntax	syntax file names 'syntax'
 	-complete=syntime	|:syntime| suboptions

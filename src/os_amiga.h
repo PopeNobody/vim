@@ -165,13 +165,7 @@ typedef long off_t;
 
 #ifdef FEAT_VIMINFO
 # ifndef VIMINFO_FILE
-<<<<<<< HEAD
 #  define VIMINFO_FILE	"VIM:.viminfo"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#  define VIMINFO_FILE	"s:.viminfo"
-=======
-# define VIMINFO_FILE	"VIM:.viminfo"
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
 #endif
 

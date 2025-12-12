@@ -2,13 +2,7 @@
 " You can also use this as a start for your own set of menus.
 "
 " Maintainer:	The Vim Project <https://github.com/vim/vim>
-<<<<<<< HEAD
 " Last Change:	2026 Jan 19
-||||||| parent of 2ea917e02 (updated to match vim/master)
-" Last Change:	2025 Jun 04
-=======
-" Last Change:	2025 Aug 10
->>>>>>> 2ea917e02 (updated to match vim/master)
 " Former Maintainer:	Bram Moolenaar <Bram@vim.org>
 
 " Note that ":an" (short for ":anoremenu") is often used to make a menu work

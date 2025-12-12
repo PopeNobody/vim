@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *syntax.txt*	For Vim version 9.1.  Last change: 2026 Feb 08
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*syntax.txt*	For Vim version 9.1.  Last change: 2025 Jun 03
-=======
-*syntax.txt*	For Vim version 9.1.  Last change: 2025 Oct 14
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -492,25 +486,11 @@ specifying each command separately.
 
 				    *hl-TOhtmlProgress* *TOhtml-progress-color*
 When displayed, the progress bar will show colored boxes along the statusline
-<<<<<<< HEAD
 as the HTML conversion proceeds.  By default, the background color as the
 current "DiffDelete" highlight group is used.  If "DiffDelete" and
 "StatusLine" have the same background color, TOhtml will automatically adjust
 the color to differ.  If you do not like the automatically selected colors,
 you can define your own highlight colors for the progress bar.  Example: >
-||||||| parent of 2ea917e02 (updated to match vim/master)
-as the HTML conversion proceeds. By default, the background color as the
-current "DiffDelete" highlight group is used. If "DiffDelete" and "StatusLine"
-have the same background color, TOhtml will automatically adjust the color to
-differ. If you do not like the automatically selected colors, you can define
-your own highlight colors for the progress bar. Example: >
-=======
-as the HTML conversion proceeds.  By default, the background color as the
-current "DiffDelete" highlight group is used.  If "DiffDelete" and "StatusLine"
-have the same background color, TOhtml will automatically adjust the color to
-differ.  If you do not like the automatically selected colors, you can define
-your own highlight colors for the progress bar.  Example: >
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 	hi TOhtmlProgress guifg=#c0ffee ctermbg=7
 <
@@ -635,19 +615,9 @@ browsers; the <input> tags get pasted with the text.
 
 When "fallback" (default value), the same <input> elements are generated for
 older browsers, but newer browsers (detected by CSS feature query) hide the
-<<<<<<< HEAD
 <input> elements and instead use generated content in an ::before
 pseudoelement to display the uncopyable text.  This method should work with
 the largest number of browsers, both old and new.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-<input> elements and instead use generated content in an ::before pseudoelement
-to display the uncopyable text. This method should work with the largest
-number of browsers, both old and new.
-=======
-<input> elements and instead use generated content in an ::before pseudoelement
-to display the uncopyable text.  This method should work with the largest
-number of browsers, both old and new.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 When "none", the <input> elements are not generated at all.  Only the
 generated-content method is used.  This means that old browsers, notably
@@ -1147,7 +1117,6 @@ in the "after" directory in 'runtimepath'.  For Unix this would be
     syn sync fromstart
     set foldmethod=syntax
 
-<<<<<<< HEAD
 CANGJIE					*cangjie.vim* *ft-cangjie-syntax*
 
 This file provides syntax highlighting for the Cangjie programming language, a
@@ -1166,26 +1135,6 @@ All options to disable highlighting are: >
 	:let g:cangjie_string_color = 0
 	:let g:cangjie_type_color = 0
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-CANGJIE					*cangjie.vim* *ft-cangjie-syntax*
-
-This file provides syntax highlighting for the Cangjie programming language, a
-new-generation language oriented to full-scenario intelligence.
-
-All highlighting is enabled by default.  To disable highlighting for a
-specific group, set the corresponding variable to 0 in your |vimrc|.
-All options to disable highlighting are: >
-	:let g:cangjie_comment_color = 0
-	:let g:cangjie_identifier_color = 0
-	:let g:cangjie_keyword_color = 0
-	:let g:cangjie_macro_color = 0
-	:let g:cangjie_number_color = 0
-	:let g:cangjie_operator_color = 0
-	:let g:cangjie_string_color = 0
-	:let g:cangjie_type_color = 0
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 CH						*ch.vim* *ft-ch-syntax*
 
 C/C++ interpreter.  Ch has similar syntax highlighting to C and builds upon

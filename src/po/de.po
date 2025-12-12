@@ -10,16 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Vim\n"
-<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2026-01-06 12:15+0000\n"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-16 13:53+0200\n"
-=======
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-18 20:09+0200\n"
->>>>>>> 2ea917e02 (updated to match vim/master)
 "PO-Revision-Date: 2008-05-24 17:26+0200\n"
 "Last-Translator: Christian Brabandt <cb@256bit.org>\n"
 "Language-Team: German\n"
@@ -166,24 +158,12 @@ msgid "Top"
 msgstr "Anfang"
 
 #, c-format
-<<<<<<< HEAD
 msgid "%d%%"
 msgstr "%d%%"
 
 #, c-format
 msgid "%3s"
 msgstr "%3s"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-msgid "%2d%%"
-msgstr "%2d%%"
-=======
-msgid "%d%%"
-msgstr "%d%%"
-
-#, c-format
-msgid "%2s"
-msgstr "%2s"
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 #, c-format
 msgid " (%d of %d)"
@@ -1799,19 +1779,12 @@ msgstr "-display <display>\tStarte Vim <display>"
 msgid "-X\t\t\tDo not connect to X server"
 msgstr "-X\t\t\tStelle keine Verbindung zum X-server her"
 
-<<<<<<< HEAD
 msgid "-Y\t\t\tDo not connect to Wayland compositor"
 msgstr "-Y\t\t\tStelle keine Verbindung zum Wayland Compositor her"
 
 msgid "--clientserver <socket|x11> Backend for clientserver communication"
 msgstr "--clientserver <socket|x11> Backend für den Client-server"
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-msgid "-Y\t\t\tDo not connect to Wayland compositor"
-msgstr "-Y\t\t\tStelle keine Verbindung zum Wayland Compositor her"
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "--remote <files>\tEdit <files> in a Vim server if possible"
 msgstr ""
 "--remote <Dateien>\tEditiere <Dateien> in einem Vim-Server falls möglich"
@@ -2632,18 +2605,9 @@ msgstr ""
 "\n"
 "Vim: ein X11 Fehler trat auf\n"
 
-<<<<<<< HEAD
 #, c-format
 msgid "restoring X11 display %s"
 msgstr "Wiederherstellen des X11-Displays %s"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#, c-format
-msgid "restoring display %s"
-msgstr "Wiederherstellen des Displays %s"
-=======
-msgid "restoring X11 display %s"
-msgstr "Wiederherstellen des X11-Displays %s"
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "Testing the X display failed"
 msgstr "Test des X-Displays schlug fehl"
@@ -4022,7 +3986,6 @@ msgstr " FEHLGESCHLAGEN"
 msgid "Writing viminfo file \"%s\""
 msgstr "Schreiben der viminfo-Datei \"%s\""
 
-<<<<<<< HEAD
 msgid "wayland protocol error -> "
 msgstr "Wayland Protokoll Fehler -> "
 
@@ -4034,18 +3997,6 @@ msgid "failed restoring, lost connection to Wayland display"
 msgstr ""
 "Wiederherstellung fehlgeschlagen, Verbindung zur Wayland-Anzeige verloren"
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-msgid "wayland protocol error -> "
-msgstr "Wayland Protokoll Fehler -> "
-
-msgid "restoring Wayland display %s"
-msgstr "Wiederherstellen des Wayland Displays %s"
-
-msgid "failed restoring, lost connection to Wayland display"
-msgstr "Wiederherstellung fehlgeschlagen, Verbindung zur Wayland-Anzeige verloren"
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "Already only one window"
 msgstr "Bereits nur ein Fenster"
 
@@ -8013,17 +7964,9 @@ msgstr "E1115: \"assert_fails()\" viertes Argument muss eine Zahl sein"
 msgid "E1116: \"assert_fails()\" fifth argument must be a string"
 msgstr "E1116: \"assert_fails()\" fünftes Argument muss eine Zahl sein"
 
-<<<<<<< HEAD
 #, c-format
 msgid "E1117: Cannot use ! with nested %s"
 msgstr "E1117: Kann nicht ! innerhalb verschachtelter %s verwenden"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-msgid "E1117: Cannot use ! with nested :def"
-msgstr "E1117: Kann nicht ! innerhalb verschachtelter :def verwenden"
-=======
-msgid "E1117: Cannot use ! with nested %s"
-msgstr "E1117: Kann nicht ! innerhalb verschachtelter %s verwenden"
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "E1118: Cannot change locked list"
 msgstr "E1118: Kann gesperrte Liste nicht ändern"
@@ -9173,7 +9116,6 @@ msgstr "E1430: Nicht initialisierte Objekt-Variable '%s' referenziert"
 msgid ""
 "E1431: Abstract method \"%s\" in class \"%s\" cannot be accessed directly"
 msgstr ""
-<<<<<<< HEAD
 "E1431: Abstrakte Methode \"%s\" in Klasse \"%s\" kann nicht direkt "
 "aufgerufen werden"
 
@@ -9209,12 +9151,6 @@ msgstr "E1436: Interface kann nur innerhalbe eines Scripts verwendet werden"
 
 msgid "E1437: Can only compare Object with Object"
 msgstr "E1437: Kann ein Objekt nur mit einem Objekt vergleichen"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-"E1431: Abstrakte Methode \"%s\" in Klasse \"%s\" kann nicht direkt aufgerufen werden"
-=======
-"E1431: Abstrakte Methode \"%s\" in Klasse \"%s\" kann nicht direkt "
-"aufgerufen werden"
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 #, c-format
 msgid "E1500: Cannot mix positional and non-positional arguments: %s"
@@ -9401,7 +9337,6 @@ msgstr "E1546: Kann nicht zu einem zu schließenden Buffer wechseln"
 msgid "E1547: This version of Vim does support :redrawtabpanel"
 msgstr "E1547: Diese Version von Vim unterstützt nicht :redrawtabpanel"
 
-<<<<<<< HEAD
 msgid "E1548: Wayland connection is unavailable"
 msgstr "E1548: Wayland Verbindung nicht verfügbar"
 
@@ -9489,21 +9424,6 @@ msgstr "E1570: redraw_listener_add kann in einem Redraw-Listener Callback nicht 
 msgid "E1571: Must specify at least one callback for redraw_listener_add"
 msgstr "E1571: Es muss mindestens ein Callback für redraw_listener_add angegeben werden"
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-msgid "E1548: Wayland connection is unavailable"
-msgstr "E1548: Wayland Verbindung nicht verfügbar"
-
-msgid "E1549: Cannot have more than %d diff anchors"
-msgstr "E1549: Mehr als %d Diff-Anker sind nicht zulässig"
-
-msgid "E1550: Failed to find all diff anchors"
-msgstr "E1550: Nicht alle Diff-Anker konnten gefunden werden"
-
-msgid "E1551: Cannot open a popup window to a closing buffer"
-msgstr "E1551: Kann kein Popup Fenster für einen zu schließenden Buffer öffnen"
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "--No lines in buffer--"
 msgstr "--Keine Zeilen im Buffer--"
 
@@ -10112,24 +10032,11 @@ msgstr ""
 "füge \"uhex\" hinzu um nicht druckbare Zeichen als Hex-Wert anzuzeigen"
 
 msgid ""
-<<<<<<< HEAD
 "characters to use for the status line, folds, diffs,\n"
 "buffer text, filler lines and truncation in the completion menu"
 msgstr ""
 "zu verwendende Zeichen für die Statuszeile, Folds, Diffs, Buffertext, "
 "Füllzeilen und Truncation-Zeichen im Completion Menü"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-"characters to use for the status line, folds, diffs, buffer text, filler "
-"lines and truncation in the completion menu"
-msgstr "zu verwendende Zeichen für die Statuszeile, Folds, Diffs Buffertext, Füllzeilen"
-"und Truncation-Zeichen im Completion Menü"
-=======
-"characters to use for the status line, folds, diffs, buffer text, filler "
-"lines and truncation in the completion menu"
-msgstr ""
-"zu verwendende Zeichen für die Statuszeile, Folds, Diffs Buffertext, "
-"Füllzeilen und Truncation-Zeichen im Completion Menü"
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "number of lines used for the command-line"
 msgstr "Anzahl zu verwendender Zeilen für die Kommandozeile"
@@ -10642,7 +10549,6 @@ msgstr ""
 "\"unnamed\" nutzt das * Register wie das unbenannte Register\n"
 "\"autoselect\" ausgewählten Text automatisch in der Zwischenablage speichern"
 
-<<<<<<< HEAD
 msgid "Ordered list of possible methods for accessing the clipboard"
 msgstr "Sortierte Liste möglicher Methoden zum Zugriff auf die Zwischenablage"
 
@@ -10658,23 +10564,6 @@ msgstr ""
 "Aktiviere die Wayland-Fokus-Steal-Funktionalität, um auf die Zwischenablage "
 "zuzugreifen"
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-msgid "Ordered list of possible methods for accessing the clipboard"
-msgstr "Sortierte Liste möglicher Methoden zum Zugriff auf die Zwischenablage"
-
-msgid "Timeout to use when polling for data to read or write in wayland"
-msgstr "Timeout beim Zugriff auf Wayland"
-
-msgid "Wayland seat to use"
-msgstr "zu verwendender Wayland-Seat (Sitz)"
-
-msgid ""
-"Enable wayland focus stealing functionality in order to access the clipboard"
-msgstr ""
-"Aktiviere die Wayland-Fokus-Steal-Funktionalität, um auf die Zwischenablage zuzugreifen"
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "\"startsel\" and/or \"stopsel\"; what special keys can do"
 msgstr "\"startsel\" und/oder \"stopsel\"; was bestimmte Tasten machen"
 

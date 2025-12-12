@@ -147,7 +147,6 @@
 #define FEAT_IPV6
 #define FEAT_XTERM_SAVE
 
-<<<<<<< HEAD
 #define VIM_SIZEOF_INT  4
 #define VIM_SIZEOF_LONG 4
 
@@ -170,49 +169,8 @@
 # define LONG_LONG_MIN  (-2147483647-1)
 # define LONG_LONG_MAX  (2147483647)
 # define ULONG_LONG_MAX (4294967295U)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-// Hardware specific
-#if defined(__VAX) || defined(VAX)
-#undef  HAVE_GETTIMEOFDAY
-#undef  HAVE_USLEEP
-#undef  HAVE_STRCASECMP
-#undef  HAVE_STRINGS_H
-#undef  HAVE_SIGSETJMP
-#undef  HAVE_ISNAN
-#undef  HAVE_XOS_R_H
-#define HAVE_NO_LONG_LONG
-#define VIM_SIZEOF_INT  4
-#define VIM_SIZEOF_LONG 4
-#define LONG_LONG_MIN  (-2147483647-1)
-#define LONG_LONG_MAX  (2147483647)
-#define ULONG_LONG_MAX (4294967295U)
-=======
-#define VIM_SIZEOF_INT  4
-#define VIM_SIZEOF_LONG 4
-
-#if __USE_OFF64_T
-# define SIZEOF_OFF_T 8
-#else
-# define SIZEOF_OFF_T 4
-#endif
-
-// Hardware specific
-#if defined(__VAX) || defined(VAX)
-#undef  HAVE_GETTIMEOFDAY
-#undef  HAVE_USLEEP
-#undef  HAVE_STRCASECMP
-#undef  HAVE_STRINGS_H
-#undef  HAVE_SIGSETJMP
-#undef  HAVE_ISNAN
-#undef  HAVE_XOS_R_H
-#define HAVE_NO_LONG_LONG
-#define LONG_LONG_MIN  (-2147483647-1)
-#define LONG_LONG_MAX  (2147483647)
-#define ULONG_LONG_MAX (4294967295U)
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 #else // ALPHA, IA64, X86_64
-<<<<<<< HEAD
 # define HAVE_FSEEKO             /* Use off_t. */
 # define HAVE_GETTIMEOFDAY
 # define HAVE_USLEEP
@@ -224,35 +182,7 @@
 # define LONG_LONG_MIN  (-9223372036854775807-1)
 # define LONG_LONG_MAX  (9223372036854775807)
 # define ULONG_LONG_MAX (18446744073709551615U)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#define HAVE_GETTIMEOFDAY
-#define HAVE_USLEEP
-#define HAVE_STRCASECMP
-#define HAVE_STRINGS_H
-#define HAVE_SIGSETJMP
-#define HAVE_ISNAN
-#undef  HAVE_XOS_R_H
-#undef  HAVE_NO_LONG_LONG
-#define VIM_SIZEOF_INT  4
-#define VIM_SIZEOF_LONG 8
-#define LONG_LONG_MIN  (-9223372036854775807-1)
-#define LONG_LONG_MAX  (9223372036854775807)
-#define ULONG_LONG_MAX (18446744073709551615U)
-=======
-#define HAVE_FSEEKO             /* Use off_t. */
-#define HAVE_GETTIMEOFDAY
-#define HAVE_USLEEP
-#define HAVE_STRCASECMP
-#define HAVE_STRINGS_H
-#define HAVE_SIGSETJMP
-#undef  HAVE_XOS_R_H
-#undef  HAVE_NO_LONG_LONG
-#define LONG_LONG_MIN  (-9223372036854775807-1)
-#define LONG_LONG_MAX  (9223372036854775807)
-#define ULONG_LONG_MAX (18446744073709551615U)
->>>>>>> 2ea917e02 (updated to match vim/master)
 
-<<<<<<< HEAD
 # if defined(__DECC) && (__CRTL_VER >= 80500000) && (__STDC_VERSION__ >= 199901L) /* C99 */
 #  define HAVE_ISINF
 #  define HAVE_ISNAN
@@ -261,26 +191,6 @@
 # define HAVE_XOS_R_H
 
 #endif /* VAX [else] */
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(__x86_64) || defined(__x86_64__)
-#if !defined(X86_64)
-#define X86_64
-#endif
-#define HAVE_ISNAN
-#define HAVE_ISINF
-#define HAVE_XOS_R_H
-#endif
-#endif
-=======
-#if defined(__DECC) && (__CRTL_VER >= 80500000) && (__STDC_VERSION__ >= 199901L) /* C99 */
-#define HAVE_ISINF
-#define HAVE_ISNAN
-#endif
-
-#define HAVE_XOS_R_H
-
-#endif /* VAX [else] */
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 // Compiler specific
 #if defined(VAXC) || defined(__VAXC)
@@ -313,7 +223,6 @@
 
 // GUI support defines
 #if defined(FEAT_GUI_MOTIF) || defined(FEAT_GUI_GTK)
-<<<<<<< HEAD
 # define X_INCLUDE_GRP_H  // To use getgrgid
 # define XUSE_MTSAFE_API
 # define HAVE_X11
@@ -323,25 +232,4 @@
 # endif
 # define USE_FONTSET
 # undef  X_LOCALE
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#define X_INCLUDE_GRP_H		// To use getgrgid
-#define XUSE_MTSAFE_API
-#define HAVE_X11
-#define WANT_X11
-#ifdef  HAVE_XPM
-#define HAVE_X11_XPM_H
-#endif
-#define USE_FONTSET
-#undef  X_LOCALE
-=======
-#define X_INCLUDE_GRP_H  // To use getgrgid
-#define XUSE_MTSAFE_API
-#define HAVE_X11
-#define WANT_X11
-#ifdef  HAVE_XPM
-#define HAVE_X11_XPM_H
-#endif
-#define USE_FONTSET
-#undef  X_LOCALE
->>>>>>> 2ea917e02 (updated to match vim/master)
 #endif

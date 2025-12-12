@@ -409,19 +409,9 @@
 /* Define if you want to always define a server name at vim startup. */
 #undef FEAT_AUTOSERVERNAME
 
-<<<<<<< HEAD
 /* Define if you want to use sockets for clientserver communication. */
 #undef WANT_SOCKETSERVER
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-/* Define if you want to use sockets for clientserver communication. */
-#undef WANT_SOCKETSERVER
-
-/* Define if you want to use sockets for clientserver communication if it makes sense. */
-#undef MAYBE_SOCKETSERVER
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 /* Define if you want to include fontset support. */
 #undef FEAT_XFONTSET
 

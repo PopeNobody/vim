@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *version9.txt*	For Vim version 9.1.  Last change: 2026 Feb 08
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*version9.txt*  For Vim version 9.1.  Last change: 2025 Jun 16
-=======
-*version9.txt*	For Vim version 9.1.  Last change: 2025 Dec 11
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -41633,16 +41627,9 @@ Other new features ~
 ------------------
 - Support for Super key mappings in GTK using <D-Key>.
 
-<<<<<<< HEAD
 - The new optional packages |package-comment|, |package-nohlsearch|,
   |package-hlyank|, |help-TOC|, |package-helpcurwin| and |package-osc52| are
   included.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-Support for Wayland UI.
-=======
-- The new packages |package-comment|, |package-nohlsearch|, |package-hlyank| and
-  |help-TOC| are included.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 - An interactive tutor plugin has been included |vim-tutor-mode| and can be
   started via |:Tutor|.
@@ -41730,7 +41717,6 @@ Options: ~
 - 'rulerformat' now supports the |stl-%!| item
 - use 'smoothscroll' logic for CTRL-F / CTRL-B for pagewise scrolling
   and CTRL-D / CTRL-U for half-pagewise scrolling
-<<<<<<< HEAD
 - Setting 'nowrap' in a modeline could cause long lines to be hidden
   off-screen.  To make this visible, the listchars "extend" suboption is set
   to ">" by default, indicating text that extends beyond the window width.
@@ -41742,15 +41728,6 @@ Options: ~
   (see also the below platform specific change).
 - 'completepopup': Add more values to style popup windows.
 - 'fsync' is now a |global-local| option.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-- Setting 'nowrap' in a modeline could cause long lines to be hidden
-  off-screen.  To make this visible, the listchars "extend" suboption is set
-  to ">" by default, indicating text that extends beyond the window width.
-- 'guioptions': New value |'go-C'| to style the title/caption bar on Windows 11
-  (see also the below platform specific change).
-- 'completepopup': Add more values to style popup windows.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 Ex commands: ~
 - allow to specify a priority when defining a new sign |:sign-define|
@@ -41773,7 +41750,6 @@ Functions: ~
   not finished
 - Add the optional {opts} |Dict| argument to |getchar()| to control: cursor
   behaviour, return type and whether or not to simplify the returned key
-<<<<<<< HEAD
 - |chdir()| allows to optionally specify a scope argument
 - |matchfuzzy()| and |matchfuzzypos()| use an improved fuzzy matching
   algorithm (same as fzy).
@@ -41798,28 +41774,6 @@ Platform specific ~
 - MS-Windows: New value |'go-s'| to support fullscreen on MS-Windows GUI
 
 - macOS: increase default scheduler priority to TASK_DEFAULT_APPLICATION.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-- |chdir()| allows to optionally specify a scope argument
-- |matchfuzzy()| and |matchfuzzypos()| use an improved fuzzy matching
-  algorithm (same as fzy).
-- |sha256()| also accepts a |Blob| as argument.
-- |listener_add()| allows to register un-buffered listeners, so that changes
-  are handled as soon as they happen.
-
-Plugins~
-- |zip| plugin works with PowerShell Core.
-
-Platform specific ~
-- MS-Winodws: Paths like "\Windows" and "/Windows" are now considered to be
-  absolute paths (to the current drive) and no longer relative.
-- MS-Windows: The title bar follows the |hl-TitleBar| and |hl-TitleBarNC|
-  highlighting group |gui-w32-title-bar|.
-- MS-Windows: Vim no longer searches the current directory for
-  executables when running external commands; prefix a relative or absolute
-  path if you want the old behavior |$NoDefaultCurrentDirectoryInExePath|.
-- macOS: increase default scheduler priority to TASK_DEFAULT_APPLICATION.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 Others: ~
 - the regex engines match correctly case-insensitive multi-byte characters
@@ -41882,16 +41836,10 @@ Functions: ~
 |matchstrlist()|	all the matches of a pattern in a List of strings
 |ngettext()|		lookup single/plural message translation
 |popup_setbuf()|	switch to a different buffer in a popup
-<<<<<<< HEAD
 |preinserted()|		whether preinserted text has been inserted during
 			completion (see 'completeopt')
 |redraw_listener_add()|	add callbacks to listen for redraws
 |redraw_listener_remove()|  remove a redraw listener
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-|preinserted()|		whether preinserted text has been inserted during
-			completion (see 'completeopt')
->>>>>>> 2ea917e02 (updated to match vim/master)
 |str2blob()|		convert a List of strings into a blob
 |test_null_tuple()|	return a null tuple
 |tuple2list()|		turn a Tuple of items into a List
@@ -41940,13 +41888,8 @@ Ex-Commands: ~
 |:pbuffer|		Edit buffer [N] from the buffer list in the preview
 			window
 |:redrawtabpanel|	Force updating the 'tabpanel'.
-<<<<<<< HEAD
 |:uniq|			Deduplicate text in the current buffer.
 |:wlrestore|		reinitialize the wayland compositor connection
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-|:uniq|			Deduplicate text in the current buffer.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 Options: ~
 
@@ -41965,13 +41908,8 @@ Options: ~
 'lhistory'		Size of the location list stack |quickfix-stack|
 'maxsearchcount'	Set the maximum number for search-stat |shm-S|
 'messagesopt'		configure |:messages| and |hit-enter| prompt
-<<<<<<< HEAD
 'osctimeoutlen'		OSC terminator receive timeout
 'pumborder'		define popup border and decorations
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-'pumborder'		define popup border and decorations
->>>>>>> 2ea917e02 (updated to match vim/master)
 'pummaxwidth'		maximum width for the completion popup menu
 'showtabpanel'		When to show the |tabpanel|
 'tabclose'		Which tab page to focus after closing a tab page
@@ -41981,7 +41919,6 @@ Options: ~
 't_CF'			Support for alternate font highlighting terminal code
 't_xo'			Terminal uses XON/XOFF handshaking (e.g. vt420)
 'winfixbuf'		Keep buffer focused in a window
-<<<<<<< HEAD
 'wlseat'		Specify Wayland seat to use for the |wayland| feature
 'wlsteal'		Steal focus to access the |wayland| clipboard
 'wltimeoutlen'		Specify the connection timeout for the |wayland|
@@ -42010,37 +41947,6 @@ Configure Switches: ~
 --enable-wayland-focus-steal	Enable the |wayland-focus-steal| feature.
 --enable-socketserver		Enable the |socketserver-clientserver|
 				feature.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-'wlseat'		Specify Wayland seat to use for the |wayland| feature
-'wlsteal'		Steal focus to access the |wayland| clipboard
-'wltimeout'		Specify the connection timeout for the |wayland|
-			compositor
-
-Vim Variables: ~
-|v:clipmethod|		The current 'clipmethod'.
-|v:clipproviders|	A dictionary containing clipboard providers
-			configuration |clipboard-providers|.
-|v:stacktrace|		The most recent caught exception.
-|v:t_enumvalue|		Value of |enumvalue|.
-|v:t_enum|		Value of |enum| type.
-|v:t_tuple|		Value of |Tuple| type.
-|v:termda1|		The escape sequence returned for the primary device
-			attribute query (DA1).
-|v:termosc|		The most recent received OSC response.
-|v:vim_did_init|	Set once Vim finishes startup initialization.
-|v:wayland_display|	The name of the Wayland display Vim is connected to.
-
-Vim Arguments: ~
-|-Y|			Do not connect to the |wayland| compositor.
-|--clientserver|	Specify backend for clientserver functionality.
-
-Configure Switches: ~
---with-wayland			Enable the |wayland| feature.
---enable-wayland-focus-steal	Enable the |wayland-focus-steal| feature.
---enable-socketserver		Enable the |socketserver-clientserver|
-				feature.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 ==============================================================================
 INCOMPATIBLE CHANGES					*incompatible-9.2*

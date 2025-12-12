@@ -321,13 +321,7 @@ DoRegisterName(Display *dpy, char_u *name)
     return -2;
 }
 
-<<<<<<< HEAD
 # if defined(FEAT_GUI)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_GUI) || defined(PROTO)
-=======
-#if defined(FEAT_GUI)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Clean out new ID from registry and set it as comm win.
  * Change any registered window ID.

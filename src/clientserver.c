@@ -13,23 +13,12 @@
 
 #include "vim.h"
 
-<<<<<<< HEAD
 #if defined(FEAT_CLIENTSERVER)
 
 # ifdef FEAT_SOCKETSERVER
 #  include <sys/socket.h>
 #  include "sys/un.h"
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_CLIENTSERVER) || defined(PROTO)
-=======
-#if defined(FEAT_CLIENTSERVER)
-
-#ifdef FEAT_SOCKETSERVER
-# include <sys/socket.h>
-# include "sys/un.h"
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 static void cmdsrv_main(int *argc, char **argv, char_u *serverName_arg, char_u **serverStr);
 static char_u *serverMakeName(char_u *arg, char *cmd);
@@ -217,7 +206,6 @@ exec_on_server(mparm_T *parmp)
     serverInitMessaging();
 # endif
 
-<<<<<<< HEAD
 # ifdef FEAT_SOCKETSERVER
     // If servername is specified and we are using sockets, always init the
     // sockt server. We may need to receive replies back to us. If --serverlist
@@ -235,26 +223,6 @@ exec_on_server(mparm_T *parmp)
     }
 # endif
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_SOCKETSERVER
-    // If servername is specified and we are using sockets, always init the
-    // sockt server. We may need to receive replies back to us. If --serverlist
-    // is passed, the socket server will be uninitialized before listing
-    // sockets then initialized after. This is so we don't add our own socket
-    // in the list. This does not happen in serverlist().
-    if ((parmp->serverArg || parmp->serverName_arg != NULL) &&
-	    clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-    {
-	parmp->servername = serverMakeName(parmp->serverName_arg,
-		parmp->argv[0]);
-	if (socket_server_init(parmp->servername) == OK)
-	    TIME_MSG("initialize socket server");
-	made_name = TRUE;
-    }
-#endif
-
->>>>>>> 2ea917e02 (updated to match vim/master)
     /*
      * When a command server argument was found, execute it.  This may
      * exit Vim when it was successful.  Otherwise it's executed further
@@ -332,20 +300,10 @@ prepare_server(mparm_T *parmp)
 #  endif
 	vim_free(parmp->servername);
     }
-<<<<<<< HEAD
 #  ifdef FEAT_X11
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_X11
->>>>>>> 2ea917e02 (updated to match vim/master)
     else
 	serverDelayedStartName = parmp->servername;
-<<<<<<< HEAD
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
 
     /*
@@ -385,19 +343,10 @@ cmdsrv_main(
 # define ARGTYPE_SEND		3
     int		silent = FALSE;
     int		tabs = FALSE;
-<<<<<<< HEAD
 # ifdef FEAT_SOCKETSERVER
     char_u	*receiver;
 # endif
 # ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifndef FEAT_X11
-=======
-#ifdef FEAT_SOCKETSERVER
-    char_u	*receiver;
-#endif
-# ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
     HWND	srv;
 # elif defined(FEAT_X11)
     Window	srv;
@@ -482,7 +431,6 @@ cmdsrv_main(
 		}
 		Argc = i;
 	    }
-<<<<<<< HEAD
 
 # ifdef FEAT_SOCKETSERVER
 	    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
@@ -492,20 +440,6 @@ cmdsrv_main(
 # endif
 # ifdef FEAT_X11
 	    if (clientserver_method == CLIENTSERVER_METHOD_X11)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifdef FEAT_X11
-	    if (xterm_dpy == NULL)
-=======
-
-#ifdef FEAT_SOCKETSERVER
-	    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-		ret = socket_server_send(
-			sname, *serverStr, NULL, &receiver,
-			0, -1, silent);
-#endif
-#ifdef FEAT_X11
-	    if (clientserver_method == CLIENTSERVER_METHOD_X11)
->>>>>>> 2ea917e02 (updated to match vim/master)
 	    {
 		if (xterm_dpy == NULL)
 		{
@@ -516,18 +450,8 @@ cmdsrv_main(
 		    ret = serverSendToVim(xterm_dpy, sname, *serverStr,
 			    NULL, &srv, 0, 0, 0, silent);
 	    }
-<<<<<<< HEAD
 # endif
 # ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	    else
-		ret = serverSendToVim(xterm_dpy, sname, *serverStr,
-						  NULL, &srv, 0, 0, 0, silent);
-# else
-=======
-#endif
-#ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
 	    // Win32 always works?
 	    ret = serverSendToVim(sname, *serverStr, NULL, &srv, 0, 0, silent);
 # endif
@@ -593,7 +517,6 @@ cmdsrv_main(
 		    if (p == NULL)
 			break;
 # else
-<<<<<<< HEAD
 #  ifdef FEAT_SOCKETSERVER
 		    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET
 			    && socket_server_read_reply(receiver, &p, -1) == FAIL)
@@ -605,21 +528,6 @@ cmdsrv_main(
 			    break;
 #  endif
 		    if (p == NULL)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-		    if (serverReadReply(xterm_dpy, srv, &p, TRUE, -1) < 0)
-=======
-#  ifdef FEAT_SOCKETSERVER
-		    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET
-			    && socket_server_read_reply(receiver, &p, -1) == FAIL)
-			    break;
-#  endif
-#  ifdef FEAT_X11
-		    if (clientserver_method == CLIENTSERVER_METHOD_X11
-			    && serverReadReply(xterm_dpy, srv, &p, TRUE, -1) < 0)
-			    break;
-#   endif
-		    if (p == NULL)
->>>>>>> 2ea917e02 (updated to match vim/master)
 			break;
 # endif
 		    j = atoi((char *)p);
@@ -740,16 +648,9 @@ expr_fail:
 
     if (didone)
     {
-<<<<<<< HEAD
 # ifdef FEAT_SOCKETSERVER
 	socket_server_uninit();
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_SOCKETSERVER
-	socket_server_uninit();
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	display_errors();	// display any collected messages
 	exit(exiterr);	// Mission accomplished - get out
     }
@@ -903,7 +804,6 @@ serverMakeName(char_u *arg, char *cmd)
     char_u *p;
 
     if (arg != NULL && *arg != NUL)
-<<<<<<< HEAD
     {
 # ifdef FEAT_SOCKETSERVER
 	// If we are using a socket server, we want to preserve the original
@@ -919,33 +819,9 @@ serverMakeName(char_u *arg, char *cmd)
 	else
 	    p = vim_strsave_up(arg);
 # else
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-    {
-#ifdef FEAT_SOCKETSERVER
-	// If we are using a socket server, we want to preserve the original
-	// name if it is a path, else uppercase it if its just a generic name.
-	if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-	{
-	    if (arg[0] == '/' || STRNCMP(arg, "./", 2) == 0 ||
-		    STRNCMP(arg, "../", 3) == 0)
-		p = vim_strsave(arg);
-	    else
-		p = vim_strsave_up(arg);
-	}
-	else
-	    p = vim_strsave_up(arg);
-#else
->>>>>>> 2ea917e02 (updated to match vim/master)
 	p = vim_strsave_up(arg);
-<<<<<<< HEAD
 # endif
     }
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#endif
-    }
->>>>>>> 2ea917e02 (updated to match vim/master)
     else
     {
 	p = vim_strsave_up(gettail((char_u *)cmd));
@@ -998,25 +874,12 @@ remote_common(typval_T *argvars, typval_T *rettv, int expr)
 # ifdef MSWIN
     HWND	w;
 # else
-<<<<<<< HEAD
 #  ifdef FEAT_X11
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_X11
->>>>>>> 2ea917e02 (updated to match vim/master)
     Window	w;
-<<<<<<< HEAD
 #  endif
 #  ifdef FEAT_SOCKETSERVER
     char_u	*client = NULL;
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#endif
-#ifdef FEAT_SOCKETSERVER
-    char_u	*client = NULL;
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
 
     if (check_restricted() || check_secure())
@@ -1037,7 +900,6 @@ remote_common(typval_T *argvars, typval_T *rettv, int expr)
 # ifdef MSWIN
     if (serverSendToVim(server_name, keys, &r, &w, expr, timeout, TRUE) < 0)
 # else
-<<<<<<< HEAD
 #  ifdef FEAT_SOCKETSERVER
     if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
 	if (socket_server_send(server_name, keys, &r, &client, expr,
@@ -1050,59 +912,21 @@ remote_common(typval_T *argvars, typval_T *rettv, int expr)
 		    0, TRUE) < 0)
 	    goto fail;
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-    if (serverSendToVim(X_DISPLAY, server_name, keys, &r, &w, expr, timeout,
-								  0, TRUE) < 0)
-=======
-#ifdef FEAT_SOCKETSERVER
-    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-	if (socket_server_send(server_name, keys, &r, &client, expr,
-		    timeout * 1000, TRUE) < 0)
-	    goto fail;
-#endif
-#ifdef FEAT_X11
-    if (clientserver_method == CLIENTSERVER_METHOD_X11)
-	if (serverSendToVim(X_DISPLAY, server_name, keys, &r, &w, expr, timeout,
-		    0, TRUE) < 0)
-	    goto fail;
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
-<<<<<<< HEAD
 # if !defined(MSWIN)
     if (FALSE)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#if !defined(MSWIN)
-    if (FALSE)
->>>>>>> 2ea917e02 (updated to match vim/master)
     {
-<<<<<<< HEAD
 fail:
 # else
     {
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-fail:
-#else
-    {
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	if (r != NULL)
 	{
 	    emsg((char *)r);	// sending worked but evaluation failed
 	    vim_free(r);
-<<<<<<< HEAD
 # ifdef FEAT_SOCKETSERVER
 	    vim_free(client);
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_SOCKETSERVER
-	    vim_free(client);
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	}
 	else
 	    semsg(_(e_unable_to_send_to_str), server_name);
@@ -1114,40 +938,20 @@ fail:
     if (argvars[2].v_type != VAR_UNKNOWN)
     {
 	dictitem_T	v;
-<<<<<<< HEAD
 # if defined(FEAT_SOCKETSERVER)
 	struct sockaddr_un addr;
 	char_u		str[sizeof(addr.sun_path)];
 # else
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#if defined(FEAT_SOCKETSERVER)
-	struct sockaddr_un addr;
-	char_u		str[sizeof(addr.sun_path)];
-#else
->>>>>>> 2ea917e02 (updated to match vim/master)
 	char_u		str[30];
-<<<<<<< HEAD
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	char_u		*idvar;
 
 	idvar = tv_get_string_chk(&argvars[2]);
 	if (idvar != NULL && *idvar != NUL)
 	{
-<<<<<<< HEAD
 	    str[0] = NUL;
 # ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-	    str[0] = NUL;
-#ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
 	    sprintf((char *)str, PRINTF_HEX_LONG_U, (long_u)w);
-<<<<<<< HEAD
 # else
 #  ifdef FEAT_X11
 	    if (clientserver_method == CLIENTSERVER_METHOD_X11)
@@ -1159,36 +963,15 @@ fail:
 			"%s", client);
 #  endif
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#else
-#ifdef FEAT_X11
-	    if (clientserver_method == CLIENTSERVER_METHOD_X11)
-		sprintf((char *)str, PRINTF_HEX_LONG_U, (long_u)w);
-#endif
-#ifdef FEAT_SOCKETSERVER
-	    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-		vim_snprintf((char *)str, sizeof(addr.sun_path),
-			"%s", client);
-#endif
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	    v.di_tv.v_type = VAR_STRING;
 	    v.di_tv.vval.v_string = vim_strsave(str);
 	    set_var(idvar, &v.di_tv, FALSE);
 	    vim_free(v.di_tv.vval.v_string);
 	}
     }
-<<<<<<< HEAD
 # ifdef FEAT_SOCKETSERVER
     vim_free(client);
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_SOCKETSERVER
-    vim_free(client);
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 }
 #endif
 
@@ -1278,7 +1061,6 @@ f_remote_peek(typval_T *argvars UNUSED, typval_T *rettv)
 	s = serverGetReply((HWND)n, FALSE, FALSE, FALSE, 0);
 	rettv->vval.v_number = (s != NULL);
     }
-<<<<<<< HEAD
 #  else
 #   ifdef FEAT_SOCKETSERVER
     if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
@@ -1289,40 +1071,12 @@ f_remote_peek(typval_T *argvars UNUSED, typval_T *rettv)
     {
 	if (check_connection() == FAIL)
 	    return;
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# else
-    if (check_connection() == FAIL)
-	return;
-=======
-# else
-#  ifdef FEAT_SOCKETSERVER
-    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-	rettv->vval.v_number = socket_server_peek_reply(serverid, &s);
-#  endif
-#  ifdef FEAT_X11
-    if (clientserver_method == CLIENTSERVER_METHOD_X11)
-    {
-	if (check_connection() == FAIL)
-	    return;
->>>>>>> 2ea917e02 (updated to match vim/master)
 
-<<<<<<< HEAD
 	rettv->vval.v_number = serverPeekReply(X_DISPLAY,
 		serverStrToWin(serverid), &s);
     }
 #   endif
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-    rettv->vval.v_number = serverPeekReply(X_DISPLAY,
-						serverStrToWin(serverid), &s);
-# endif
-=======
-	rettv->vval.v_number = serverPeekReply(X_DISPLAY,
-		serverStrToWin(serverid), &s);
-    }
-#  endif
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
     if (argvars[1].v_type != VAR_UNKNOWN && rettv->vval.v_number > 0)
     {
@@ -1371,7 +1125,6 @@ f_remote_read(typval_T *argvars UNUSED, typval_T *rettv)
 	    r = serverGetReply((HWND)n, FALSE, TRUE, TRUE, timeout);
 	if (r == NULL)
 	    emsg(_(e_unable_to_read_server_reply));
-<<<<<<< HEAD
 #  else
 #   ifdef FEAT_SOCKETSERVER
 	if (clientserver_method == CLIENTSERVER_METHOD_SOCKET &&
@@ -1386,23 +1139,6 @@ f_remote_read(typval_T *argvars UNUSED, typval_T *rettv)
 	    emsg(_(e_unable_to_read_server_reply));
 #   endif
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-# else
-#  ifdef FEAT_SOCKETSERVER
-	if (clientserver_method == CLIENTSERVER_METHOD_SOCKET &&
-		socket_server_read_reply(serverid, &r, timeout * 1000) == FAIL)
-	    emsg(_(e_unable_to_read_server_reply));
-#  endif
-#  ifdef FEAT_X11
-	if (clientserver_method == CLIENTSERVER_METHOD_X11 &&
-		(check_connection() == FAIL
-		|| serverReadReply(X_DISPLAY, serverStrToWin(serverid),
-						       &r, FALSE, timeout) < 0))
-	    emsg(_(e_unable_to_read_server_reply));
-#  endif
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
     }
 # endif
     rettv->v_type = VAR_STRING;
@@ -1446,18 +1182,8 @@ f_remote_startserver(typval_T *argvars UNUSED, typval_T *rettv UNUSED)
     }
 
     char_u *server = tv_get_string_chk(&argvars[0]);
-<<<<<<< HEAD
 #  ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifdef FEAT_X11
-    if (check_connection() == OK)
-	serverRegisterName(X_DISPLAY, server);
-# else
-=======
-# ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
     serverSetName(server);
-<<<<<<< HEAD
 #  else
 #   ifdef FEAT_SOCKETSERVER
     if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
@@ -1469,21 +1195,6 @@ f_remote_startserver(typval_T *argvars UNUSED, typval_T *rettv UNUSED)
 	serverRegisterName(X_DISPLAY, server);
 #   endif
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# endif
-=======
-# else
-# ifdef FEAT_SOCKETSERVER
-    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-	socket_server_init(server);
-# endif
-# ifdef FEAT_X11
-    if (clientserver_method == CLIENTSERVER_METHOD_X11 &&
-	    check_connection() == OK)
-	serverRegisterName(X_DISPLAY, server);
-# endif
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 # else
     emsg(_(e_clientserver_feature_not_available));
@@ -1512,26 +1223,12 @@ f_server2client(typval_T *argvars UNUSED, typval_T *rettv)
     if (server == NULL || reply == NULL)
 	return;
 
-<<<<<<< HEAD
 #  ifdef FEAT_SOCKETSERVER
     if (clientserver_method == CLIENTSERVER_METHOD_SOCKET &&
 	    socket_server_send_reply(server, reply) == FAIL)
 	goto fail;
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifdef FEAT_X11
-    if (check_connection() == FAIL)
-	return;
-# endif
-=======
-#ifdef FEAT_SOCKETSERVER
-    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET &&
-	    socket_server_send_reply(server, reply) == FAIL)
-	goto fail;
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
-<<<<<<< HEAD
 #  ifdef FEAT_X11
     if (clientserver_method == CLIENTSERVER_METHOD_X11 &&
 	    check_connection() == FAIL)
@@ -1541,42 +1238,15 @@ f_server2client(typval_T *argvars UNUSED, typval_T *rettv)
 	    serverSendReply(server, reply) < 0)
 #  endif
 #  ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_X11
-    if (clientserver_method == CLIENTSERVER_METHOD_X11 &&
-	    check_connection() == FAIL)
-	return;
-
-    if (clientserver_method == CLIENTSERVER_METHOD_X11 &&
-	    serverSendReply(server, reply) < 0)
-#endif
-#ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
     if (serverSendReply(server, reply) < 0)
-<<<<<<< HEAD
 #  endif
 #  if defined(FEAT_SOCKETSERVER) && !defined(FEAT_X11) && !defined(MSWIN)
     if (FALSE)
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#endif
-#if defined(FEAT_SOCKETSERVER) && !defined(FEAT_X11) && !defined(MSWIN)
-    if (FALSE)
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
     {
-<<<<<<< HEAD
 #  ifdef FEAT_SOCKETSERVER
 fail:
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_SOCKETSERVER
-fail:
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 	emsg(_(e_unable_to_send_to_client));
 	return;
     }
@@ -1594,7 +1264,6 @@ f_serverlist(typval_T *argvars UNUSED, typval_T *rettv)
 # ifdef FEAT_CLIENTSERVER
 #  ifdef MSWIN
     r = serverGetVimNames();
-<<<<<<< HEAD
 #  else
 #   ifdef FEAT_SOCKETSERVER
     if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
@@ -1603,30 +1272,12 @@ f_serverlist(typval_T *argvars UNUSED, typval_T *rettv)
 #   ifdef FEAT_X11
     if (clientserver_method == CLIENTSERVER_METHOD_X11)
     {
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# else
-=======
-# else
-#  ifdef FEAT_SOCKETSERVER
-    if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-	r = socket_server_list_sockets();
-#  endif
-#  ifdef FEAT_X11
-    if (clientserver_method == CLIENTSERVER_METHOD_X11)
-    {
->>>>>>> 2ea917e02 (updated to match vim/master)
     make_connection();
     if (X_DISPLAY != NULL)
 	r = serverGetVimNames(X_DISPLAY);
-<<<<<<< HEAD
     }
 #   endif
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-    }
-#  endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
     rettv->v_type = VAR_STRING;
     rettv->vval.v_string = r;

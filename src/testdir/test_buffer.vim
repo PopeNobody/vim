@@ -676,7 +676,6 @@ func Test_closed_buffer_still_in_window()
   %bw!
 endfunc
 
-<<<<<<< HEAD
 " Cursor position should be restored when switching to a buffer previously
 " viewed in a window, regardless of whether it's visible in another one.
 func Test_switch_to_previously_viewed_buffer()
@@ -914,65 +913,4 @@ func Test_split_window_in_BufLeave_from_switching_buffer()
   bwipe! Xb
 endfunc
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-" Cursor position should be restored when switching to a buffer previously
-" viewed in a window, regardless of whether it's visible in another one.
-func Test_switch_to_previously_viewed_buffer()
-  set nostartofline
-  new Xviewbuf
-  call setline(1, range(1, 200))
-  let oldwin = win_getid()
-  vsplit
-
-  call cursor(100, 3)
-  call assert_equal('100', getline('.'))
-  edit Xotherbuf
-  buffer Xviewbuf
-  call assert_equal([0, 100, 3, 0], getpos('.'))
-  call assert_equal('100', getline('.'))
-
-  edit Xotherbuf
-  wincmd p
-  normal! gg10dd
-  wincmd p
-  buffer Xviewbuf
-  call assert_equal([0, 90, 3, 0], getpos('.'))
-  call assert_equal('100', getline('.'))
-
-  edit Xotherbuf
-  wincmd p
-  normal! ggP
-  wincmd p
-  buffer Xviewbuf
-  call assert_equal([0, 100, 3, 0], getpos('.'))
-  call assert_equal('100', getline('.'))
-
-  edit Xotherbuf
-  wincmd p
-  normal! 96gg10ddgg
-  wincmd p
-  buffer Xviewbuf
-  " The original cursor line was deleted, so cursor is restored to the start
-  " of the line before the deleted range.
-  call assert_equal([0, 95, 1, 0], getpos('.'))
-  call assert_equal('95', getline('.'))
-
-  normal! u
-  exe win_id2win(oldwin) .. 'close'
-  setlocal bufhidden=hide
-
-  call cursor(200, 3)
-  call assert_equal('200', getline('.'))
-  edit Xotherbuf
-  buffer Xviewbuf
-  call assert_equal([0, 200, 3, 0], getpos('.'))
-  call assert_equal('200', getline('.'))
-
-  bwipe! Xotherbuf
-  bwipe! Xviewbuf
-  set startofline&
-endfunc
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 " vim: shiftwidth=2 sts=2 expandtab

@@ -9079,7 +9079,6 @@ if test "$enable_autoservername" = "yes"; then
 
 fi
 
-<<<<<<< HEAD
 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking --enable-socketserver argument" >&5
 printf %s "checking --enable-socketserver argument... " >&6; }
 # Check whether --enable-socketserver was given.
@@ -9110,43 +9109,6 @@ elif test "$enable_socketserver" = "no"; then
 printf "%s\n" "no" >&6; }
 fi
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking --enable-socketserver argument" >&5
-printf %s "checking --enable-socketserver argument... " >&6; }
-# Check whether --enable-socketserver was given.
-if test ${enable_socketserver+y}
-then :
-  enableval=$enable_socketserver; enable_socketserver=$enableval
-else case e in #(
-  e) if test "x$features" = xtiny
-then :
-  enable_socketserver=no_auto
-			 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: cannot use socketserver with tiny features" >&5
-printf "%s\n" "cannot use socketserver with tiny features" >&6; }
-else case e in #(
-  e) enable_socketserver=auto ;;
-esac
-fi ;;
-esac
-fi
-
-if test "$enable_socketserver" = "yes"; then
-  printf "%s\n" "#define WANT_SOCKETSERVER 1" >>confdefs.h
-
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: yes" >&5
-printf "%s\n" "yes" >&6; }
-elif test "$enable_socketserver" = "auto"; then
-  printf "%s\n" "#define MAYBE_SOCKETSERVER 1" >>confdefs.h
-
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: auto" >&5
-printf "%s\n" "auto" >&6; }
-elif test "$enable_socketserver" = "no"; then
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
-printf "%s\n" "no" >&6; }
-fi
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking --enable-multibyte argument" >&5
 printf %s "checking --enable-multibyte argument... " >&6; }
 # Check whether --enable-multibyte was given.

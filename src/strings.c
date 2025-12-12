@@ -1265,19 +1265,10 @@ string_from_blob(blob_T *blob, long *start_idx)
 	ga_append(&str_ga, byte);
     }
 
-<<<<<<< HEAD
     if (str_ga.ga_data != NULL)
 	ret_str = vim_strnsave(str_ga.ga_data, str_ga.ga_len);
     else
 	ret_str = vim_strsave((char_u *)"");
-||||||| parent of 2ea917e02 (updated to match vim/master)
-    ga_append(&str_ga, NUL);
-
-    char_u *ret_str = vim_strsave(str_ga.ga_data);
-=======
-    if (str_ga.ga_data != NULL)
-	ret_str = vim_strnsave(str_ga.ga_data, str_ga.ga_len);
->>>>>>> 2ea917e02 (updated to match vim/master)
     *start_idx = idx;
 
     ga_clear(&str_ga);

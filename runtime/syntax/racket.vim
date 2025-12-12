@@ -4,13 +4,7 @@
 " Previous Maintainer:  Will Langstroth <will@langstroth.com>
 " URL:                  https://github.com/benknoble/vim-racket
 " Description:          Contains all of the keywords in #lang racket
-<<<<<<< HEAD
 " Last Change:          2026 Jan 07
-||||||| parent of 2ea917e02 (updated to match vim/master)
-" Last Change:          2024 Apr 14
-=======
-" Last Change:          2025 Aug 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 " Initializing:
 if exists("b:current_syntax")

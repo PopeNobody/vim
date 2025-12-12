@@ -10077,16 +10077,10 @@ eval_vars(
 
 #ifdef FEAT_CLIENTSERVER
 	case SPEC_CLIENT:	// Source of last submitted input
-<<<<<<< HEAD
 # ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
 		sprintf((char *)strbuf, PRINTF_HEX_LONG_U,
 							(long_u)clientWindow);
 		result = strbuf;
-<<<<<<< HEAD
 # else
 #  ifdef FEAT_SOCKETSERVER
 		if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
@@ -10106,28 +10100,6 @@ eval_vars(
 		}
 #  endif
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#else
-# ifdef FEAT_SOCKETSERVER
-		if (clientserver_method == CLIENTSERVER_METHOD_SOCKET)
-		{
-		    if (client_socket == NULL)
-			result = (char_u *)"";
-		    else
-			result = client_socket;
-		}
-# endif
-# ifdef FEAT_X11
-		if (clientserver_method == CLIENTSERVER_METHOD_X11)
-		{
-		    sprintf((char *)strbuf, PRINTF_HEX_LONG_U,
-							(long_u)clientWindow);
-		    result = strbuf;
-		}
-# endif
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 		break;
 #endif
 	}
@@ -10461,16 +10433,9 @@ ex_folddo(exarg_T *eap)
 # ifdef FEAT_CLIPBOARD
     start_global_changes();
 # endif
-<<<<<<< HEAD
 # ifdef FEAT_CLIPBOARD_PROVIDER
     inc_clip_provider();
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    inc_clip_provider();
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
     // First set the marks for all lines closed/open.
     for (lnum = eap->line1; lnum <= eap->line2; ++lnum)
@@ -10483,16 +10448,9 @@ ex_folddo(exarg_T *eap)
 # ifdef FEAT_CLIPBOARD
     end_global_changes();
 # endif
-<<<<<<< HEAD
 # ifdef FEAT_CLIPBOARD_PROVIDER
     dec_clip_provider();
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_CLIPBOARD_PROVIDER
-    dec_clip_provider();
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 }
 #endif
 

@@ -1738,13 +1738,7 @@ find_file_in_path(
 	    file_to_find, search_ctx);
 }
 
-<<<<<<< HEAD
 #if defined(EXITFREE)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if defined(EXITFREE) || defined(PROTO)
-=======
-# if defined(EXITFREE)
->>>>>>> 2ea917e02 (updated to match vim/master)
     void
 free_findfile(void)
 {

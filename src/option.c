@@ -2217,18 +2217,12 @@ do_set_option_bool(
 	// For 'autoread' -1 means to use global value.
 	if ((int *)varp == &curbuf->b_p_ar && opt_flags == OPT_LOCAL)
 	    value = -1;
-<<<<<<< HEAD
 	else if ((int *)varp == &curbuf->b_p_ac && opt_flags == OPT_LOCAL)
 	    value = -1;
 #ifdef HAVE_FSYNC
 	else if ((int *)varp == &curbuf->b_p_fs && opt_flags == OPT_LOCAL)
 	    value = -1;
 #endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-	else if ((int *)varp == &curbuf->b_p_ac && opt_flags == OPT_LOCAL)
-	    value = -1;
->>>>>>> 2ea917e02 (updated to match vim/master)
 	else
 	    value = *(int *)get_varp_scope(&(options[opt_idx]), OPT_GLOBAL);
     }
@@ -3111,30 +3105,10 @@ insecure_flag(win_T *wp, int opt_idx, int opt_flags)
     if (opt_flags & OPT_LOCAL)
 	switch ((int)options[opt_idx].indir)
 	{
-<<<<<<< HEAD
 	    case PV_WRAP:	return &wp->w_p_wrap_flags;
 # ifdef FEAT_STL_OPT
 	    case PV_STL:	return &wp->w_p_stl_flags;
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifdef FEAT_STL_OPT
-	    case PV_STL:	return &curwin->w_p_stl_flags;
-#endif
-#ifdef FEAT_EVAL
-# ifdef FEAT_FOLDING
-	    case PV_FDE:	return &curwin->w_p_fde_flags;
-	    case PV_FDT:	return &curwin->w_p_fdt_flags;
-=======
-	    case PV_WRAP:	return &wp->w_p_wrap_flags;
-#ifdef FEAT_STL_OPT
-	    case PV_STL:	return &wp->w_p_stl_flags;
-#endif
-#ifdef FEAT_EVAL
-# ifdef FEAT_FOLDING
-	    case PV_FDE:	return &wp->w_p_fde_flags;
-	    case PV_FDT:	return &wp->w_p_fdt_flags;
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
-<<<<<<< HEAD
 # ifdef FEAT_EVAL
 #  ifdef FEAT_FOLDING
 	    case PV_FDE:	return &wp->w_p_fde_flags;
@@ -3148,15 +3122,7 @@ insecure_flag(win_T *wp, int opt_idx, int opt_flags)
 #  ifdef FEAT_FIND_ID
 	    case PV_INEX:	return &wp->w_buffer->b_p_inex_flags;
 #  endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifdef FEAT_BEVAL
-	    case PV_BEXPR:	return &curbuf->b_p_bexpr_flags;
-=======
-# ifdef FEAT_BEVAL
-	    case PV_BEXPR:	return &wp->w_buffer->b_p_bexpr_flags;
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
-<<<<<<< HEAD
 	}
     else
 	// For global value of window-local options, use flags in w_allbuf_opt.
@@ -3166,28 +3132,7 @@ insecure_flag(win_T *wp, int opt_idx, int opt_flags)
 # if defined(FEAT_EVAL) && defined(FEAT_FOLDING)
 	    case PV_FDE:	return &wp->w_allbuf_opt.wo_fde_flags;
 	    case PV_FDT:	return &wp->w_allbuf_opt.wo_fdt_flags;
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	    case PV_INDE:	return &curbuf->b_p_inde_flags;
-	    case PV_FEX:	return &curbuf->b_p_fex_flags;
-# ifdef FEAT_FIND_ID
-	    case PV_INEX:	return &curbuf->b_p_inex_flags;
-=======
-	    case PV_INDE:	return &wp->w_buffer->b_p_inde_flags;
-	    case PV_FEX:	return &wp->w_buffer->b_p_fex_flags;
-# ifdef FEAT_FIND_ID
-	    case PV_INEX:	return &wp->w_buffer->b_p_inex_flags;
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
-	}
-    else
-	// For global value of window-local options, use flags in w_allbuf_opt.
-	switch ((int)options[opt_idx].indir)
-	{
-	    case PV_WRAP:	return &wp->w_allbuf_opt.wo_wrap_flags;
-#if defined(FEAT_EVAL) && defined(FEAT_FOLDING)
-	    case PV_FDE:	return &wp->w_allbuf_opt.wo_fde_flags;
-	    case PV_FDT:	return &wp->w_allbuf_opt.wo_fdt_flags;
-#endif
 	}
 
     // Nothing special, return global flags field.

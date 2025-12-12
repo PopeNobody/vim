@@ -39,22 +39,9 @@ int clip_reset_wayland(void);
 char *choose_clipmethod(void);
 void ex_clipreset(exarg_T *eap);
 void adjust_clip_reg(int *rp);
-<<<<<<< HEAD
 char *did_set_clipboard(optset_T *args);
 void call_clip_provider_request(int reg);
 void call_clip_provider_set(int reg);
 void inc_clip_provider(void);
 void dec_clip_provider(void);
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-int clip_init_wayland(void);
-void clip_uninit_wayland(void);
-int clip_reset_wayland(void);
-char *choose_clipmethod(void);
-void ex_clipreset(exarg_T *eap);
-void call_clip_provider_request(int reg);
-void call_clip_provider_set(int reg);
-void inc_clip_provider(void);
-void dec_clip_provider(void);
->>>>>>> 2ea917e02 (updated to match vim/master)
 /* vim: set ft=c : */

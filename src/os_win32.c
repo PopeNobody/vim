@@ -5533,20 +5533,11 @@ mch_call_shell(
 	    }
 	}
     }
-<<<<<<< HEAD
     // do not execute anything from the current directory by setting the
     // environment variable $NoDefaultCurrentDirectoryInExePath
     oldval = vim_getenv((char_u *)"NoDefaultCurrentDirectoryInExePath",
 	    &must_free);
     vim_setenv((char_u *)"NoDefaultCurrentDirectoryInExePath", (char_u *)"1");
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-    // do not execute anything from the current directory by setting the
-    // environemnt variable $NoDefaultCurrentDirectoryInExePath
-    oldval = vim_getenv((char_u *)"NoDefaultCurrentDirectoryInExePath",
-	    &must_free);
-    vim_setenv((char_u *)"NoDefaultCurrentDirectoryInExePath", (char_u *)"1");
->>>>>>> 2ea917e02 (updated to match vim/master)
 
     out_flush();
 

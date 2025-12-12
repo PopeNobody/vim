@@ -17,16 +17,8 @@
 #else
 // based on Alpha's gen64def.h; the file is absent on VAX
 typedef struct _generic_64 {
-<<<<<<< HEAD
 # pragma __nomember_alignment
     __union  {				     // You can treat me as...
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#   pragma __nomember_alignment
-    __union  {				// You can treat me as...
-=======
-#   pragma __nomember_alignment
-    __union  {				     // You can treat me as...
->>>>>>> 2ea917e02 (updated to match vim/master)
 	// long long is not available on VAXen
 	// unsigned __int64 gen64$q_quadword; ...a single 64-bit value, or
 
@@ -924,7 +916,6 @@ RealWaitForChar(
 	}
     }
 }
-<<<<<<< HEAD
 
 #if !defined( __VAX) && (__CRTL_VER >= 70301000)
 
@@ -1052,133 +1043,3 @@ int dmy_lib$initialize = (int) LIB$INITIALIZE;
 # pragma standard
 
 #endif // !defined( __VAX) && (__CRTL_VER >= 70301000)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-
-#if !defined( __VAX) && (__CRTL_VER >= 70301000)
-
-#include <stdio.h>
-#include <unixlib.h>
-
-// Structure to hold a DECC$* feature name and its desired value
-
-typedef struct
-   {
-   char *name;
-   int value;
-   } decc_feat_t;
-
-int vms_init_done = -1;
-
-decc_feat_t decc_feat_array[] = {
-
-   // Preserve command-line case with SET PROCESS/PARSE_STYLE=EXTENDED
- { "DECC$ARGV_PARSE_STYLE", 1 },
-
-   // Preserve case for file names on ODS5 disks
- { "DECC$EFS_CASE_PRESERVE", 1 },
-
-   // Enable multiple dots (and most characters) in ODS5 file names,
-   // while preserving VMS-ness of ";version"
- { "DECC$EFS_CHARSET", 1 },
-
-   // List terminator
- { (char *)NULL, 0 } };
-
-
-/* LIB$INITIALIZE initialization.
- *
- * On sufficiently recent non-VAX systems, set a collection of C RTL
- * features without using the DECC$* logical name method.
- *
- * Note: Old VAX VMS versions may suffer from a linker complaint like
- * this:
- *
- * %LINK-W-MULPSC, conflicting attributes for psect LIB$INITIALIZE
- * in module LIB$INITIALIZE file SYS$COMMON:[SYSLIB]STARLET.OLB;1
- *
- * Using a LINK options file which includes a line like this one should
- * stop this complaint:
- *
- * PSECT_ATTR=LIB$INITIALIZE,NOPIC
- */
-
-/* vms_init()
- *
- * Uses LIB$INITIALIZE to set a collection of C RTL features without
- * requiring the user to define the corresponding logical names.
- *
- * LIB$INITIALIZE initialization function
- */
-
-static void
-vms_init(void)
-{
-    // Set the global flag to indicate that LIB$INITIALIZE worked
-
-    vms_init_done = 1;
-
-    int feat_index;
-    int feat_value;
-    int feat_value_max;
-    int feat_value_min;
-    int i;
-    int sts;
-
-    // Loop through all items in the decc_feat_array[]
-    for (i = 0; decc_feat_array[i].name != NULL; i++)
-    {
-	// Get the feature index
-	feat_index = decc$feature_get_index(decc_feat_array[i].name);
-	if (feat_index >= 0)
-	{
-	    // Valid item.  Collect its properties
-	    feat_value = decc$feature_get_value(feat_index, 1);
-	    feat_value_min = decc$feature_get_value(feat_index, 2);
-	    feat_value_max = decc$feature_get_value(feat_index, 3);
-
-	    if ((decc_feat_array[i].value >= feat_value_min) && (decc_feat_array[i].value <= feat_value_max))
-		// Valid value.  Set it if necessary
-		if (feat_value != decc_feat_array[i].value)
-		    sts = decc$feature_set_value(feat_index, 1, decc_feat_array[i].value);
-	    else
-		// Invalid DECC feature value
-		printf("INVALID DECC FEATURE VALUE, %d: %d <= %s <= %d.\n",
-			feat_value, feat_value_min, decc_feat_array[i].name, feat_value_max);
-	}
-	else
-	    // Invalid DECC feature name
-	    printf("UNKNOWN DECC FEATURE: %s.\n", decc_feat_array[i].name);
-    }
-}
-
-
-/* Get "vms_init()" into a valid, loaded LIB$INITIALIZE PSECT. */
-
-#pragma nostandard
-
-/* Establish the LIB$INITIALIZE PSECTs, with proper alignment and
- * other attributes.  Note that "nopic" is significant only on VAX.
- */
-#pragma extern_model save
-
-#pragma extern_model strict_refdef "LIB$INITIALIZE" 2, nopic, nowrt
-void (*const x_vms_init)() = vms_init;
-
-#pragma extern_model strict_refdef "LIB$INITIALIZ" 2, nopic, nowrt
-const int spare[ 8] = { 0 };
-
-#pragma extern_model restore
-
-// Fake reference to ensure loading the LIB$INITIALIZE PSECT
-
-#pragma extern_model save
-int LIB$INITIALIZE(void);
-#pragma extern_model strict_refdef
-int dmy_lib$initialize = (int) LIB$INITIALIZE;
-#pragma extern_model restore
-
-#pragma standard
-
-#endif // !defined( __VAX) && (__CRTL_VER >= 70301000)
->>>>>>> 2ea917e02 (updated to match vim/master)

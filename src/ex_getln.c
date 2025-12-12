@@ -1871,22 +1871,12 @@ getcmdline_int(
 				// that occurs while typing a command should
 				// cause the command not to be executed.
 
-<<<<<<< HEAD
 	if (ex_normal_busy == 0 && stuff_empty() && typebuf.tb_len == 0)
 	    // There is no pending input from sources other than user input, so
 	    // Vim is going to wait for the user to type a key.  Consider the
 	    // command line typed even if next key will trigger a mapping.
 	    some_key_typed = TRUE;
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-	if (stuff_empty() && typebuf.tb_len == 0)
-	    // There is no pending input from sources other than user input, so
-	    // Vim is going to wait for the user to type a key.  Consider the
-	    // command line typed even if next key will trigger a mapping.
-	    some_key_typed = TRUE;
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 	// Trigger SafeState if nothing is pending.
 	may_trigger_safestate(xpc.xp_numfiles <= 0);
 
@@ -2003,15 +1993,8 @@ getcmdline_int(
 	    c = wildmenu_translate_key(&ccline, c, &xpc, did_wild_list);
 
 	int key_is_wc = (c == p_wc && KeyTyped) || c == p_wcm;
-<<<<<<< HEAD
 	if ((cmdline_pum_active() || wild_menu_showing || did_wild_list)
 		&& !key_is_wc && xpc.xp_numfiles > 0)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	if ((cmdline_pum_active() || did_wild_list) && !key_is_wc)
-=======
-	if ((cmdline_pum_active() || wild_menu_showing || did_wild_list)
-		&& !key_is_wc)
->>>>>>> 2ea917e02 (updated to match vim/master)
 	{
 	    // Ctrl-Y: Accept the current selection and close the popup menu.
 	    // Ctrl-E: cancel the cmdline popup menu and return the original
@@ -3373,14 +3356,7 @@ cmdline_overstrike(void)
     return ccline.overstrike;
 }
 
-<<<<<<< HEAD
 #if defined(MCH_CURSOR_SHAPE) || defined(FEAT_GUI) || defined(FEAT_MOUSESHAPE)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if defined(MCH_CURSOR_SHAPE) || defined(FEAT_GUI) \
-	 || defined(FEAT_MOUSESHAPE) || defined(PROTO)
-=======
-# if defined(MCH_CURSOR_SHAPE) || defined(FEAT_GUI) || defined(FEAT_MOUSESHAPE)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Return TRUE if the cursor is at the end of the cmdline.
  */

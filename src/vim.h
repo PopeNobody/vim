@@ -40,7 +40,6 @@
 #  error configure did not run properly.  Check auto/config.log.
 # endif
 
-<<<<<<< HEAD
 /*
  * NeXTSTEP / OPENSTEP support deprecation
  *
@@ -57,25 +56,6 @@
 #  error "NeXTSTEP / OPENSTEP support has been deprecated."
 # endif
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-/*
- * NeXTSTEP / OPENSTEP support deprecation
- *
- * NeXT hardware was discontinued in 1993, and the last OPENSTEP release
- * (4.2) shipped in 1996–1997. No known users remain today.
- *
- * To simplify maintenance, NeXT support is formally deprecated. If you hit
- * this error, please report it to the Vim maintainers.
- *
- * This guard will be removed once the remaining NeXT-specific code paths
- * are deleted in a future release.
- */
-#if defined(NeXT) || defined(__NeXT__)
-# error "NeXTSTEP / OPENSTEP support has been deprecated."
-#endif
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 # if (defined(__linux__) && !defined(__ANDROID__)) || defined(__CYGWIN__) || defined(__GNU__)
 // Needed for strptime().  Needs to be done early, since header files can
 // include other header files and end up including time.h, where these symbols
@@ -2051,27 +2031,11 @@ typedef enum {
  * bits elsewhere.  That causes memory corruption.  Define time_T and use it
  * for global variables to avoid that.
  */
-<<<<<<< HEAD
 #ifdef MSWIN
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifdef PROTO
-typedef long  time_T;
-#else
-# ifdef MSWIN
-=======
-# ifdef MSWIN
->>>>>>> 2ea917e02 (updated to match vim/master)
 typedef __time64_t  time_T;
 #else
 typedef time_t	    time_T;
-<<<<<<< HEAD
 #endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# endif
-#endif
-=======
-# endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 #ifdef _WIN64
 typedef __int64 sock_T;

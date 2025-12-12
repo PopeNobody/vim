@@ -1,16 +1,7 @@
-<<<<<<< HEAD
 *usr_41.txt*	For Vim version 9.1.  Last change: 2025 Dec 13
 
 
 		     VIM USER MANUAL	by Bram Moolenaar
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*usr_41.txt*	For Vim version 9.1.  Last change: 2025 Apr 27
-=======
-*usr_41.txt*	For Vim version 9.1.  Last change: 2025 Nov 27
-
-
-		     VIM USER MANUAL	by Bram Moolenaar
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 			      Write a Vim script

@@ -12,22 +12,10 @@ A pull request has the advantage that it will trigger the Continuous
 Integration tests, you will be warned of problems (you can ignore the coverage
 warning, it's noisy).
 
-<<<<<<< HEAD
 Please always add a test, if possible. All new functionality should be tested
 and bug fixes should be tested for regressions: the test should fail before the
 fix and pass after the fix. Look through recent patches for examples and find
 help with ":help testing". The tests are located under "src/testdir".
-||||||| parent of 2ea917e02 (updated to match vim/master)
-Please consider adding a test.  All new functionality should be tested and bug
-fixes should be tested for regressions: the test should fail before the fix and
-pass after the fix.  Look through recent patches for examples and find help
-with ":help testing".  The tests are located under "src/testdir".
-=======
-Please consider adding a test. All new functionality should be tested and bug
-fixes should be tested for regressions: the test should fail before the fix and
-pass after the fix. Look through recent patches for examples and find help
-with ":help testing". The tests are located under "src/testdir".
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 Contributions will be distributed with Vim under the Vim license. Providing a
 change to be included implies that you agree with this and your contribution
@@ -179,12 +167,6 @@ mailing list. For other questions please use the [Vi Stack Exchange][8] website,
 [13]: https://github.com/vim/vim/blob/master/runtime/doc/filetype.txt
 [14]: https://github.com/vim/vim/blob/master/runtime/doc/syntax.txt
 [15]: https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin
-<<<<<<< HEAD
 [16]: https://github.com/vim/vim/blob/master/runtime/doc/helphelp.txt
 [17]: https://github.com/vim/vim/issues
 [18]: https://github.com/vim/vim/blob/master/src/testdir/test_codestyle.vim
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-[16]: https://github.com/vim/vim/blob/master/runtime/doc/helphelp.txt
-[17]: https://github.com/vim/vim/issues
->>>>>>> 2ea917e02 (updated to match vim/master)

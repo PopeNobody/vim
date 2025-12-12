@@ -417,7 +417,6 @@ static int (WINAPI *pGetSystemMetricsForDpi)(int, UINT) = NULL;
 static DPI_AWARENESS_CONTEXT (WINAPI *pSetThreadDpiAwarenessContext)(DPI_AWARENESS_CONTEXT dpiContext) = NULL;
 static DPI_AWARENESS (WINAPI *pGetAwarenessFromDpiAwarenessContext)(DPI_AWARENESS_CONTEXT) = NULL;
 
-<<<<<<< HEAD
 static HINSTANCE hLibDwm = NULL;
 static HRESULT (WINAPI *pDwmSetWindowAttribute)(HWND, DWORD, LPCVOID, DWORD);
 static void dyn_dwm_load(void);
@@ -432,21 +431,6 @@ static void (WINAPI *pFlushMenuThemes)(void) = NULL;
 static void dyn_uxtheme_load(void);
 #endif
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-static HINSTANCE hLibDwm = NULL;
-static HRESULT (WINAPI *pDwmSetWindowAttribute)(HWND, DWORD, LPCVOID, DWORD);
-static void dyn_dwm_load(void);
-
-#ifdef FEAT_GUI_DARKTHEME
-
-static HINSTANCE hUxThemeLib = NULL;
-static DWORD (WINAPI *pSetPreferredAppMode)(DWORD) = NULL;
-static void (WINAPI *pFlushMenuThemes)(void) = NULL;
-static void dyn_uxtheme_load(void);
-#endif
-
->>>>>>> 2ea917e02 (updated to match vim/master)
     static int WINAPI
 stubGetSystemMetricsForDpi(int nIndex, UINT dpi UNUSED)
 {
@@ -3146,7 +3130,6 @@ gui_mch_set_curtab(int nr)
 
 #endif
 
-<<<<<<< HEAD
 #ifdef FEAT_GUI_DARKTHEME
 extern BOOL win10_22H2_or_later; // this is in os_win32.c
 
@@ -3259,51 +3242,6 @@ gui_mch_set_fullscreen(int flag)
     }
 }
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#ifdef FEAT_GUI_DARKTHEME
-extern BOOL win10_22H2_or_later; // this is in os_win32.c
-
-    void
-gui_mch_set_dark_theme(int dark)
-{
-    if (!win10_22H2_or_later)
-	return;
-
-    if (pDwmSetWindowAttribute != NULL)
-	pDwmSetWindowAttribute(s_hwnd, DWMWA_USE_IMMERSIVE_DARK_MODE, &dark,
-		sizeof(dark));
-
-    if (pSetPreferredAppMode != NULL)
-	pSetPreferredAppMode(dark);
-
-    if (pFlushMenuThemes != NULL)
-	pFlushMenuThemes();
-}
-
-    static void
-dyn_uxtheme_load(void)
-{
-    hUxThemeLib = vimLoadLib("uxtheme.dll");
-    if (hUxThemeLib == NULL)
-	return;
-
-    pSetPreferredAppMode = (DWORD (WINAPI *)(DWORD))
-	GetProcAddress(hUxThemeLib, MAKEINTRESOURCE(135));
-    pFlushMenuThemes = (void (WINAPI *)(void))
-	GetProcAddress(hUxThemeLib, MAKEINTRESOURCE(136));
-
-    if (pSetPreferredAppMode == NULL || pFlushMenuThemes == NULL)
-    {
-	FreeLibrary(hUxThemeLib);
-	hUxThemeLib = NULL;
-	return;
-    }
-}
-
-#endif // FEAT_GUI_DARKTHEME
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * ":simalt" command.
  */

@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *netbeans.txt*	For Vim version 9.1.  Last change: 2026 Jan 30
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*netbeans.txt*  For Vim version 9.1.  Last change: 2024 May 11
-=======
-*netbeans.txt*	For Vim version 9.1.  Last change: 2025 Nov 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Gordon Prieur et al.
@@ -268,16 +262,8 @@ connection has been established.
 The communication between the Vim Controller and Vim uses plain text
 messages.  This protocol was first designed to work with the external editor
 module of NetBeans.  Later it was extended to work with Agide (A-A-P GUI IDE,
-<<<<<<< HEAD
 formerly http://www.a-a-p.org, link now dead) and then with other IDE.
 The extensions are marked with "version 2.1".
-||||||| parent of 2ea917e02 (updated to match vim/master)
-see http://www.a-a-p.org) and then with other IDE. The extensions are marked
-with "version 2.1".
-=======
-see http://www.a-a-p.org) and then with other IDE.  The extensions are marked
-with "version 2.1".
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 Version 2.2 of the protocol has several minor changes which should only affect
 NetBeans users (ie, not Agide users).  However, a bug was fixed which could

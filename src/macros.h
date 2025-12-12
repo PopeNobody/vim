@@ -168,16 +168,8 @@
 # undef HAVE_LSTAT		// VMS does not have lstat()
 # define mch_stat(n, p)		stat(vms_fixfilename(n), (p))
 #else
-<<<<<<< HEAD
 # if !defined(MSWIN) && !defined(PROTO)
 #  define mch_access(n, p)	access((n), (p))
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# ifndef MSWIN
-#   define mch_access(n, p)	access((n), (p))
-=======
-# if !defined(MSWIN) && !defined(PROTO)
-#   define mch_access(n, p)	access((n), (p))
->>>>>>> 2ea917e02 (updated to match vim/master)
 # endif
 
 // Use 64-bit fstat function on MS-Windows.

@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *insert.txt*	For Vim version 9.1.  Last change: 2026 Jan 07
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*insert.txt*    For Vim version 9.1.  Last change: 2025 Jun 11
-=======
-*insert.txt*	For Vim version 9.1.  Last change: 2025 Nov 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -1710,7 +1704,6 @@ Notes:
 <  to your vimrc
 
 
-<<<<<<< HEAD
 VIM							*ft-vim-omni*
 
 Simple completion of Vim script and Vim9 script languages.
@@ -1741,39 +1734,6 @@ Notes
      set nobuflisted
 <
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-VIM							*ft-vim-omni*
-
-Simple completion of Vim script and Vim9 script languages.
-
-Complete:
-
-- set and & options
-- commands and command arguments
-- function names after ->
-- expressions
-- l:, v:, g:, s: and b: variables
-- fallback to command line completion to get candidates
-
-Notes
-
-- It doesn't complete command arguments that rely on 'shellcmd' completion
-  type in Windows and WSL due to general slowness of canditate gathering,
-  e.g.
->
-     terminal dir
-     !dir
-<
-  These completions might take several seconds to gather candidates.
-
-- 'autocomplete' can't complete "no" options:
->
-     set noautoindent
-     set nobuflisted
-<
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 SYNTAX							*ft-syntax-omni*
 
 Vim has the ability to color syntax highlight nearly 500 languages.  Part of

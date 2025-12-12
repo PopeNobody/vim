@@ -929,16 +929,8 @@ dbg_find_breakpoint(
     return debuggy_find(file, fname, after, &dbg_breakp, NULL);
 }
 
-<<<<<<< HEAD
 #if defined(FEAT_PROFILE)
 # if defined(PROF_CACHE_LOG)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_PROFILE) || defined(PROTO)
-#if defined(PROF_CACHE_LOG)
-=======
-#if defined(FEAT_PROFILE)
-#if defined(PROF_CACHE_LOG)
->>>>>>> 2ea917e02 (updated to match vim/master)
 static int count_lookups[2];
 # endif
 /*

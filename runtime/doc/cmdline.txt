@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 *cmdline.txt*	For Vim version 9.1.  Last change: 2026 Feb 06
-||||||| parent of 2ea917e02 (updated to match vim/master)
-*cmdline.txt*   For Vim version 9.1.  Last change: 2025 Mar 08
-=======
-*cmdline.txt*	For Vim version 9.1.  Last change: 2025 Nov 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar
@@ -1387,22 +1381,10 @@ Example: >
 	:au CmdwinLeave :  let &cpt = b:cpt_save
 This sets 'complete' to use completion in the current window for |i_CTRL-N|.
 Another example: >
-<<<<<<< HEAD
 	:au CmdwinEnter [\/\?]  startinsert
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	:au CmdwinEnter [/?]  startinsert
-=======
-	:au CmdwinEnter [/\?]  startinsert
->>>>>>> 2ea917e02 (updated to match vim/master)
 This will make Vim start in Insert mode in the command-line window.
-<<<<<<< HEAD
 Note: The "\" and "?" needs to be escaped, as this is a |file-pattern|.
 See also |cmdline-autocompletion|.
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-Note: The "?" needs to be escaped, as this is a |file-pattern|.  See also
-|cmdline-autocompletion|.
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 						*cmdwin-char*
 The character used for the pattern indicates the type of command-line:

@@ -856,7 +856,6 @@ func Run_test_BufUnload_close_other(extra_cmd)
   %bwipe!
 endfunc
 
-<<<<<<< HEAD
 func Test_BufUnload_close_other()
   call Run_test_BufUnload_close_other('')
   call Run_test_BufUnload_close_other('setlocal bufhidden=wipe')
@@ -902,14 +901,6 @@ func Test_BufUnload_tabonly_nested()
   call Run_test_BufUnload_tabonly_nested('tabonly | tabprevious')
 endfunc
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-func Test_BufUnload_close_other()
-  call Run_test_BufUnload_close_other('')
-  call Run_test_BufUnload_close_other('setlocal bufhidden=wipe')
-endfunc
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 func s:AddAnAutocmd()
   augroup vimBarTest
     au BufReadCmd * echo 'hello'

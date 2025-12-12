@@ -472,13 +472,7 @@ lua_link_init(char *libname, int verbose)
 }
 # endif // DYNAMIC_LUA
 
-<<<<<<< HEAD
 # if defined(DYNAMIC_LUA)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(DYNAMIC_LUA) || defined(PROTO)
-=======
-#if defined(DYNAMIC_LUA)
->>>>>>> 2ea917e02 (updated to match vim/master)
     int
 lua_enabled(int verbose)
 {

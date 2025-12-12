@@ -361,13 +361,7 @@ static void (*dll_scheme_register_embedded_load)(intptr_t len, const char *s);
 static void (*dll_scheme_set_config_path)(Scheme_Object *p);
 # endif
 
-<<<<<<< HEAD
 # if defined(DYNAMIC_MZSCHEME)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(DYNAMIC_MZSCHEME) // not when defined(PROTO)
-=======
-#if defined(DYNAMIC_MZSCHEME)
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 // arrays are imported directly
 #  define scheme_eof dll_scheme_eof
@@ -491,31 +485,17 @@ static void (*dll_scheme_set_config_path)(Scheme_Object *p);
 #   define scheme_set_config_path dll_scheme_set_config_path
 #  endif
 
-<<<<<<< HEAD
 #  ifndef PROTO
 #   if MZSCHEME_VERSION_MAJOR >= 500
 #    if defined(IMPLEMENT_THREAD_LOCAL_VIA_WIN_TLS) || defined(IMPLEMENT_THREAD_LOCAL_EXTERNALLY_VIA_PROC)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if MZSCHEME_VERSION_MAJOR >= 500
-#  if defined(IMPLEMENT_THREAD_LOCAL_VIA_WIN_TLS) || defined(IMPLEMENT_THREAD_LOCAL_EXTERNALLY_VIA_PROC)
-=======
-# ifndef PROTO
-#  if MZSCHEME_VERSION_MAJOR >= 500
-#   if defined(IMPLEMENT_THREAD_LOCAL_VIA_WIN_TLS) || defined(IMPLEMENT_THREAD_LOCAL_EXTERNALLY_VIA_PROC)
->>>>>>> 2ea917e02 (updated to match vim/master)
 // define as function for macro in schthread.h
 Thread_Local_Variables *
 scheme_external_get_thread_local_variables(void)
 {
     return dll_scheme_external_get_thread_local_variables();
 }
-<<<<<<< HEAD
 #    endif
 #   endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-#   endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 #  endif
 
 # endif

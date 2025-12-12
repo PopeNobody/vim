@@ -15,22 +15,12 @@
 "		2025 May 06 match KornShell compound arrays
 "		2025 May 10 improve wildcard character class lists
 "		2025 May 21 improve supported KornShell features
-<<<<<<< HEAD
 "		2025 Jun 16 change how sh_fold_enabled is reset #17557
 "		2025 Jul 18 properly delete :commands #17785
 "		2025 Aug 23 bash: add support for ${ cmd;} and ${|cmd;} #18084
 "		2025 Sep 23 simplify ksh logic, update sh statements #18355
 "		2026 Jan 15 highlight command switches that contain a digit
 " }}}
-||||||| parent of 2ea917e02 (updated to match vim/master)
-"		2025 Jun 16 change how sh_fold_enabled is reset (#17557)
-=======
-"		2025 Jun 16 change how sh_fold_enabled is reset #17557
-"		2025 Jul 18 properly delete :commands #17785
-"		2025 Aug 23 bash: add support for ${ cmd;} and ${|cmd;} #18084
-"		2025 Sep 23 simplify ksh logic, update sh statements #18355
-" }}}
->>>>>>> 2ea917e02 (updated to match vim/master)
 " Version:		208
 " Former URL:		http://www.drchip.org/astronaut/vim/index.html#SYNTAX_SH
 " For options and settings, please use:      :help ft-sh-syntax

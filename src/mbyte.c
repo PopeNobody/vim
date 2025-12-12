@@ -4764,13 +4764,7 @@ enc_locale(void)
 #endif
 }
 
-<<<<<<< HEAD
 #if defined(MSWIN) || defined(FEAT_CYGWIN_WIN32_CLIPBOARD)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if defined(MSWIN) || defined(PROTO) || defined(FEAT_CYGWIN_WIN32_CLIPBOARD)
-=======
-# if defined(MSWIN) || defined(FEAT_CYGWIN_WIN32_CLIPBOARD)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Convert an encoding name to an MS-Windows codepage.
  * Returns zero if no codepage can be figured out.
@@ -4799,13 +4793,7 @@ encname2codepage(char_u *name)
 }
 #endif
 
-<<<<<<< HEAD
 #if defined(USE_ICONV)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if defined(USE_ICONV) || defined(PROTO)
-=======
-# if defined(USE_ICONV)
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 /*
  * Call iconv_open() with a check if iconv() works properly (there are broken
@@ -4963,13 +4951,7 @@ iconv_string(
     return result;
 }
 
-<<<<<<< HEAD
 # if defined(DYNAMIC_ICONV)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#  if defined(DYNAMIC_ICONV) || defined(PROTO)
-=======
-#  if defined(DYNAMIC_ICONV)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Dynamically load the "iconv.dll" on Win32.
  */

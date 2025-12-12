@@ -439,13 +439,7 @@ cs_print_tags(void)
  *
  *		Note: All string comparisons are case sensitive!
  */
-<<<<<<< HEAD
 # if defined(FEAT_EVAL)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#if defined(FEAT_EVAL) || defined(PROTO)
-=======
-#if defined(FEAT_EVAL)
->>>>>>> 2ea917e02 (updated to match vim/master)
     static int
 cs_connection(int num, char_u *dbpath, char_u *ppath)
 {
@@ -1952,7 +1946,6 @@ cs_pathcomponents(char *path)
 
     s = path + strlen(path) - 1;
     for (i = 0; i < p_cspc; ++i)
-<<<<<<< HEAD
     {
 	while (s > path)
 	{
@@ -1961,21 +1954,6 @@ cs_pathcomponents(char *path)
 # ifdef MSWIN
 		|| *s == '\\'
 # endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	while (s > path && *--s != '/'
-#ifdef MSWIN
-		&& *--s != '\\'
-#endif
-=======
-    {
-	while (s > path)
-	{
-	   s--;
-	   if (*s == '/'
-#ifdef MSWIN
-		|| *s == '\\'
-#endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 		)
 	      break;
 	}

@@ -2373,13 +2373,7 @@ fast_breakcheck(void)
     }
 }
 
-<<<<<<< HEAD
 #if defined(FEAT_SPELL)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# if defined(FEAT_SPELL) || defined(PROTO)
-=======
-# if defined(FEAT_SPELL)
->>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Like line_breakcheck() but check 100 times less often.
  */

@@ -1,20 +1,8 @@
 " Test using builtin functions in the Vim9 script language.
 
-<<<<<<< HEAD
 source util/screendump.vim
 source util/socketserver.vim
 import './util/vim9.vim' as v9
-||||||| parent of 2ea917e02 (updated to match vim/master)
-source check.vim
-source screendump.vim
-import './vim9.vim' as v9
-=======
-source util/screendump.vim
-import './util/vim9.vim' as v9
-
-" Socket backend for remote functions require the socket server to be running
-CheckSocketServer
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 " Test for passing too many or too few arguments to builtin functions
 func Test_internalfunc_arg_error()

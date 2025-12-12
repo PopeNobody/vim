@@ -1,13 +1,7 @@
 " Vim syntax file
 " Language:		C
 " Maintainer:		The Vim Project <https://github.com/vim/vim>
-<<<<<<< HEAD
 " Last Change:		2026 Jan 13
-||||||| parent of 2ea917e02 (updated to match vim/master)
-" Last Change:		2025 Jan 18
-=======
-" Last Change:		2025 Nov 18
->>>>>>> 2ea917e02 (updated to match vim/master)
 " Former Maintainer:	Bram Moolenaar <Bram@vim.org>
 
 " Quit when a (custom) syntax file was already loaded

@@ -3,14 +3,7 @@
 " Maintainer:  Debian Vim Maintainers
 " Former Maintainers: Gerfried Fuchs <alfie@ist.org>
 "                     Wichert Akkerman <wakkerma@debian.org>
-<<<<<<< HEAD
 " Last Change: 2026 Jan 20
-||||||| parent of 2ea917e02 (updated to match vim/master)
-" Last Change: 2024 Mar 26
-"              2025 Jun 13 by Vim Project (add hurd-amd64 arch #17525)
-=======
-" Last Change: 2025 Jul 05
->>>>>>> 2ea917e02 (updated to match vim/master)
 " URL: https://salsa.debian.org/vim-team/vim-debian/blob/main/syntax/debcontrol.vim
 
 " Standard syntax initialization
@@ -37,28 +30,11 @@ runtime! syntax/shared/debarchitectures.vim
 
 " Define some common expressions we can use later on
 syn keyword debcontrolArchitecture contained all any
-<<<<<<< HEAD
 exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureKernelAnyArch)
 exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureAnyKernelArch)
 exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureArchs)
 
 " Keep in sync with https://metadata.ftp-master.debian.org/sections.822
-||||||| parent of 2ea917e02 (updated to match vim/master)
-exe 'syn keyword debcontrolArchitecture contained '. join(map(copy(s:kernels), {k,v -> v .'-any'}))
-exe 'syn keyword debcontrolArchitecture contained '. join(map(copy(s:archs), {k,v -> 'any-'.v}))
-exe 'syn keyword debcontrolArchitecture contained '. join(s:archs)
-exe 'syn keyword debcontrolArchitecture contained '. join(s:pairs)
-
-unlet s:kernels s:archs s:pairs
-
-" Keep in sync with https://metadata.ftp-master.org/sections.822
-=======
-exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureKernelAnyArch)
-exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureAnyKernelArch)
-exe 'syn keyword debcontrolArchitecture contained '. join(g:debArchitectureArchs)
-
-" Keep in sync with https://metadata.ftp-master.org/sections.822
->>>>>>> 2ea917e02 (updated to match vim/master)
 " curl -q https://metadata.ftp-master.debian.org/sections.822 2>/dev/null| grep-dctrl -n --not -FSection -sSection  / -
 let s:sections = [
       \ 'admin', 'cli-mono', 'comm', 'database', 'debian-installer', 'debug'

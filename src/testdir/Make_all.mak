@@ -250,15 +250,9 @@ NEW_TESTS = \
 	test_plugin_helptoc \
 	test_plugin_man \
 	test_plugin_matchparen \
-<<<<<<< HEAD
 	test_plugin_netrw \
 	test_plugin_osc52 \
 	test_plugin_tar \
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-	test_plugin_netrw \
-	test_plugin_tar \
->>>>>>> 2ea917e02 (updated to match vim/master)
 	test_plugin_termdebug \
 	test_plugin_tohtml \
 	test_plugin_tutor \
@@ -532,15 +526,9 @@ NEW_TESTS_RES = \
 	test_plugin_helptoc.res \
 	test_plugin_man.res \
 	test_plugin_matchparen.res \
-<<<<<<< HEAD
 	test_plugin_netrw.res \
 	test_plugin_osc52.res \
 	test_plugin_tar.res \
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-	test_plugin_netrw.res \
-	test_plugin_tar.res \
->>>>>>> 2ea917e02 (updated to match vim/master)
 	test_plugin_termdebug.res \
 	test_plugin_tohtml.res \
 	test_plugin_tutor.res \

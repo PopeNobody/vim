@@ -69,7 +69,6 @@ $(NEW_TESTS):
 # Delete files that may interfere with running tests.  This includes some files
 # that may result from working on the tests, not only from running them.
 clean:
-<<<<<<< HEAD
 	- if exist *.out $(RM) *.out
 	- if exist *.failed $(RM) *.failed
 	- if exist *.res $(RM) *.res
@@ -91,49 +90,6 @@ clean:
 	- if exist gen_opt_test.log $(RM) gen_opt_test.log
 	- if exist guidialog $(RM) guidialog
 	- if exist guidialogfile $(RM) guidialogfile
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	-if exist *.out del *.out
-	-if exist *.failed del *.failed
-	-if exist *.res del *.res
-	-if exist $(DOSTMP) rd /s /q $(DOSTMP)
-	-if exist test.in del test.in
-	-if exist test.ok del test.ok
-	-if exist Xdir1 rd /s /q Xdir1
-	-if exist Xfind rd /s /q Xfind
-	-if exist XfakeHOME rd /s /q XfakeHOME
-	-if exist X* del X*
-	-for /d %i in (X*) do @rd /s/q %i
-	-if exist viminfo del viminfo
-	-if exist test.log del test.log
-	-if exist test_result.log del test_result.log
-	-if exist messages del messages
-	-if exist starttime del starttime
-	-if exist benchmark.out del benchmark.out
-	-if exist opt_test.vim del opt_test.vim
-	-if exist guidialog del guidialog
-	-if exist guidialogfile del guidialogfile
-=======
-	- if exist *.out $(RM) *.out
-	- if exist *.failed $(RM) *.failed
-	- if exist *.res $(RM) *.res
-	- if exist $(DOSTMP) $(RD) $(DOSTMP)
-	- if exist test.in $(RM) test.in
-	- if exist test.ok $(RM) test.ok
-	- if exist Xdir1 $(RD) Xdir1
-	- if exist Xfind $(RD) Xfind
-	- if exist XfakeHOME $(RD) XfakeHOME
-	- if exist X* $(RM) X*
-	- for /d %i in (X*) do @$(RD) %i
-	- if exist viminfo $(RM) viminfo
-	- if exist test.log $(RM) test.log
-	- if exist test_result.log $(RM) test_result.log
-	- if exist messages $(RM) messages
-	- if exist starttime $(RM) starttime
-	- if exist benchmark.out $(RM) benchmark.out
-	- if exist opt_test.vim $(RM) opt_test.vim
-	- if exist guidialog $(RM) guidialog
-	- if exist guidialogfile $(RM) guidialogfile
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 nolog:
 	- if exist test.log $(RM) test.log
@@ -205,13 +161,7 @@ test_gui_init.res: test_gui_init.vim
 opt_test.vim: util/gen_opt_test.vim ../optiondefs.h \
 		../../runtime/doc/options.txt
 	$(VIMPROG) -e -s -u NONE $(COMMON_ARGS) --nofork -S $**
-<<<<<<< HEAD
 	@ if exist gen_opt_test.log ( type gen_opt_test.log & exit /b 1 )
-||||||| parent of 2ea917e02 (updated to match vim/master)
-	@if exist test.log ( type test.log & exit /b 1 )
-=======
-	@ if exist test.log ( type test.log & exit /b 1 )
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 test_bench_regexp.res: test_bench_regexp.vim
 	- if exist benchmark.out $(RM) benchmark.out

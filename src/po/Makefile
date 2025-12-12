@@ -41,15 +41,8 @@ converted: $(MOCONVERTED)
 
 .po.ck:
 	$(VIMPROG) -u NONE --noplugins -e -s -X --cmd "set enc=utf-8" \
-<<<<<<< HEAD
 		-S check.vim -c "if error == 0 | q | else | num 2 | cq | endif" \
 		$<
-||||||| parent of 2ea917e02 (updated to match vim/master)
-		-S check.vim -c "if error == 0 | q | else | num 2 | cq | endif" $< >/dev/null
-=======
-		-S check.vim -c "if error == 0 | q | else | num 2 | cq | endif" \
-		$< >/dev/null
->>>>>>> 2ea917e02 (updated to match vim/master)
 	touch $@
 
 check: $(CHECKFILES)

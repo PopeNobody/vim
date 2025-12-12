@@ -230,7 +230,6 @@ Page custom SetCustom ValidateCustom
 
 # Include support for other languages:
 !if ${HAVE_MULTI_LANG}
-<<<<<<< HEAD
   !include "lang\danish.nsi"
   !include "lang\dutch.nsi"
   !include "lang\german.nsi"
@@ -244,33 +243,6 @@ Page custom SetCustom ValidateCustom
   !include "lang\swedish.nsi"
   !include "lang\tradchinese.nsi"
   !include "lang\turkish.nsi"
-||||||| parent of 2ea917e02 (updated to match vim/master)
-    !include "lang\portuguesebr.nsi"
-    !include "lang\danish.nsi"
-    !include "lang\dutch.nsi"
-    !include "lang\german.nsi"
-    !include "lang\greek.nsi"
-    !include "lang\italian.nsi"
-    !include "lang\japanese.nsi"
-    !include "lang\russian.nsi"
-    !include "lang\serbian.nsi"
-    !include "lang\simpchinese.nsi"
-    !include "lang\tradchinese.nsi"
-    !include "lang\turkish.nsi"
-=======
-  !include "lang\danish.nsi"
-  !include "lang\dutch.nsi"
-  !include "lang\german.nsi"
-  !include "lang\greek.nsi"
-  !include "lang\italian.nsi"
-  !include "lang\japanese.nsi"
-  !include "lang\portuguesebr.nsi"
-  !include "lang\russian.nsi"
-  !include "lang\serbian.nsi"
-  !include "lang\simpchinese.nsi"
-  !include "lang\tradchinese.nsi"
-  !include "lang\turkish.nsi"
->>>>>>> 2ea917e02 (updated to match vim/master)
 !endif
 
 ##########################################################

@@ -4,13 +4,7 @@ vim9script
 # Invoked from "scripts.vim" in 'runtimepath'
 #
 # Maintainer:	The Vim Project <https://github.com/vim/vim>
-<<<<<<< HEAD
 # Last Change:	2025 Dec 22
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# Last Change:	2025 Apr 24
-=======
-# Last Change:	2025 Aug 09
->>>>>>> 2ea917e02 (updated to match vim/master)
 # Former Maintainer:	Bram Moolenaar <Bram@vim.org>
 
 export def DetectFiletype()

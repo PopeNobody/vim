@@ -2727,16 +2727,8 @@ msg_puts_display(
 	    if (
 #ifdef FEAT_RIGHTLEFT
 		    cmdmsg_rl ||
-<<<<<<< HEAD
 #endif
 		    (cw > 1 && msg_col + t_col >= wrap_col))
-||||||| parent of 2ea917e02 (updated to match vim/master)
-# endif
-		    (cw > 1 && msg_col + t_col >= Columns - 1))
-=======
-# endif
-		    (cw > 1 && msg_col + t_col >= wrap_col))
->>>>>>> 2ea917e02 (updated to match vim/master)
 	    {
 		if (l > 1)
 		    s = screen_puts_mbyte(s, l, attr) - 1;

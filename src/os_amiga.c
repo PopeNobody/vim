@@ -1206,21 +1206,9 @@ out_num(long n)
  * say 'oml lib:amiga.lib -r sendpacket.o'
  */
 
-<<<<<<< HEAD
 //#include <proto/exec.h>
 //#include <proto/dos.h>
 # include <exec/memory.h>
-||||||| parent of 2ea917e02 (updated to match vim/master)
-#ifndef PROTO
-// #include <proto/exec.h>
-// #include <proto/dos.h>
-# include <exec/memory.h>
-#endif
-=======
-//#include <proto/exec.h>
-//#include <proto/dos.h>
-#include <exec/memory.h>
->>>>>>> 2ea917e02 (updated to match vim/master)
 
 /*
  * Function - dos_packet written by Phil Lindsay, Carolyn Scheppner, and Andy

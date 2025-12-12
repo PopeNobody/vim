@@ -16,16 +16,10 @@
 "                               instead of shelling out to file(1)
 "   2025 Apr 16 by Vim Project: decouple from netrw by adding s:WinPath()
 "   2025 May 19 by Vim Project: restore working directory after read/write
-<<<<<<< HEAD
 "   2025 Jul 13 by Vim Project: warn with path traversal attacks
 "   2025 Jul 16 by Vim Project: update minimum vim version
 "   2026 Feb 06 by Vim Project: consider 'nowrapscan' (#19333)
 "   2026 Feb 07 by Vim Project: make the path traversal detection more robust (#19341)
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-"   2025 Jul 13 by Vim Project: warn with path traversal attacks
-"   2025 Jul 16 by Vim Project: update minimum vim version
->>>>>>> 2ea917e02 (updated to match vim/master)
 "
 "	Contains many ideas from Michael Toren's <tar.vim>
 "
@@ -117,16 +111,9 @@ if !exists("g:tar_shq")
  endif
 endif
 
-<<<<<<< HEAD
 let g:tar_secure=' -- '
 let g:tar_leading_pat='\m^\%([.]\{,2\}/\)\+'
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-let g:tar_secure=' -- '
-let g:tar_leading_pat='^\%([.]\{,2\}/\)\+'
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 " ----------------
 "  Functions: {{{1
 " ----------------
@@ -238,7 +225,6 @@ fun! tar#Browse(tarfile)
    call s:Msg('tar#Browse', 'warning', $"please check your g:tar_browseoptions '<{g:tar_browseoptions}>'")
    return
   endif
-<<<<<<< HEAD
 
   " remove tar: Removing leading '/' from member names
   " Note: the message could be localized
@@ -248,36 +234,6 @@ fun! tar#Browse(tarfile)
     " remove the message output
     sil g/^tar: /d
   endif
-||||||| parent of 2ea917e02 (updated to match vim/master)
-  "
-  " The following should not be neccessary, since in case of errors the
-  " previous if statement should have caught the problem (because tar exited
-  " with a non-zero exit code).
-  " if line("$") == curlast || ( line("$") == (curlast + 1) &&
-  "       \ getline("$") =~# '\c\<\%(warning\|error\|inappropriate\|unrecognized\)\>' &&
-  "       \ getline("$") =~  '\s' )
-  "  redraw!
-  "  echohl WarningMsg | echo "***warning*** (tar#Browse) ".a:tarfile." doesn't appear to be a tar file" | echohl None
-  "  keepj sil! %d
-  "  let eikeep= &ei
-  "  set ei=BufReadCmd,FileReadCmd
-  "  exe "r ".fnameescape(a:tarfile)
-  "  let &ei= eikeep
-  "  keepj sil! 1d
-  "   call Dret("tar#Browse : a:tarfile<".a:tarfile.">")
-  "  return
-  " endif
-=======
-
-  " remove tar: Removing leading '/' from member names
-  " Note: the message could be localized
-  if search('^tar: ') > 0 || search(g:tar_leading_pat) > 0
-    call append(3,'" Note: Path Traversal Attack detected!')
-    let b:leading_slash = 1
-    " remove the message output
-    sil g/^tar: /d
-  endif
->>>>>>> 2ea917e02 (updated to match vim/master)
 
   " set up maps supported for tar
   setlocal noma nomod ro

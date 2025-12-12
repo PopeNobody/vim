@@ -299,13 +299,8 @@ def s:GetFilenameChecks(): dict<list<string>>
     fgl: ['file.4gl', 'file.4gh', 'file.m4gl'],
     firrtl: ['file.fir'],
     fish: ['file.fish'],
-<<<<<<< HEAD
     flix: ['file.flix'],
     fluent: ['file.ftl'],
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-    flix: ['file.flix'],
->>>>>>> 2ea917e02 (updated to match vim/master)
     focexec: ['file.fex', 'file.focexec'],
     form: ['file.frm'],
     forth: ['file.ft', 'file.fth', 'file.4th'],
@@ -3263,7 +3258,6 @@ func Test_pacmanlog()
   filetype off
 endfunc
 
-<<<<<<< HEAD
 func Test_diff_format()
   filetype on
 
@@ -3324,67 +3318,4 @@ func Test_app_file()
   filetype off
 endfunc
 
-||||||| parent of 2ea917e02 (updated to match vim/master)
-=======
-func Test_diff_format()
-  filetype on
-
-  call writefile(['0d555557  1 (John John   2025-01-01 00:00:00 +0000  1) foo'], 'Xdiff', 'D')
-  split Xdiff
-  call assert_true(empty(&filetype))
-  bwipe!
-
-  filetype off
-endfunc
-
-func Test_m4_format()
-  filetype on
-
-  call mkdir('Xm4', 'D')
-  cd Xm4
-  call writefile([''], 'alocal.m4', 'D')
-  split alocal.m4
-  call assert_equal('m4', &filetype)
-  bwipe!
-  " an accompanying configure.ac in the current directory changes the filetype
-  call writefile([''], 'configure.ac')
-  split alocal.m4
-  call assert_equal('config', &filetype)
-  bwipe!
-
-  cd -
-  filetype off
-endfunc
-
-" Erlang Application Resource File
-func Test_app_file()
-  filetype on
-
-  call writefile(['% line comment', '{application, xfile1,'], 'xfile1.app', 'D')
-  split xfile1.app
-  call assert_equal('erlang', &filetype)
-  bwipe!
-
-  call writefile(['% line comment', "{application, 'Xfile2',"], 'Xfile2.app', 'D')
-  split Xfile2.app
-  call assert_equal('erlang', &filetype)
-  bwipe!
-
-  call writefile([' % line comment',
-        \ ' ',
-        \ ' % line comment',
-        \ ' { ',
-        \ ' % line comment ',
-        \ ' application , ',
-        \ ' % line comment ',
-        \ ' xfile3 , '],
-        \ 'xfile3.app', 'D')
-  split xfile3.app
-  call assert_equal('erlang', &filetype)
-  bwipe!
-
-  filetype off
-endfunc
-
->>>>>>> 2ea917e02 (updated to match vim/master)
 " vim: shiftwidth=2 sts=2 expandtab
