@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 *userfunc.txt*	For Vim version 9.1.  Last change: 2025 Dec 20
+||||||| parent of 2ea917e02 (updated to match vim/master)
+*userfunc.txt*	For Vim version 9.1.  Last change: 2023 May 23
+=======
+*userfunc.txt*	For Vim version 9.1.  Last change: 2025 Oct 28
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar

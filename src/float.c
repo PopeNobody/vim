@@ -338,7 +338,13 @@ f_fmod(typval_T *argvars, typval_T *rettv)
 	rettv->vval.v_float = 0.0;
 }
 
+<<<<<<< HEAD
 #if defined(HAVE_MATH_H)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(HAVE_MATH_H) || defined(PROTO)
+=======
+# if defined(HAVE_MATH_H)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * "isinf()" function
  */

@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 *change.txt*	For Vim version 9.1.  Last change: 2026 Jan 08
+||||||| parent of 2ea917e02 (updated to match vim/master)
+*change.txt*    For Vim version 9.1.  Last change: 2025 May 28
+=======
+*change.txt*	For Vim version 9.1.  Last change: 2025 Nov 09
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		  VIM REFERENCE MANUAL	  by Bram Moolenaar

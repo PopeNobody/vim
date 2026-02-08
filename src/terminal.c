@@ -6989,7 +6989,13 @@ term_getjob(term_T *term)
 }
 #endif
 
+<<<<<<< HEAD
 #if defined(MSWIN)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(MSWIN) || defined(PROTO)
+=======
+# if defined(MSWIN)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ///////////////////////////////////////
 // 2. MS-Windows implementation.
@@ -7328,9 +7334,21 @@ use_conpty(void)
     return has_conpty;
 }
 
+<<<<<<< HEAD
 # define WINPTY_SPAWN_FLAG_AUTO_SHUTDOWN 1ul
 # define WINPTY_SPAWN_FLAG_EXIT_AFTER_SHUTDOWN 2ull
 # define WINPTY_MOUSE_MODE_FORCE		2
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#  ifndef PROTO
+
+#define WINPTY_SPAWN_FLAG_AUTO_SHUTDOWN 1ul
+#define WINPTY_SPAWN_FLAG_EXIT_AFTER_SHUTDOWN 2ull
+#define WINPTY_MOUSE_MODE_FORCE		2
+=======
+#define WINPTY_SPAWN_FLAG_AUTO_SHUTDOWN 1ul
+#define WINPTY_SPAWN_FLAG_EXIT_AFTER_SHUTDOWN 2ull
+#define WINPTY_MOUSE_MODE_FORCE		2
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 void* (*winpty_config_new)(UINT64, void*);
 void* (*winpty_open)(void*, void*);

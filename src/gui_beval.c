@@ -138,7 +138,13 @@ gui_mch_create_beval_area(
     return beval;
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_BEVAL_TIP)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_BEVAL_TIP) || defined(PROTO)
+=======
+#if defined(FEAT_BEVAL_TIP)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Destroy a balloon-eval and free its associated memory.
  */
@@ -175,7 +181,13 @@ gui_mch_disable_beval_area(BalloonEval *beval)
 	removeEventHandler(beval);
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_BEVAL_TIP)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_BEVAL_TIP) || defined(PROTO)
+=======
+#if defined(FEAT_BEVAL_TIP)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * This function returns the BalloonEval * associated with the currently
  * displayed tooltip.  Returns NULL if there is no tooltip currently showing.
@@ -209,8 +221,16 @@ gui_mch_post_balloon(BalloonEval *beval, char_u *mesg)
 # endif // !FEAT_GUI_MSWIN
 #endif // FEAT_NETBEANS_INTG || FEAT_EVAL
 
+<<<<<<< HEAD
 #if !defined(FEAT_GUI_MSWIN)
 # if defined(FEAT_BEVAL_TIP)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if !defined(FEAT_GUI_MSWIN) || defined(PROTO)
+#if defined(FEAT_BEVAL_TIP) || defined(PROTO)
+=======
+#if !defined(FEAT_GUI_MSWIN)
+#if defined(FEAT_BEVAL_TIP)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Hide the given balloon.
  */

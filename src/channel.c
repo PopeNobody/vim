@@ -4211,7 +4211,13 @@ channel_handle_events(int only_keep_open)
 }
 #endif
 
+<<<<<<< HEAD
 #if defined(FEAT_GUI)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_GUI) || defined(PROTO)
+=======
+# if defined(FEAT_GUI)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Return TRUE when there is any channel with a keep_open flag.
  */

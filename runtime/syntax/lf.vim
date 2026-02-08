@@ -3,10 +3,22 @@
 " Maintainer: Andis Sprinkis <andis@sprinkis.com>, @CatsDeservePets
 " Former Maintainer: Cameron Wright
 " URL: https://github.com/andis-sprinkis/lf-vim
+<<<<<<< HEAD
 " Last Change: 4 Feb 2026
+||||||| parent of 2ea917e02 (updated to match vim/master)
+" Last Change: 10 May 2025
+=======
+" Last Change: 26 Oct 2025
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "
 " The shell syntax highlighting is configurable. See $VIMRUNTIME/doc/syntax.txt
+<<<<<<< HEAD
 " lf version: 41
+||||||| parent of 2ea917e02 (updated to match vim/master)
+" lf version: 34
+=======
+" lf version: 39
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists("b:current_syntax") | finish | endif
 
@@ -127,10 +139,17 @@ syn keyword lfOptions
   \ mark-load
   \ mark-remove
   \ mark-save
+<<<<<<< HEAD
   \ menufmt
   \ menuheaderfmt
   \ menuselectfmt
   \ mergeindicators
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+  \ menufmt
+  \ menuheaderfmt
+  \ menuselectfmt
+>>>>>>> 2ea917e02 (updated to match vim/master)
   \ middle
   \ mouse
   \ nmaps

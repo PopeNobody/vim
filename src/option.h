@@ -310,7 +310,13 @@ typedef enum {
 #define GO_VERTICAL	'v'		// arrange dialog buttons vertically
 #define GO_KEEPWINSIZE	'k'		// keep GUI window size
 // all possible flags for 'go'
+<<<<<<< HEAD
 #define GO_ALL		"!aAbcCdefFghilLmMpPrRstTvk"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#define GO_ALL		"!aAbcdefFghilLmMpPrRtTvk"
+=======
+#define GO_ALL		"!aAbcCdefFghilLmMpPrRtTvk"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 // flags for 'comments' option
 #define COM_NEST	'n'		// comments strings nest
@@ -510,8 +516,21 @@ EXTERN long	p_cwh;		// 'cmdwinheight'
 EXTERN char_u	*p_cb;		// 'clipboard'
 EXTERN char_u	*p_cpm;		// 'clipmethod'
 #endif
+<<<<<<< HEAD
 EXTERN long	p_ch;		// 'cmdheight'
 EXTERN char_u	*p_cms;		// 'commentstring'
+||||||| parent of 2ea917e02 (updated to match vim/master)
+EXTERN long	p_ch;		// 'cmdheight'
+#ifdef FEAT_FOLDING
+EXTERN char_u	*p_cms;		// 'commentstring'
+#endif
+=======
+#ifdef HAVE_CLIPMETHOD
+EXTERN char_u	*p_cpm;		// 'clipmethod'
+#endif
+EXTERN long	p_ch;		// 'cmdheight'
+EXTERN char_u	*p_cms;		// 'commentstring'
+>>>>>>> 2ea917e02 (updated to match vim/master)
 EXTERN char_u	*p_cpt;		// 'complete'
 EXTERN long	p_cto;		// 'completetimeout'
 #if defined(FEAT_GUI_DIALOG) || defined(FEAT_CON_DIALOG)

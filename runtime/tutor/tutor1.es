@@ -901,7 +901,13 @@ NOTA:  Si quiere ignorar las mayúsculas y minúsculas, solo para un comando
   7. Añada "no" para inhabilitar una opción:   :set noic
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 		  Lección 1.7.1: OBTENER AYUDA
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		  Lecci�n 7: OBTENER AYUDA
+=======
+		  Lección 7: OBTENER AYUDA
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 		 ** Utilice el sistema de ayuda en línea **
@@ -996,6 +1002,7 @@ NOTA:  El completado funciona con muchos comandos. Solo pulse CTRL-D o
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+<<<<<<< HEAD
   Aquí concluye el tutor de Vim. Considere continuar con Capítulo 2, que trata
   sobre registros, marcas y el uso de objetos de texto.
 
@@ -1003,11 +1010,29 @@ NOTA:  El completado funciona con muchos comandos. Solo pulse CTRL-D o
   vimtutor -c 2
 
   Está pensado para dar una visión breve del
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Aqu� concluye el tutor de Vim. Est� pensado para dar una visi�n breve del
+=======
+  Aquí concluye el tutor de Vim. Considera continuar con Capítulo 2, que trata
+  sobre registros, marcas y el uso de objetos de texto.
+
+  Está pensado para dar una visión breve del
+>>>>>>> 2ea917e02 (updated to match vim/master)
   editor Vim, lo suficiente para permitirle usar el editor de forma bastante
+<<<<<<< HEAD
   sencilla. Está muy lejos de estar completo pues Vim tiene muchísimos más
   comandos.
 
   Lea el siguiente manual de usuario: ":help user-manual".
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  sencilla. Est� muy lejos de estar completo pues Vim tiene much�simos m�s
+  comandos. Lea el siguiente manual de usuario: ":help user-manual".
+=======
+  sencilla. Está muy lejos de estar completo pues Vim tiene muchísimos más
+  comandos.
+
+  Lee el siguiente manual de usuario: ":help user-manual".
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   Para lecturas y estudios posteriores se recomienda el libro:
 	Vim - Vi Improved - de Steve Oualline

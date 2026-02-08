@@ -22,10 +22,22 @@
 #
 msgid ""
 msgstr ""
+<<<<<<< HEAD
 "Project-Id-Version: RuVim_0.9012028.281225\n"
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2025-12-28 15:22+0300\n"
 "PO-Revision-Date: 2025-12-28 16:10+0300\n"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"Project-Id-Version: RuVim_0.9011270.030425\n"
+"Report-Msgid-Bugs-To: The Vim Project, <vim-dev@vim.org>\n"
+"POT-Creation-Date: 2025-04-03 17:45+0300\n"
+"PO-Revision-Date: 2025-04-03 19:22+0300\n"
+=======
+"Project-Id-Version: RuVim_0.9011833.071025\n"
+"Report-Msgid-Bugs-To: vim-dev@vim.org\n"
+"POT-Creation-Date: 2025-10-07 12:36+0300\n"
+"PO-Revision-Date: 2025-10-07 12:43+0300\n"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "Last-Translator: Restorer, <restorer@mail2k.ru>\n"
 "Language-Team: RuVim, https://github.com/RestorerZ/RuVim\n"
 "Language: ru_RU\n"
@@ -217,12 +229,24 @@ msgstr "Начало"
 msgid "%d%%"
 msgstr "%d %%"
 
+<<<<<<< HEAD
 #, c-format
 msgid "%3s"
 msgstr "%3s"
 
 # Restorer: выводится в заголовке окна, строке состояния, комндной строке при
 # Restorer: редактировании нескольких файлов
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: выводится в заголовке окна, строке состояния, комндной строке при
+# #Restorer: редактировании нескольких файлов
+=======
+#, c-format
+msgid "%2s"
+msgstr "%2s"
+
+# Restorer: выводится в заголовке окна, строке состояния, комндной строке при
+# Restorer: редактировании нескольких файлов
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #, c-format
 msgid " (%d of %d)"
 msgstr " (%d из %d)"
@@ -2536,8 +2560,8 @@ msgstr ""
 
 msgid "??? from here until ???END lines may have been inserted/deleted"
 msgstr ""
-"Строки, которые были вставлены или удалены, помещены между метками ??? и ???"
-"END"
+"Строки, которые были вставлены или удалены, помещены между метками ??? и "
+"???END"
 
 msgid "??? lines may be missing"
 msgstr "??? эти строки, возможно, утрачены"
@@ -2876,13 +2900,29 @@ msgstr "-- Далее --"
 msgid " SPACE/d/j: screen/page/line down, b/u/k: up, q: quit "
 msgstr " SPACE/d/j - вниз, b/u/k - вверх на экран/страницу/строку; q - отбой "
 
-msgid "W23: Clipboard register not available, using register 0"
-msgstr "W23: Регистр буфера обмена недоступен. Будет использован регистр 0"
-
 msgid "W24: Clipboard register not available. See :h W24"
 msgstr "W24: Регистр буфера обмена недоступен. Подробнее см. :h W24"
 
+<<<<<<< HEAD
 # Restorer: заголовок окна
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: заголовок окна
+=======
+msgid "W23: Clipboard register not available, using register 0"
+msgstr "W23: Регистр буфера обмена недоступен. Будет использован регистр 0"
+
+msgid "W23: Clipboard register + not available, using register 0"
+msgstr ""
+"W23: Регистр + в качестве буфера обмена недоступен. Будет использован "
+"регистр 0"
+
+msgid "W23: Clipboard register * not available, using register 0"
+msgstr ""
+"W23: Регистр * в качестве буфера обмена недоступен. Будет использован "
+"регистр 0"
+
+# Restorer: заголовок окна
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "Question"
 msgstr "Запрос"
 
@@ -4630,9 +4670,19 @@ msgstr ""
 msgid "Help poor children in Uganda!"
 msgstr "Несчастным детям Уганды требуется ваша помощь!"
 
+<<<<<<< HEAD
 # Restorer: пробелы не убирать, сделано для выравнивания сообщений
 # Restorer: выравнивается по самому длинному подобному сообщению
 msgid "type  :help Kuwasha<Enter>    for information "
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# #Restorer: выравнивается по самому длинному подобному сообщению
+msgid "type  :help iccf<Enter>       for information "
+=======
+# Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# Restorer: выравнивается по самому длинному подобному сообщению
+msgid "type  :help iccf<Enter>       for information "
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgstr ""
 "наберите :help Kuwasha<ENTER>           чтобы узнать об этом подробнее      "
 
@@ -4705,22 +4755,70 @@ msgstr ""
 msgid "Sponsor Vim development!"
 msgstr "Поддержите разработку программы «Редактор Vim»!"
 
+<<<<<<< HEAD
 # Restorer: пробелы не убирать, сделано для выравнивания сообщений
 # Restorer: выравнивается по самому длинному подобному сообщению
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "Become a registered Vim user!"
+msgstr "Станьте зарегистрированным пользователем программы «Редактор Vim»!"
+
+# #Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# #Restorer: выравнивается по самому длинному подобному сообщению
+=======
+msgid "Become a registered Vim user!"
+msgstr "Станьте зарегистрированным пользователем программы «Редактор Vim»!"
+
+# Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# Restorer: выравнивается по самому длинному подобному сообщению
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "type  :help sponsor<Enter>    for information "
 msgstr ""
 "наберите :help sponsor<ENTER>           чтобы узнать об этом подробнее      "
 
+<<<<<<< HEAD
 # Restorer: пробелы не убирать, сделано для выравнивания сообщений
 # Restorer: выравнивается по самому длинному подобному сообщению
 msgid "menu  Help->Sponsor  for information    "
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# #Restorer: выравнивается по самому длинному подобному сообщению
+msgid "type  :help register<Enter>   for information "
+=======
+# Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# Restorer: выравнивается по самому длинному подобному сообщению
+msgid "type  :help register<Enter>   for information "
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgstr ""
 "меню Справка->Содействие проекту        чтобы узнать об этом подробнее      "
+
+<<<<<<< HEAD
+# Restorer: подставляется в «E1016: Cannot declare a %s variable: %s» как
+# Restorer: первая %s. Может лучше не переводить? Пока сделал. Выглядит так
+# Restorer: E1016: Для области действия «глобальная» не может быть объявлена
+# Restorer: переменная %s
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# #Restorer: выравнивается по самому длинному подобному сообщению
+msgid "menu  Help->Sponsor/Register  for information    "
+msgstr ""
+"меню Справка->Содействие и регистрация  чтобы узнать об этом подробнее       "
+
+# #Restorer: подставляется в «E1016: Cannot declare a %s variable: %s» как
+# #Restorer: первая %s. Может лучше не переводить? Пока сделал. Выглядит так
+# #Restorer: E1016: Для области действия «глобальная» не может быть объявлена
+# #Restorer: переменная %s
+=======
+# Restorer: пробелы не убирать, сделано для выравнивания сообщений
+# Restorer: выравнивается по самому длинному подобному сообщению
+msgid "menu  Help->Sponsor/Register  for information    "
+msgstr ""
+"меню Справка->Содействие и регистрация  чтобы узнать об этом подробнее       "
 
 # Restorer: подставляется в «E1016: Cannot declare a %s variable: %s» как
 # Restorer: первая %s. Может лучше не переводить? Пока сделал. Выглядит так
 # Restorer: E1016: Для области действия «глобальная» не может быть объявлена
 # Restorer: переменная %s
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "global"
 msgstr "«общий»"
 
@@ -10250,6 +10348,7 @@ msgstr ""
 "\"%s\""
 
 #, c-format
+<<<<<<< HEAD
 msgid ""
 "E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
 "method"
@@ -10284,6 +10383,39 @@ msgstr ""
 "E1437: Операции сравнения для типа Object допустимы только с типом Object"
 
 #, c-format
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid ""
+"E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
+"method"
+msgstr ""
+"E1432: Переопределение обобщённого метода \"%s\" конкретным методом в классе "
+"\"%s\""
+
+#, c-format
+msgid ""
+"E1433: Overriding concrete method \"%s\" in class \"%s\" with a generic "
+"method"
+msgstr ""
+"E1433: Переопределение конкретного метода \"%s\" обобщённым методом в классе "
+"\"%s\""
+
+#, c-format
+msgid ""
+"E1434: Mismatched number of type variables for generic method  \"%s\" in "
+"class \"%s\""
+msgstr ""
+"E1434: Несоответствующее количество переменных типа для обобщённого метода "
+"\"%s\" в классе \"%s\""
+
+msgid "E1435: Enum can only be used in a script"
+msgstr "E1435: Тип Enum может быть использован только в командном файле"
+
+msgid "E1436: Interface can only be used in a script"
+msgstr "E1436: Тип Interface может быть использован только в командном файле"
+
+#, c-format
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "E1500: Cannot mix positional and non-positional arguments: %s"
 msgstr "E1500: Указаны как позиционные, так и не позиционные спецификаторы %s"
 
@@ -10449,6 +10581,7 @@ msgstr "E1540: Не допускается объединение вариационных кортежей"
 msgid "E1541: Value too large, max Unicode codepoint is U+10FFFF"
 msgstr "E1541: Значение превышает величину U+10FFFF кодовой позиции Юникода"
 
+<<<<<<< HEAD
 msgid "E1542: Cannot have a negative or zero number of quickfix/location lists"
 msgstr "E1542: Не допускается указание нулевого или отрицательного количества"
 
@@ -10565,6 +10698,116 @@ msgstr ""
 "redraw_listener_add()"
 
 # Restorer: выводится, например, по команде `CTRL+g`, `g CTRL+g` и т. п.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# #Restorer: выводится, например, по команде `CTRL+g`, `g CTRL+g` и т. п.
+=======
+msgid "E1542: Cannot have a negative or zero number of quickfix/location lists"
+msgstr "E1542: Не допускается указание нулевого или отрицательного количества"
+
+msgid "E1543: Cannot have more than a hundred quickfix/location lists"
+msgstr "E1543: Не допускается указание количества, превышающего значение 100"
+
+msgid "E1544: Failed resizing the quickfix/location list stack"
+msgstr "E1544: Не удалось изменить размер журнала списка результатов"
+
+msgid "E1545: Quickfix list stack unavailable"
+msgstr "E1545: Недоступен журнал списка результатов"
+
+msgid "E1546: Cannot switch to a closing buffer"
+msgstr "E1546: Не допускается переключение в закрытый буфер"
+
+msgid "E1547: This version of Vim does support :redrawtabpanel"
+msgstr "E1547: Данная версия программы не поддерживает команду :redrawtabpanel"
+
+msgid "E1548: Wayland connection is unavailable"
+msgstr "E1548: Подключение к Wayland серверу отсутствует"
+
+#, c-format
+msgid "E1549: Cannot have more than %d diff anchors"
+msgstr "E1549: Привязок сравнения не может быть больше чем %d"
+
+msgid "E1550: Failed to find all diff anchors"
+msgstr "E1550: Не удалось найти все привязки сравнения"
+
+msgid "E1551: Cannot open a popup window to a closing buffer"
+msgstr "E1551: Невозможно открыть всплывающее окно для закрывающегося буфера"
+
+#, c-format
+msgid "E1552: Type variable name must start with an uppercase letter: %s"
+msgstr ""
+"E1552: Наименование переменной типа должно начинаться с прописной буквы %s"
+
+#, c-format
+msgid "E1553: Missing comma after type in generic function: %s"
+msgstr "E1553: Отсутствует запятая после типа в обобщённой функции %s"
+
+#, c-format
+msgid "E1554: Missing '>' in generic function: %s"
+msgstr "E1554: Не указана угловая скобка в обобщённой функции %s"
+
+#, c-format
+msgid "E1555: Empty type list specified for generic function '%s'"
+msgstr "E1555: Указан пустой список типов для обобщённой функции '%s'"
+
+#, c-format
+msgid "E1556: Too many types specified for generic function '%s'"
+msgstr "E1556: Указано слишком много типов для обобщённой функции '%s'"
+
+#, c-format
+msgid "E1557: Not enough types specified for generic function '%s'"
+msgstr ""
+"E1557: Указано недостаточное количество типов для обобщённой функции '%s'"
+
+#, c-format
+msgid "E1558: Unknown generic function: %s"
+msgstr "E1558: Не распознана обобщённая функция %s"
+
+#, c-format
+msgid "E1559: Type arguments missing for generic function '%s'"
+msgstr "E1559: Не указан тип аргументов для обобщённой функции '%s'"
+
+#, c-format
+msgid "E1560: Not a generic function: %s"
+msgstr "E1560: Не удалось распознать как обобщённую функцию %s"
+
+#, c-format
+msgid "E1561: Duplicate type variable name: %s"
+msgstr "E1561: Повтор наименования переменной типа %s"
+
+msgid "E1562: Diff anchors cannot be used with hidden diff windows"
+msgstr ""
+"E1562: Не допускается использовать привязки сравнения при наличии скрытых "
+"буферов в режиме сверки различий"
+
+msgid "E1563: Socket path is too big"
+msgstr "E1563: Маршрут к сокету слишком длинный"
+
+msgid "E1564: Socket name cannot have slashes in it without being a path"
+msgstr ""
+"E1564: В наименовании сокета не должно быть косой черты, если это не маршрут"
+
+msgid "E1565: Socket server is not online, call remote_startserver() first"
+msgstr ""
+"E1565: Сервер сокетов не подключен, вызовите функцию remote_startserver()"
+
+#, c-format
+msgid "E1566: Failed connecting to socket %s: %s"
+msgstr "E1566: Произошёл сбой при подключении к сокету %s: %s"
+
+msgid "E1567: Cannot start socket server, socket path is unavailable"
+msgstr ""
+"E1567: Не удалось запустить сервер сокетов, маршрут к сокету недействителен"
+
+#, c-format
+msgid "E1568: OSC command response timed out: %.*s"
+msgstr "E1568: Время ожидания ответа на команду OSC истекло: %.*s"
+
+msgid "E1569: Cannot use listener_add in a listener callback"
+msgstr ""
+"E1569: Функция listener_add() запрещена в самом обработчике обратного вызова"
+
+# Restorer: выводится, например, по команде `CTRL+g`, `g CTRL+g` и т. п.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "--No lines in buffer--"
 msgstr "-- Буфер не содержит текст --"
 
@@ -11885,12 +12128,31 @@ msgstr ""
 msgid "whether to use a popup menu for Insert mode completion"
 msgstr "использовать всплывающее меню при подстановке в режиме вставки"
 
+<<<<<<< HEAD
 msgid ""
 " \n"
 "popup menu item align order"
 msgstr ""
 " \n"
 "порядок показа элементов во всплывающем меню при подстановке"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "popup menu item align order"
+msgstr "порядок отображения элементов во всплывающем меню при подстановке"
+=======
+msgid ""
+" \n"
+"popup menu item align order"
+msgstr ""
+" \n"
+"порядок показа элементов во всплывающем меню при подстановке"
+
+msgid ""
+" \n"
+"use fuzzy collection for specific completion modes"
+msgstr ""
+" \n"
+"применять неполные коллекции для указанных режимов подстановки"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "options for the Insert mode completion info popup"
 msgstr "информация во всплывающем меню при подстановке в режиме вставки"
@@ -12408,6 +12670,11 @@ msgstr "задаёт символы, допустимые в наименованиях файлов"
 
 msgid "specifies the characters in an identifier"
 msgstr "задаёт символы, допустимые в идентификаторах"
+
+msgid "defines trigger strings for complete_match()"
+msgstr ""
+"задаёт символы, определяющие начальную позицию подстановки;\n"
+"применяется в функции complete_match()"
 
 msgid "specifies the characters in a keyword"
 msgstr "задаёт символы, допустимые в управляющих словах"

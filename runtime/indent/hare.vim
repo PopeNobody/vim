@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 vim9script
 
 # Vim indent file.
@@ -5,12 +6,28 @@ vim9script
 # Maintainer:  Amelia Clarke <selene@perilune.dev>
 # Last Change: 2026 Jan 24
 # Upstream:    https://git.sr.ht/~sircmpwn/hare.vim
+||||||| parent of 2ea917e02 (updated to match vim/master)
+" Vim indent file
+" Language:    Hare
+" Maintainer:  Amelia Clarke <selene@perilune.dev>
+" Last Change: 2024-04-14
+" Upstream:    https://git.sr.ht/~sircmpwn/hare.vim
+=======
+vim9script
+
+# Vim indent file.
+# Language:    Hare
+# Maintainer:  Amelia Clarke <selene@perilune.dev>
+# Last Change: 2025 Sep 06
+# Upstream:    https://git.sr.ht/~sircmpwn/hare.vim
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists('b:did_indent')
   finish
 endif
 b:did_indent = 1
 
+<<<<<<< HEAD
 # L0 -> Don't unindent lines that look like C labels.
 # :0 -> Don't indent `case` in match and switch expressions. This only affects
 #       lines containing `:` (that isn't part of `::`).
@@ -25,6 +42,23 @@ b:did_indent = 1
 # #1 -> Don't unindent lines starting with `#`.
 setlocal cinoptions=L0,:0,+0,(s,u0,U1,m1,j1,J1,*0,#1
 setlocal cinscopedecls=
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+# L0 -> Don't unindent lines that look like C labels.
+# :0 -> Don't indent `case` in match and switch expressions. This only affects
+#       lines containing `:` (that isn't part of `::`).
+# +0 -> Don't indent continuation lines.
+# (s -> Indent one level inside parens.
+# u0 -> Don't indent additional levels inside nested parens.
+# U1 -> Don't treat `(` any differently if it is at the start of a line.
+# m1 -> Indent lines starting with `)` the same as the matching `(`.
+# j1 -> Indent blocks one level inside parens.
+# J1 -> Indent structs and unions correctly.
+# *0 -> Don't search for unclosed C-style block comments.
+# #1 -> Don't unindent lines starting with `#`.
+setlocal cinoptions=L0,:0,+0,(s,u0,U1,m1,j1,J1,*0,#1
+setlocal cinscopedecls=
+>>>>>>> 2ea917e02 (updated to match vim/master)
 setlocal indentexpr=GetHareIndent()
 setlocal indentkeys=0{,0},0),0],!^F,o,O,e,0=case
 setlocal nolisp
@@ -54,6 +88,7 @@ def GetHareIndent(): number
       return pindent
     endif
 
+<<<<<<< HEAD
     # If the previous line started the block, use the same indent.
     if pline =~ '{$'
       if pline =~ '\v<%(match|switch)>[^(]*\('
@@ -61,6 +96,30 @@ def GetHareIndent(): number
       endif
       return pindent - GetValue('hare_indent_match_switch', 1, 1, 2)
         * shiftwidth()
+||||||| parent of 2ea917e02 (updated to match vim/master)
+    " If the previous line started a block, deindent by one shiftwidth.
+    " This handles the first case in a switch/match block.
+    if prevline =~# '\v\{\s*(//.*)?$'
+      return FloorCindent(v:lnum) - shiftwidth()
+    end
+
+    " If the previous line ended in a semicolon and the line before that wasn't
+    " a case, deindent by one shiftwidth.
+    if prevline =~# '\v;\s*(//.*)?$' && prevprevline !~# '\v\=\>\s*(//.*)?$'
+      return FloorCindent(v:lnum) - shiftwidth()
+    end
+
+    let l:indent = FloorCindent(v:lnum)
+
+    " If a normal cindent would indent the same amount as the previous line,
+    " deindent by one shiftwidth. This fixes some issues with `case let` blocks.
+    if l:indent == indent(prevlnum)
+      return l:indent - shiftwidth()
+=======
+    # If the previous line started the block, use the same indent.
+    if pline =~ '{$'
+      return pindent
+>>>>>>> 2ea917e02 (updated to match vim/master)
     endif
 
     # If the current line contains a `:` that is not part of `::`, use the

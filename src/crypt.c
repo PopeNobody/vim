@@ -77,7 +77,13 @@ typedef struct {
 static int crypt_sodium_init_(cryptstate_T *state, char_u *key, crypt_arg_T *arg);
 static long crypt_sodium_buffer_decode(cryptstate_T *state, char_u *from, size_t len, char_u **buf_out, int last);
 static long crypt_sodium_buffer_encode(cryptstate_T *state, char_u *from, size_t len, char_u **buf_out, int last);
+<<<<<<< HEAD
 #if defined(FEAT_SODIUM)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_SODIUM) || defined(PROTO)
+=======
+# if defined(FEAT_SODIUM)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 static void crypt_long_long_to_char(long long n, char_u *s);
 static void crypt_int_to_char(int n, char_u *s);
 static long long crypt_char_to_long_long(char_u *s);
@@ -1287,7 +1293,13 @@ crypt_sodium_buffer_decode(
 #endif
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_SODIUM)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_SODIUM) || defined(PROTO)
+=======
+# if defined(FEAT_SODIUM)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     void
 crypt_sodium_lock_key(char_u *key)
 {
@@ -1319,7 +1331,13 @@ crypt_sodium_randombytes_random(void)
     return randombytes_random();
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_EVAL)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_EVAL) || defined(PROTO)
+=======
+#if defined(FEAT_EVAL)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     static void
 crypt_sodium_report_hash_params(
 	unsigned long long opslimit,

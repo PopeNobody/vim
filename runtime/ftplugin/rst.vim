@@ -4,8 +4,13 @@
 " Original Maintainer: Nikolai Weibull <now@bitwi.se>
 " Website: https://github.com/marshallward/vim-restructuredtext
 " Latest Revision: 2020-03-31
+<<<<<<< HEAD
 " 2025 Oct 13 by Vim project: update b:undo_ftplugin #18566
 " 2026 Jan 11 by Vim project: set suffixesadd #19149
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+" 2025 Oct 13 by Vim project: update b:undo_ftplugin #18566
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists("b:did_ftplugin")
     finish
@@ -20,7 +25,13 @@ if !exists('g:rst_fold_enabled')
   let g:rst_fold_enabled = 0
 endif
 
+<<<<<<< HEAD
 let b:undo_ftplugin = "setlocal comments< commentstring< expandtab< formatoptions< suffixesadd<"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+let b:undo_ftplugin = "setl com< cms< et< fo<"
+=======
+let b:undo_ftplugin = "setlocal comments< commentstring< expandtab< formatoptions<"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 setlocal comments=fb:.. commentstring=..\ %s expandtab
 setlocal formatoptions+=tcroql

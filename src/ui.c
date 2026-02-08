@@ -406,6 +406,7 @@ inchar_loop(
 # endif
 
 	if ((resize_func != NULL && resize_func(TRUE))
+<<<<<<< HEAD
 # if defined(FEAT_CLIENTSERVER) && defined(UNIX)
 		|| (
 #  ifdef FEAT_X11
@@ -422,6 +423,29 @@ inchar_loop(
 		)
 # endif
 # ifdef MESSAGE_QUEUE
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_CLIENTSERVER) && defined(UNIX)
+		|| server_waiting()
+#endif
+#ifdef MESSAGE_QUEUE
+=======
+#if defined(FEAT_CLIENTSERVER) && defined(UNIX)
+		|| (
+# ifdef FEAT_X11
+		    (clientserver_method == CLIENTSERVER_METHOD_X11 &&
+		    server_waiting())
+# endif
+# if defined(FEAT_X11) && defined(FEAT_SOCKETSERVER)
+		    ||
+# endif
+# ifdef FEAT_SOCKETSERVER
+		    (clientserver_method == CLIENTSERVER_METHOD_SOCKET &&
+		     socket_server_waiting_accept())
+# endif
+		)
+#endif
+#ifdef MESSAGE_QUEUE
+>>>>>>> 2ea917e02 (updated to match vim/master)
 		|| interrupted
 # endif
 		|| wait_time > 0
@@ -777,7 +801,13 @@ vim_is_input_buf_empty(void)
     return (inbufcount == 0);
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_OLE)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_OLE) || defined(PROTO)
+=======
+#if defined(FEAT_OLE)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     int
 vim_free_in_input_buf(void)
 {
@@ -785,7 +815,13 @@ vim_free_in_input_buf(void)
 }
 # endif
 
+<<<<<<< HEAD
 # if defined(FEAT_GUI_GTK)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_GUI_GTK) || defined(PROTO)
+=======
+#if defined(FEAT_GUI_GTK)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     int
 vim_used_in_input_buf(void)
 {

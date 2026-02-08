@@ -84,10 +84,19 @@ jobs:
             architecture: arm64
           - features: normal
             compiler: gcc
+<<<<<<< HEAD
             extra: [vimtags, proto, preproc_indent, encoding]
           - features: huge
             compiler: gcc
             extra: [no_x11_wl]
+||||||| parent of 2ea917e02 (updated to match vim/master)
+            extra: [vimtags]
+=======
+            extra: [vimtags, proto]
+          - features: huge
+            compiler: gcc
+            extra: [no_x11_wl]
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
     steps:
       - name: Checkout repository from github
@@ -354,6 +363,7 @@ jobs:
             true
           )
 
+<<<<<<< HEAD
       - name: Generate Proto files
         if: contains(matrix.extra, 'proto')
         run: |
@@ -384,6 +394,18 @@ jobs:
             true
           )
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+      - name: Generate Proto files
+        if: contains(matrix.extra, 'proto')
+        run: |
+          # This will exit with an error code if the generated proto files differ from source
+          (
+            git diff --exit-code -- src/proto/
+            true
+          )
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
       - name: Generate gcov files
         if: matrix.coverage
         run: |

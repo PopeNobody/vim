@@ -799,7 +799,13 @@ timer_valid(timer_T *timer)
     return FALSE;
 }
 
+<<<<<<< HEAD
 #  if defined(EXITFREE)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(EXITFREE) || defined(PROTO)
+=======
+# if defined(EXITFREE)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     void
 timer_free_all(void)
 {

@@ -1028,9 +1028,19 @@ static digr_T digraphdefault[] = {
 	{'T', 'R', 0x2315},
 	{'I', 'u', 0x2320},
 	{'I', 'l', 0x2321},
+<<<<<<< HEAD
 	{'<', '[', 0x27e8},
 	{']', '>', 0x27e9},
 # define DG_START_OTHER2 0x2423
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	{'<', '/', 0x2329},
+	{'/', '>', 0x232a},
+#   define DG_START_OTHER2 0x2423
+=======
+	{'<', '[', 0x27e8},
+	{']', '>', 0x27e9},
+#   define DG_START_OTHER2 0x2423
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	{'V', 's', 0x2423},
 	{'1', 'h', 0x2440},
 	{'3', 'h', 0x2441},
@@ -1971,8 +1981,16 @@ printdigraph(digr_T *dp, result_T *previous)
 	    }
 	*previous = dp->result;
     }
+<<<<<<< HEAD
 # endif
     if (msg_col > cmdline_width - list_width)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#endif
+    if (msg_col > Columns - list_width)
+=======
+#endif
+    if (msg_col > cmdline_width - list_width)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	msg_putchar('\n');
     if (msg_col)
 	while (msg_col % list_width != 0)

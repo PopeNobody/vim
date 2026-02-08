@@ -14,6 +14,7 @@
   depending upon how much time is spent with experimentation.
 
 
+<<<<<<< HEAD
 # Lesson 2.1.1: MASTERING TEXT OBJECTS
 
    ** Operate on logical text blocks with precision using text objects **
@@ -50,6 +51,46 @@ Final exercise: (Modify "this" text) by [applying {various} operations]<
 
 
 # Lesson 2.1.2: THE NAMED REGISTERS
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# Lesson 2.1.1: THE NAMED REGISTERS
+=======
+# Lesson 2.1.1: MASTERING TEXT OBJECTS
+
+   ** Operate on logical text blocks with precision using text objects **
+
+  1. Practice word operations:
+     - Place cursor on any word in the line below
+     - Type `diw`{normal} to delete INNER word (word without surrounding space)
+     - Type `daw`{normal} to delete A WORD (including trailing whitespace)
+     - Try with other operators: `ciw`{normal} (change), `yiw`{normal} (yank),
+        `gqiw`{normal} (format)
+
+Practice on: "Vim's", (text_object), and 'powerful' words here.
+
+  2. Work with bracketed content:
+     - Put cursor inside any () {} [] <> pair below
+     - Type `di(`{normal} or `dib`{normal} (delete inner bracket)
+     - Type `da(`{normal} or `dab`{normal} (delete around brackets)
+     - Try same with `i"`{normal}/`a"`{normal} for quotes, `it`{normal}/`at`{normal}  for HTML/XML tags
+
+Test cases: {curly}, [square], <angle>, and "quoted" items.
+
+  3. Paragraph and sentence manipulation:
+     - Use `dip`{normal} to delete inner paragraph (cursor anywhere in paragraph)
+     - Use `vap`{normal} to visually select entire paragraph
+     - Try `das`{normal} to delete a sentence (works between .!? punctuation)
+
+  4. Advanced combinations:
+     - `ciwnew<ESC>`{normal} - Change current word to "new"
+     - `yss"<ESC>`{normal}   - Wrap entire line in quotes (vim-surround plugin style)
+     - `gUit`{normal}        - Uppercase inner HTML tag content
+     - `va"p`{normal}        - Select quoted text and paste over it
+
+Final exercise: (Modify "this" text) by [applying {various} operations]<
+
+
+# Lesson 2.1.2: THE NAMED REGISTERS
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ** Store two yanked words concurrently and then paste them **
 
@@ -256,10 +297,22 @@ REFERENCE: [Marks](marks)
   4. Change a whole word from anywhere within a word: `ciw`{normal}
   5. Insert text directly from registers in insert mode: `<CTRL-R>a`{normal}
 
+<<<<<<< HEAD
   6. Insert the results of simple arithmetic operations:
      `<CTRL-R>=`{normal}60\*60`<ENTER>`{normal} in insert mode
   7. Insert the results of system calls:
      `<CTRL-R>=`{normal}`system('ls -1')`{vim}`<ENTER>`{normal} in insert mode
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Insert the results of simple arithmetic operations:
+     `<CTRL-r>=`{normal}60\*60 `<ENTER>`{normal} in insert mode
+  6. Insert the results of system calls:
+     `<CTRL-r>=`{normal}`system('ls -1')`{vim} in insert mode
+=======
+  6. Insert the results of simple arithmetic operations:
+     `<CTRL-r>=`{normal}60\*60`<ENTER>`{normal} in insert mode
+  7. Insert the results of system calls:
+     `<CTRL-r>=`{normal}`system('ls -1')`{vim}`<ENTER>`{normal} in insert mode
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   8. Inspect registers with `:reg`{vim}
   9. Learn the final destination of whole line deletions: `dd`{normal} in
@@ -269,6 +322,7 @@ REFERENCE: [Marks](marks)
  10. Learn the final destination of all yanks in the numbered registers and
      how ephemeral they are
 
+<<<<<<< HEAD
  11. Place marks from command mode `m[a-zA-Z0-9]`{normal}
  12. Move line-wise to a mark with `'`{normal}
 
@@ -277,6 +331,18 @@ REFERENCE: [Marks](marks)
      - `"_`{normal}    - Blackhole (discard deleted/yanked text)
      - `"=`{normal}    - Expression register
      - `"-`{normal}    - Small delete register
+||||||| parent of 2ea917e02 (updated to match vim/master)
+ 10. Place marks from command mode `m[a-zA-Z0-9]`{normal}
+ 11. Move line-wise to a mark with `'`{normal}
+=======
+ 11. Place marks from command mode `m[a-zA-Z0-9]`{normal}
+ 12. Move line-wise to a mark with `'`{normal}
+
+ 13. Special registers:
+     - `"+`{normal}/`"*`{normal} - System clipboard (OS dependent)
+     - `"_`{normal}    - Blackhole (discard deleted/yanked text)
+     - `"=`{normal}    - Expression register
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 # CONCLUSION

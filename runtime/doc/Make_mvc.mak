@@ -444,6 +444,7 @@ xxd-ru.UTF-8.1 : xxd-ru.1
 !ELSE
 # Conversion to UTF-8 encoding without BOM and with UNIX-like line ending
 	$(PS) $(PSFLAGS) \
+<<<<<<< HEAD
 		[IO.File]::ReadAllText(\"$?\", \
 		[Text.Encoding]::GetEncoding(20866)) ^| \
 		1>nul New-Item -Path . -Name $@ -ItemType file -Force
@@ -502,6 +503,14 @@ xxd-sv.UTF-8.1 : xxd-sv.1
 		[IO.File]::ReadAllText(\"$?\", \
 		[Text.Encoding]::GetEncoding(28599)) ^| \
 		1>nul New-Item -Path . -Name $@ -ItemType file -Force
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		[IO.File]::ReadAllText(\"$?\", [Text.Encoding]::GetEncoding(20866)) ^| \
+		1>nul New-Item -Force -Path . -ItemType file -Name $@
+=======
+		[IO.File]::ReadAllText(\"$?\", \
+		[Text.Encoding]::GetEncoding(20866)) ^| \
+		1>nul New-Item -Path . -Name $@ -ItemType file -Force
+>>>>>>> 2ea917e02 (updated to match vim/master)
 !ENDIF
 
 evim-tr.UTF-8.1 : evim-tr.1

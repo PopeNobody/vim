@@ -3,7 +3,13 @@ vim9script
 # Vim runtime support library
 #
 # Maintainer:   The Vim Project <https://github.com/vim/vim>
+<<<<<<< HEAD
 # Last Change:  2026 Jan 31
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# Last Change:  2025 Jan 29
+=======
+# Last Change:  2025 Aug 15
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 export def IsSafeExecutable(filetype: string, executable: string): bool
   if empty(exepath(executable))
@@ -127,6 +133,7 @@ def Viewer(): string
 enddef
 
 export def Open(file: string)
+<<<<<<< HEAD
   # disable shellslash for shellescape, required on Windows #17995
   if exists('+shellslash') && &shellslash
     &shellslash = false
@@ -137,6 +144,14 @@ export def Open(file: string)
     setlocal shell&
     defer setbufvar('%', '&shell', shell)
   endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+  # disable shellslash for shellescape, required on Windows #17995
+  if exists('+shellslash') && &shellslash
+    &shellslash = false
+    defer setbufvar('%', '&shellslash', true)
+  endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
   Launch($"{Viewer()} {shellescape(file, 1)}")
 enddef
 

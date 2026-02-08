@@ -159,6 +159,7 @@ g:rustfmt_emit_files~
 	determines whether to run rustfmt with '--emit=files' (when 1 is
 	provided) instead of '--write-mode=overwrite'. >
 	    let g:rustfmt_emit_files = 0
+<<<<<<< HEAD
 <
                                                        *g:rustfmt_detect_version*
 g:rustfmt_detect_version~
@@ -173,6 +174,17 @@ g:rustfmt_find_toml~
 	current path upwards.  Disabled by default for performance reasons
 >
 	    let g:rustfmt_find_toml = 1
+||||||| parent of 2ea917e02 (updated to match vim/master)
+
+=======
+<
+                                                       *g:rustfmt_detect_version*
+g:rustfmt_detect_version~
+	When set to 1, will try to parse the version output from "rustfmt".
+	Disabled by default for performance reasons
+>
+	    let g:rustfmt_detect_version = 1
+>>>>>>> 2ea917e02 (updated to match vim/master)
 <
                                                           *g:rust_playpen_url*
 g:rust_playpen_url~

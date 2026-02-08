@@ -496,8 +496,16 @@ compile_class_object_index(cctx_T *cctx, char_u **arg, type_T *type)
 	    // Trying to invoke an abstract method in a super class is not
 	    // allowed.
 	    semsg(_(e_abstract_method_str_direct), ufunc->uf_name,
+<<<<<<< HEAD
 		    ufunc->uf_defclass->class_name.string);
 	    goto done;
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		    ufunc->uf_defclass->class_name);
+	    return FAIL;
+=======
+		    ufunc->uf_defclass->class_name);
+	    goto done;
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	}
 
 	// A private object method can be used only inside the class where it
@@ -551,8 +559,16 @@ compile_class_object_index(cctx_T *cctx, char_u **arg, type_T *type)
 	    if (*name == '_' && !inside_class(cctx, cl))
 	    {
 		emsg_var_cl_define(e_cannot_access_protected_variable_str,
+<<<<<<< HEAD
 							m->ocm_name.string, 0, cl);
 		goto done;
+||||||| parent of 2ea917e02 (updated to match vim/master)
+							m->ocm_name, 0, cl);
+		return FAIL;
+=======
+							m->ocm_name, 0, cl);
+		goto done;
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	    }
 
 	    *arg = name_end;
@@ -596,8 +612,16 @@ compile_class_object_index(cctx_T *cctx, char_u **arg, type_T *type)
 	    if (*name == '_' && cctx->ctx_ufunc->uf_class != cl)
 	    {
 		emsg_var_cl_define(e_cannot_access_protected_variable_str,
+<<<<<<< HEAD
 							m->ocm_name.string, 0, cl);
 		goto done;
+||||||| parent of 2ea917e02 (updated to match vim/master)
+							m->ocm_name, 0, cl);
+		return FAIL;
+=======
+							m->ocm_name, 0, cl);
+		goto done;
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	    }
 
 	    *arg = name_end;

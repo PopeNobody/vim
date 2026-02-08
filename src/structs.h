@@ -1550,6 +1550,7 @@ typedef struct {
 #define TTFLAG_STATIC	    0x10    // one of the static types, e.g. t_any
 #define TTFLAG_CONST	    0x20    // cannot be changed
 #define TTFLAG_SUPER	    0x40    // object from "super".
+<<<<<<< HEAD
 #define TTFLAG_GENERIC	    0x80    // generic type
 #define TTFLAG_TUPLE_OK	    0x100   // tuple can be used for a list
 
@@ -1559,6 +1560,13 @@ typedef struct {
 // Type check flags
 #define TYPECHK_NUMBER_OK	0x1	// number is accepted for a float
 #define TYPECHK_TUPLE_OK	0x2	// tuple is accepted for a list
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#define TTFLAG_GENERIC	    0x80    // generic type
+
+#define IS_GENERIC_TYPE(type)	\
+    ((type->tt_flags & TTFLAG_GENERIC) == TTFLAG_GENERIC)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 typedef enum {
     VIM_ACCESS_PRIVATE,	// read/write only inside the class
@@ -2026,18 +2034,36 @@ struct ufunc_S
 				// copy_lambda_to_global_func()
 # define FC_LAMBDA   0x2000	// one line "return {expr}"
 
+<<<<<<< HEAD
 # define FC_OBJECT   0x4000	// object method
 # define FC_NEW	    0x8000	// constructor
 # define FC_ABSTRACT 0x10000	// abstract method
 # define FC_GENERIC  0x20000	// generic function
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#define FC_OBJECT   0x4000	// object method
+#define FC_NEW	    0x8000	// constructor
+#define FC_ABSTRACT 0x10000	// abstract method
+=======
+#define FC_OBJECT   0x4000	// object method
+#define FC_NEW	    0x8000	// constructor
+#define FC_ABSTRACT 0x10000	// abstract method
+#define FC_GENERIC  0x20000	// generic function
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 // Is "ufunc" an object method?
 # define IS_OBJECT_METHOD(ufunc) ((ufunc->uf_flags & FC_OBJECT) == FC_OBJECT)
 // Is "ufunc" a class new() constructor method?
 # define IS_CONSTRUCTOR_METHOD(ufunc) ((ufunc->uf_flags & FC_NEW) == FC_NEW)
 // Is "ufunc" an abstract class method?
+<<<<<<< HEAD
 # define IS_ABSTRACT_METHOD(ufunc) ((ufunc->uf_flags & FC_ABSTRACT) == FC_ABSTRACT)
 # define IS_GENERIC_FUNC(ufunc) (((ufunc)->uf_flags & FC_GENERIC) == FC_GENERIC)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#define IS_ABSTRACT_METHOD(ufunc) ((ufunc->uf_flags & FC_ABSTRACT) == FC_ABSTRACT)
+=======
+#define IS_ABSTRACT_METHOD(ufunc) ((ufunc->uf_flags & FC_ABSTRACT) == FC_ABSTRACT)
+#define IS_GENERIC_FUNC(ufunc) (((ufunc)->uf_flags & FC_GENERIC) == FC_GENERIC)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 # define MAX_FUNC_ARGS	20	// maximum number of function arguments
 # define VAR_SHORT_LEN	20	// short variable name length
@@ -4908,6 +4934,7 @@ typedef enum {
 #define DELETION_REGISTER	36
 #if defined(FEAT_CLIPBOARD) || defined(HAVE_CLIPMETHOD)
 # define STAR_REGISTER		37
+<<<<<<< HEAD
 # if defined(FEAT_X11) || defined(FEAT_WAYLAND)
 #  define PLUS_REGISTER	38
 #  define REAL_PLUS_REGISTER	PLUS_REGISTER
@@ -4917,8 +4944,29 @@ typedef enum {
 // Make it so that if clipmethod is "none", the plus register is not available,
 // but if clipmethod is a provider, then expose the plus register for use.
 #   define REAL_PLUS_REGISTER	38
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#  ifdef FEAT_X11
+#   define PLUS_REGISTER	38
+=======
+#  if defined(FEAT_X11) || defined(FEAT_WAYLAND)
+#   define PLUS_REGISTER	38
+#   define REAL_PLUS_REGISTER	PLUS_REGISTER
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #  else
+<<<<<<< HEAD
 #   define REAL_PLUS_REGISTER	STAR_REGISTER
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#   define PLUS_REGISTER	STAR_REGISTER	    // there is only one
+=======
+#   define PLUS_REGISTER	STAR_REGISTER	    // there is only one
+#   ifdef FEAT_EVAL
+// Make it so that if clipmethod is "none", the plus register is not available,
+// but if clipmethod is a provider, then expose the plus register for use.
+#    define REAL_PLUS_REGISTER	38
+#   else
+#    define REAL_PLUS_REGISTER	STAR_REGISTER
+#   endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #  endif
 # endif
 #endif

@@ -1,7 +1,14 @@
 " Vim filetype plugin file
 " Language:	C
 " Maintainer:	The Vim Project <https://github.com/vim/vim>
+<<<<<<< HEAD
 " Last Change:	2026 Feb 3
+||||||| parent of 2ea917e02 (updated to match vim/master)
+" Last Change:	2023 Aug 22
+"		2024 Jun 02 by Riley Bruins <ribru17@gmail.com> ('commentstring')
+=======
+" Last Change:	2025 Aug 08
+>>>>>>> 2ea917e02 (updated to match vim/master)
 " Former Maintainer:	Bram Moolenaar <Bram@vim.org>
 
 " Only do this when not done yet for this buffer

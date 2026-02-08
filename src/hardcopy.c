@@ -939,7 +939,13 @@ hardcopy_line(
     return col;
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_POSTSCRIPT)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_POSTSCRIPT) || defined(PROTO)
+=======
+# if defined(FEAT_POSTSCRIPT)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 /*
  * PS printer stuff.

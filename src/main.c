@@ -436,11 +436,21 @@ main
     // Source startup scripts.
     source_startup_scripts(&params);
 
+<<<<<<< HEAD
 #  ifdef FEAT_EVAL
     set_vim_var_nr(VV_VIM_DID_INIT, 1L);
 #  endif
 
 #  ifdef FEAT_MZSCHEME
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#ifdef FEAT_MZSCHEME
+=======
+#ifdef FEAT_EVAL
+    set_vim_var_nr(VV_VIM_DID_INIT, 1L);
+#endif
+
+#ifdef FEAT_MZSCHEME
+>>>>>>> 2ea917e02 (updated to match vim/master)
     /*
      * Newer version of MzScheme (Racket) require earlier (trampolined)
      * initialisation via scheme_main_setup.
@@ -704,6 +714,30 @@ vim_main2(void)
 # ifdef HAVE_CLIPMETHOD
     choose_clipmethod();
 # endif
+
+#ifdef FEAT_WAYLAND
+# ifdef FEAT_GUI
+    if (!gui.in_use)
+# endif
+    {
+	sprintf(wayland_vim_special_mime, "application/x-vim-instance-%ld",
+		mch_get_pid());
+
+	if (wayland_init_connection(wayland_display_name) == OK)
+	{
+	    TIME_MSG("connected to Wayland display");
+
+# ifdef FEAT_WAYLAND_CLIPBOARD
+	    if (clip_init_wayland() == OK)
+		TIME_MSG("setup Wayland clipboard");
+# endif
+	}
+    }
+#endif
+
+#ifdef HAVE_CLIPMETHOD
+    choose_clipmethod();
+#endif
 
     /*
      * If "-" argument given: Read file from stdin.
@@ -2120,6 +2154,7 @@ command_line_scan(mparm_T *parmp)
 	{
 	    want_argument = FALSE;
 	    c = argv[0][argv_idx++];
+<<<<<<< HEAD
 # if defined( VMS)
 	    /* 2025-05-13  SMS
 	     * On sufficiently recent non-VAX systems, case preservation
@@ -2133,6 +2168,23 @@ command_line_scan(mparm_T *parmp)
 	     * DCL upcases the command line, and the C RTL downcases it.
 	     * I would not say "only uses upper case command lines".
 	     */
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#ifdef VMS
+=======
+#if defined( VMS)
+	    /* 2025-05-13  SMS
+	     * On sufficiently recent non-VAX systems, case preservation
+	     * of the command line is possible/routine.  And quotation
+	     * always works, and is the expected method in such cases.
+	     * However, leaving this slash-prefix scheme available is
+	     * nearly harmless.  But note that it doesn't help with the
+	     * case of other command-line arguments, such as file names.
+	     * For details, see os_vms.c:vms_init().
+	     * On VAX and old non-VAX systems, or with SET PROC/PARSE=TRAD,
+	     * DCL upcases the command line, and the C RTL downcases it.
+	     * I would not say "only uses upper case command lines".
+	     */
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	    /*
 	     * VMS only uses upper case command lines.  Interpret "-X" as "-x"
 	     * and "-/X" as "-X".
@@ -2142,12 +2194,25 @@ command_line_scan(mparm_T *parmp)
 		c = argv[0][argv_idx++];
 		c = TOUPPER_ASC(c);
 	    }
+<<<<<<< HEAD
 	    /* Note that although DCL might upcase things, the C RTL
 	     * will only downcase them, so there should be no need for
 	     * the following (additional?) downcasing (which spoils the
 	     * preserve-case results):
 	     */
 # endif /* defined( VMS) */
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	    else
+		c = TOLOWER_ASC(c);
+#endif
+=======
+	    /* Note that although DCL might upcase things, the C RTL
+	     * will only downcase them, so there should be no need for
+	     * the following (additional?) downcasing (which spoils the
+	     * preserve-case results):
+	     */
+#endif /* defined( VMS) */
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	    switch (c)
 	    {
 	    case NUL:		// "vim -"  read from stdin
@@ -2244,11 +2309,21 @@ command_line_scan(mparm_T *parmp)
 		else if (STRNICMP(argv[0] + argv_idx, "serverlist", 10) == 0)
 		    ; // already processed -- no arg
 		else if (STRNICMP(argv[0] + argv_idx, "servername", 10) == 0
+<<<<<<< HEAD
 		       || STRNICMP(argv[0] + argv_idx, "serversend", 10) == 0
 #  if defined(FEAT_X11) && defined(FEAT_SOCKETSERVER)
 		       || STRNICMP(argv[0] + argv_idx, "clientserver", 12) == 0
 #  endif
 		       )
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		       || STRNICMP(argv[0] + argv_idx, "serversend", 10) == 0)
+=======
+		       || STRNICMP(argv[0] + argv_idx, "serversend", 10) == 0
+# if defined(FEAT_X11) && defined(FEAT_SOCKETSERVER)
+		       || STRNICMP(argv[0] + argv_idx, "clientserver", 12) == 0
+# endif
+		       )
+>>>>>>> 2ea917e02 (updated to match vim/master)
 		{
 		    // already processed -- snatch the following arg
 		    if (argc > 1)
@@ -2529,6 +2604,11 @@ command_line_scan(mparm_T *parmp)
 # if defined(FEAT_WAYLAND)
 		wayland_no_connect = TRUE;
 # endif
+		break;
+	    case 'Y':		// "-Y" don't connect to Wayland compositor
+#if defined(FEAT_WAYLAND)
+		wayland_no_connect = TRUE;
+#endif
 		break;
 
 	    case 'Z':		// "-Z"  restricted mode
@@ -3653,10 +3733,21 @@ usage(void)
 	    break;
 	mch_msg(_("\n   or:"));
     }
+<<<<<<< HEAD
 # if defined( VMS)
     mch_msg(_("\nWhere command is down-cased, prepend / (like: -/R) to treat flag as upper-case."));
     mch_msg(_("\nOr, where supported, SET PROC/PARSE=EXT, or else quote upper-case material."));
 # endif /* defined( VMS) */
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#ifdef VMS
+    mch_msg(_("\nWhere case is ignored prepend / to make flag upper case"));
+#endif
+=======
+#if defined( VMS)
+    mch_msg(_("\nWhere command is down-cased, prepend / (like: -/R) to treat flag as upper-case."));
+    mch_msg(_("\nOr, where supported, SET PROC/PARSE=EXT, or else quote upper-case material."));
+#endif /* defined( VMS) */
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
     mch_msg(_("\n\nArguments:\n"));
     main_msg(_("--\t\t\tOnly file names after this"));
@@ -3735,6 +3826,7 @@ usage(void)
     main_msg(_("-display <display>\tConnect Vim to this particular X-server"));
 #  endif
     main_msg(_("-X\t\t\tDo not connect to X server"));
+<<<<<<< HEAD
 # endif
 # if defined(FEAT_WAYLAND)
     main_msg(_("-Y\t\t\tDo not connect to Wayland compositor"));
@@ -3743,6 +3835,19 @@ usage(void)
 #  if defined(FEAT_X11) && defined(FEAT_SOCKETSERVER)
     main_msg(_("--clientserver <socket|x11> Backend for clientserver communication"));
 #  endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#endif
+#ifdef FEAT_CLIENTSERVER
+=======
+#endif
+#if defined(FEAT_WAYLAND)
+    main_msg(_("-Y\t\t\tDo not connect to Wayland compositor"));
+#endif
+#ifdef FEAT_CLIENTSERVER
+# if defined(FEAT_X11) && defined(FEAT_SOCKETSERVER)
+    main_msg(_("--clientserver <socket|x11> Backend for clientserver communication"));
+# endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
     main_msg(_("--remote <files>\tEdit <files> in a Vim server if possible"));
     main_msg(_("--remote-silent <files>  Same, don't complain if there is no server"));
     main_msg(_("--remote-wait <files>  As --remote but wait for files to have been edited"));

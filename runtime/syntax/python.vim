@@ -1,10 +1,18 @@
 " Vim syntax file
 " Language:	Python
 " Maintainer:	Zvezdan Petkovic <zpetkovic@acm.org>
+<<<<<<< HEAD
 " Last Change:	2025 Sep 08
 " 2025 Sep 25 by Vim Project: fix wrong type highlighting #18394
 " 2025 Dec 03 by Vim Project: highlight t-strings #18679
 " 2026 Jan 26 by Vim Project: highlight constants #18922
+||||||| parent of 2ea917e02 (updated to match vim/master)
+" Last Change:	2023 Feb 28
+=======
+" Last Change:	2025 Sep 08
+" 2025 Sep 25 by Vim Project: fix wrong type highlighting #18394
+" 2025 Dec 03 by Vim Project: highlight t-strings #18679
+>>>>>>> 2ea917e02 (updated to match vim/master)
 " Credits:	Neil Schemenauer <nas@python.ca>
 "		Dmitry Vasiliev
 "		Rob B

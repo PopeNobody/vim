@@ -3,8 +3,13 @@
 " Maintainer:   @pbnj-dragon
 " Last Change:  2024 Nov 07
 "		2024 Nov 19 by the Vim Project (properly escape makeprg setting)
+<<<<<<< HEAD
 "		2025 Nov 06 by the Vim Project (do not set buffer-local makeprg)
 "		2024 Dec 24 by the Vim Project (mute Found messages)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+"		2025 Nov 06 by the Vim Project (do not set buffer-local makeprg)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 if exists("current_compiler") | finish | endif
 let current_compiler = "ruff"

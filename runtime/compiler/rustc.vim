@@ -2,8 +2,13 @@
 " Compiler:         Rust Compiler
 " Maintainer:       Chris Morgan <me@chrismorgan.info>
 " Latest Revision:  2023-09-11
+<<<<<<< HEAD
 " 2025 Nov 15 by Vim project: remove test for Vim patch 7.4.191
 " 2025 Dec 18 by Vim project: detect more errors #18957
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+" 2025 Nov 15 by Vim project: remove test for Vim patch 7.4.191
+>>>>>>> 2ea917e02 (updated to match vim/master)
 " For bugs, patches and license go to https://github.com/rust-lang/rust.vim
 
 if exists("current_compiler")

@@ -1363,7 +1363,13 @@ gui_mch_add_menu_item(vimmenu_T *menu, int idx)
     }
 }
 
+<<<<<<< HEAD
 # if (XmVersion <= 1002)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if (XmVersion <= 1002) || defined(PROTO)
+=======
+#if (XmVersion <= 1002)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * This function will destroy/create the popup menus dynamically,
  * according to the value of 'mousemodel'.
@@ -1450,7 +1456,13 @@ gui_mch_new_menu_font(void)
     ui_new_shellsize();
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_BEVAL_GUI)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_BEVAL_GUI) || defined(PROTO)
+=======
+#if defined(FEAT_BEVAL_GUI)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     void
 gui_mch_new_tooltip_font(void)
 {

@@ -1393,7 +1393,13 @@ expand_set_casemap(optexpand_T *args, int *numMatches, char_u ***matches)
 	    matches);
 }
 
+<<<<<<< HEAD
 #if defined(HAVE_CLIPMETHOD)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_CLIPBOARD) || defined(PROTO)
+=======
+#if defined(FEAT_CLIPBOARD)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     int
 expand_set_clipboard(optexpand_T *args, int *numMatches, char_u ***matches)
 {
@@ -1406,6 +1412,7 @@ expand_set_clipboard(optexpand_T *args, int *numMatches, char_u ***matches)
 }
 #endif
 
+<<<<<<< HEAD
 #ifdef HAVE_CLIPMETHOD
     char *
 did_set_clipmethod(optset_T *args UNUSED)
@@ -1474,6 +1481,77 @@ expand_set_clipmethod(optexpand_T *args, int *numMatches, char_u ***matches)
 }
 #endif
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef HAVE_CLIPMETHOD
+    char *
+did_set_clipmethod(optset_T *args UNUSED)
+{
+    return choose_clipmethod();
+}
+
+    int
+expand_set_clipmethod(optexpand_T *args, int *numMatches, char_u ***matches)
+{
+    // We want to expand using the predefined clipmethod values + clipboard
+    // provider names.
+    int		result;
+    char	**values;
+    int		count, pos = 0, start = 0;
+#ifdef FEAT_EVAL
+    dict_T	*providers = get_vim_var_dict(VV_CLIPPROVIDERS);
+#else
+    dict_T	*providers = NULL;
+#endif
+    hashtab_T	*ht = providers == NULL ? NULL : &providers->dv_hashtab;
+
+    count = (ht == NULL ? 0 : ht->ht_used);
+#ifdef FEAT_WAYLAND_CLIPBOARD
+    count++;
+    start++;
+#endif
+#ifdef FEAT_XCLIPBOARD
+    count++;
+    start++;
+#endif
+    values = ALLOC_MULT(char *, count + 1); // Add NULL terminator too
+
+    if (values == NULL)
+	return FAIL;
+
+#ifdef FEAT_WAYLAND_CLIPBOARD
+    values[pos++] = "wayland";
+#endif
+#ifdef FEAT_XCLIPBOARD
+    values[pos++] = "x11";
+#endif
+
+    if (ht != NULL)
+	for (long_u i = 0; i < ht->ht_mask + 1; i++)
+	{
+	    hashitem_T	*hi = ht->ht_array + i;
+
+	    if (!HASHITEM_EMPTY(hi))
+		values[pos++] = (char *)vim_strsave(hi->hi_key);
+	}
+    values[pos++] = NULL;
+
+    result = expand_set_opt_string(
+	    args,
+	    values,
+	    count,
+	    numMatches,
+	    matches);
+
+    for (int i = start; i < count; i++)
+	vim_free(values[i]);
+    vim_free(values);
+
+    return result;
+}
+#endif
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * The global 'listchars' or 'fillchars' option is changed.
  */

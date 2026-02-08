@@ -850,7 +850,13 @@ check_ei(char_u *ei)
     return OK;
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_SYN_HL)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_SYN_HL) || defined(PROTO)
+=======
+# if defined(FEAT_SYN_HL)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 /*
  * Add "what" to 'eventignore' to skip loading syntax highlighting for every

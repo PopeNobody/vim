@@ -2453,6 +2453,7 @@ popup_create(typval_T *argvars, typval_T *rettv, create_type_T type)
 	VIM_CLEAR(wp->w_border_highlight[i]);
     for (i = 0; i < 8; ++i)
 	wp->w_border_char[i] = 0;
+<<<<<<< HEAD
 
 #ifdef FEAT_QUICKFIX
     if (type == TYPE_INFO)
@@ -2468,6 +2469,24 @@ popup_create(typval_T *argvars, typval_T *rettv, create_type_T type)
     }
 #endif
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+
+# ifdef FEAT_QUICKFIX
+    if (type == TYPE_INFO)
+    {
+	wp->w_popup_pos = POPPOS_TOPLEFT;
+	if (mouse_has(MOUSE_INSERT))
+	{
+	    wp->w_popup_flags |= POPF_DRAG | POPF_RESIZE;
+	    wp->w_popup_close = POPCLOSE_BUTTON;
+	}
+	add_border_left_right_padding(wp);
+	parse_completepopup(wp);
+    }
+# endif
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
     wp->w_want_scrollbar = 1;
     wp->w_popup_fixed = 0;
     wp->w_filter_mode = MODE_ALL;
@@ -3575,7 +3594,13 @@ f_popup_getoptions(typval_T *argvars, typval_T *rettv)
 #endif
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_TERMINAL)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_TERMINAL) || defined(PROTO)
+=======
+# if defined(FEAT_TERMINAL)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Return TRUE if the current window is running a terminal in a popup window.
  * Return FALSE when the job has ended.
@@ -4986,7 +5011,13 @@ popup_set_title(win_T *wp)
     redraw_win_later(wp, UPD_VALID);
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_QUICKFIX)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_QUICKFIX) || defined(PROTO)
+=======
+# if defined(FEAT_QUICKFIX)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * If there is a preview window, update the title.
  * Used after changing directory.

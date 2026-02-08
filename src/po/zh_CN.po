@@ -17,10 +17,22 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Vim(Simplified Chinese)\n"
+<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2025-12-17 21:42+0800\n"
 "PO-Revision-Date: 2025-12-28 14:27+0800\n"
 "Last-Translator: Mao-Yining\n"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-06-24 13:26+0800\n"
+"PO-Revision-Date: 2006-04-21 14:00+0800\n"
+"Last-Translator: lilydjwg, Ada (Haowen) Yu\n"
+=======
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-16 15:05+0000\n"
+"PO-Revision-Date: 2006-04-21 14:00+0800\n"
+"Last-Translator: lilydjwg, Ada (Haowen) Yu\n"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "Language-Team: Simplified Chinese\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"

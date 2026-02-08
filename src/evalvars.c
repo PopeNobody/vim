@@ -418,7 +418,13 @@ eval_charconvert(
     return OK;
 }
 
+<<<<<<< HEAD
 #if defined(FEAT_POSTSCRIPT)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_POSTSCRIPT) || defined(PROTO)
+=======
+# if defined(FEAT_POSTSCRIPT)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     int
 eval_printexpr(char_u *fname, char_u *args)
 {
@@ -448,7 +454,13 @@ eval_printexpr(char_u *fname, char_u *args)
 }
 #endif
 
+<<<<<<< HEAD
 #if defined(FEAT_DIFF)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(FEAT_DIFF) || defined(PROTO)
+=======
+# if defined(FEAT_DIFF)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     void
 eval_diff(
     char_u	*origfile,

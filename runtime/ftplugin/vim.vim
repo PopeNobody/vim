@@ -5,6 +5,7 @@
 " Contributors:      Riley Bruins <ribru17@gmail.com> ('commentstring')
 "                    @Konfekt
 "                    @tpope (s:Help())
+<<<<<<< HEAD
 "                    @lacygoill
 " Last Change:       2025 Aug 07
 " 2025 Aug 06 by Vim Project (add gf maps #17881)
@@ -13,6 +14,15 @@
 " 2025 Aug 16 by Vim Project set com depending on Vim9 or legacy script
 " 2026 Jan 26 by Vim Project set path to common Vim directories #19219
 " 2026 Feb 03 by Vim Project update s:Help to improve detecting functions #19320
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+"                    @lacygoill
+" Last Change:       2025 Aug 07
+" 2025 Aug 06 by Vim Project (add gf maps #17881)
+" 2025 Aug 08 by Vim Project (add Vim script complete function #17871)
+" 2025 Aug 12 by Vim Project (improve vimgoto script #17970))
+" 2025 Aug 16 by Vim Project set com depending on Vim9 or legacy script
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 " Only do this when not done yet for this buffer
 if exists("b:did_ftplugin")
@@ -27,7 +37,13 @@ set cpo&vim
 
 if !exists('*VimFtpluginUndo')
   func VimFtpluginUndo()
+<<<<<<< HEAD
     setl fo< isk< com< tw< commentstring< include< define< keywordprg< omnifunc< path<
+||||||| parent of 2ea917e02 (updated to match vim/master)
+    setl fo< isk< com< tw< commentstring< include< define< keywordprg<
+=======
+    setl fo< isk< com< tw< commentstring< include< define< keywordprg< omnifunc<
+>>>>>>> 2ea917e02 (updated to match vim/master)
     sil! delc -buffer VimKeywordPrg
     if exists('b:did_add_maps')
       silent! nunmap <buffer> [[
@@ -90,10 +106,30 @@ if !exists("*" .. expand("<SID>") .. "Help")
       endif
     endif
 
+<<<<<<< HEAD
     if stridx(post, '(') == 0
       return topic .. '()'
     elseif pre =~# '^\s*:\=$' || pre =~# '\%(\\\||\)\@<!|\s*:\=$'
       return ':' .. topic
+||||||| parent of 2ea917e02 (updated to match vim/master)
+    let col = col('.') - 1
+    while col && getline('.')[col] =~# '\k'
+      let col -= 1
+    endwhile
+    let pre = col == 0 ? '' : getline('.')[0 : col]
+
+    let col = col('.') - 1
+    while col && getline('.')[col] =~# '\k'
+      let col += 1
+    endwhile
+    let post = getline('.')[col : -1]
+
+    if pre =~# '^\s*:\=$'
+      return ':'.topic
+=======
+    if pre =~# '^\s*:\=$' || pre =~# '\%(\\\||\)\@<!|\s*:\=$'
+      return ':' .. topic
+>>>>>>> 2ea917e02 (updated to match vim/master)
     elseif pre =~# '\<v:$'
       return 'v:' .. topic
     elseif pre =~# '<$'

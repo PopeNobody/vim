@@ -226,6 +226,7 @@ SRC_ALL =	\
 		src/testdir/samples/testa.zip \
 		src/testdir/sautest/autoload/*.vim \
 		src/testdir/silent.wav \
+<<<<<<< HEAD
 		src/testdir/test77a.com \
 		src/testdir/test77a.ok \
 		src/testdir/test[0-9]*.ok \
@@ -250,6 +251,37 @@ SRC_ALL =	\
 		src/testdir/util/window_manager.vim \
 		src/testdir/util/socketserver.vim \
 		src/testdir/viewdumps.vim \
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		src/testdir/popupbounce.vim \
+		src/testdir/crash/* \
+		src/testdir/ru_RU/LC_MESSAGES/Makefile \
+		src/testdir/ru_RU/LC_MESSAGES/__PACKAGE__.po \
+		src/testdir/ru_RU/LC_MESSAGES/__PACKAGE__.mo \
+=======
+		src/testdir/test77a.com \
+		src/testdir/test77a.ok \
+		src/testdir/test[0-9]*.ok \
+		src/testdir/test_*.vim \
+		src/testdir/testluaplugin/lua/testluaplugin/*.lua \
+		src/testdir/util/check.vim \
+		src/testdir/util/color_ramp.vim \
+		src/testdir/util/gen_opt_test.vim \
+		src/testdir/util/gui_init.vim \
+		src/testdir/util/gui_preinit.vim \
+		src/testdir/util/mouse.vim \
+		src/testdir/util/popupbounce.vim \
+		src/testdir/util/screendump.vim \
+		src/testdir/util/script_util.vim \
+		src/testdir/util/setup.vim \
+		src/testdir/util/setup_gui.vim \
+		src/testdir/util/shared.vim \
+		src/testdir/util/summarize.vim \
+		src/testdir/util/term_util.vim \
+		src/testdir/util/view_util.vim \
+		src/testdir/util/vim9.vim \
+		src/testdir/util/window_manager.vim \
+		src/testdir/viewdumps.vim \
+>>>>>>> 2ea917e02 (updated to match vim/master)
 		src/proto.h \
 		src/protodef.h \
 		src/proto/gen_prototypes.py \

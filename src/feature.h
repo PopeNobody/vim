@@ -953,6 +953,7 @@
 #endif
 
 /*
+<<<<<<< HEAD
  * +socketserver	 Use UNIX domain sockets for clientserver communication
  */
 #if defined(UNIX) && defined(WANT_SOCKETSERVER)
@@ -960,6 +961,17 @@
 #endif
 
 /*
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+ * +socketserver	 Use UNIX domain sockets for clientserver communication
+ */
+#if defined(UNIX) && (defined(WANT_SOCKETSERVER) || \
+	(defined(MAYBE_SOCKETSERVER) && !defined(HAVE_X11)))
+#define FEAT_SOCKETSERVER
+#endif
+
+/*
+>>>>>>> 2ea917e02 (updated to match vim/master)
  * +clientserver	Remote control via the remote_send() function
  *			and the --remote argument
  */

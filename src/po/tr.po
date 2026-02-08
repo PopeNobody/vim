@@ -1,15 +1,37 @@
 # Turkish translations for Vim
 # Vim Türkçe çevirileri
+<<<<<<< HEAD
 # Copyright (C) 2019-2026 Emir SARI <emir_sari@icloud.com>
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# Copyright (C) 2019-2023 Emir SARI <emir_sari@icloud.com>
+=======
+# Copyright (C) 2019-2025 Emir SARI <emir_sari@icloud.com>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 # This file is distributed under the same license as the Vim package.
+<<<<<<< HEAD
 # Emir SARI <emir_sari@icloud.com>, 2019-2026
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# Emir SARI <emir_sari@icloud.com>, 2019-2023
+=======
+# Emir SARI <emir_sari@icloud.com>, 2019-2025
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Vim Turkish Localization Project\n"
+<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2026-01-06 14:41+0000\n"
 "PO-Revision-Date: 2026-02-04 20:00+0300\n"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-23 23:36+0300\n"
+"PO-Revision-Date: 2025-02-23 23:45+0300\n"
+=======
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-06 18:09+0300\n"
+"PO-Revision-Date: 2025-07-06 05:10+0300\n"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <https://github.com/bitigchi/vim>\n"
 "Language: tr\n"
@@ -154,12 +176,24 @@ msgid "Top"
 msgstr "Baş"
 
 #, c-format
+<<<<<<< HEAD
 msgid "%d%%"
 msgstr "%%%d"
 
 #, c-format
 msgid "%3s"
 msgstr "%3s"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "%s%d%%"
+msgstr "%s%%%d"
+=======
+msgid "%d%%"
+msgstr "%%%d"
+
+#, c-format
+msgid "%2s"
+msgstr "%2s"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 #, c-format
 msgid " (%d of %d)"
@@ -890,8 +924,20 @@ msgstr[1] "+-%s%3ld satır: "
 msgid "Not enough memory to set references, garbage collection aborted!"
 msgstr "Referansları ayarlamak için yetersiz bellek, atık toplama durduruldu"
 
-msgid "No match at cursor, finding next"
-msgstr "İmleç konumunda eşleşme bulunamadı, sonraki bulunuyor"
+msgid "Vim: Received \"die\" request from session manager\n"
+msgstr "Vim: Oturum yöneticisinden işi sonlandırma isteği geldi\n"
+
+msgid "Close tab"
+msgstr "Sekmeyi kapat"
+
+msgid "New tab"
+msgstr "Yeni sekme"
+
+msgid "Open Tab..."
+msgstr "Sekme Aç..."
+
+msgid "Vim: Main window unexpectedly destroyed\n"
+msgstr "Vim: Ana pencere beklenmedik bir biçimde gitti\n"
 
 msgid "_Save"
 msgstr "_Kaydet"
@@ -967,21 +1013,6 @@ msgstr "Tümünü Değiştir"
 
 msgid "_Close"
 msgstr "K_apat"
-
-msgid "Vim: Received \"die\" request from session manager\n"
-msgstr "Vim: Oturum yöneticisinden işi sonlandırma isteği geldi\n"
-
-msgid "Close tab"
-msgstr "Sekmeyi kapat"
-
-msgid "New tab"
-msgstr "Yeni sekme"
-
-msgid "Open Tab..."
-msgstr "Sekme Aç..."
-
-msgid "Vim: Main window unexpectedly destroyed\n"
-msgstr "Vim: Ana pencere beklenmedik bir biçimde gitti\n"
 
 msgid "&Filter"
 msgstr "&Süz"
@@ -1086,6 +1117,9 @@ msgstr "Biçem:"
 
 msgid "Size:"
 msgstr "Büyüklük:"
+
+msgid "No match at cursor, finding next"
+msgstr "İmleç konumunda eşleşme bulunamadı, sonraki bulunuyor"
 
 #, c-format
 msgid "Page %d"
@@ -1740,12 +1774,19 @@ msgstr "-display <görüntü>\tVim'i bu belirtilen X sunucusuna bağla"
 msgid "-X\t\t\tDo not connect to X server"
 msgstr "-X\t\t\tX sunucusuna bağlama"
 
+<<<<<<< HEAD
 msgid "-Y\t\t\tDo not connect to Wayland compositor"
 msgstr "-X\t\t\tWayland bileşikleştiricisine bağlama"
 
 msgid "--clientserver <socket|x11> Backend for clientserver communication"
 msgstr "--clientserver <yuva|x11> İstemci-sunucu iletişimi için arka uç"
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "-Y\t\t\tDo not connect to Wayland compositor"
+msgstr "-X\t\t\tWayland bileşikleştiricisine bağlama"
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "--remote <files>\tEdit <files> in a Vim server if possible"
 msgstr "--remote <dosya>\tOlanaklıysa <dosya>'yı bir Vim sunucusunda düzenle"
 
@@ -2697,15 +2738,15 @@ msgstr "\"%s\" dosyası açılamıyor"
 msgid "cannot have both a list and a \"what\" argument"
 msgstr "ya birinci ya da son argüman belirtilmelidir"
 
-msgid "Switching to backtracking RE engine for pattern: "
-msgstr "Şu dizgi için düzenli ifade iz sürme motoruna geçiliyor: "
-
 msgid "External submatches:\n"
 msgstr "Dış alteşleşmeler:\n"
 
 msgid "Could not open temporary log file for writing, displaying on stderr... "
 msgstr ""
 "Geçici günlük dosyası yazma için açılamıyor, stderr'de görüntüleniyor... "
+
+msgid "Switching to backtracking RE engine for pattern: "
+msgstr "Şu dizgi için düzenli ifade iz sürme motoruna geçiliyor: "
 
 #, c-format
 msgid " into \"%c"
@@ -8142,8 +8183,16 @@ msgid "E1238: Blob required for argument %d"
 msgstr "E1238: %d argümanı için ikili nesne gerekiyor"
 
 #, c-format
+<<<<<<< HEAD
 msgid "E1239: Invalid value for blob: 0x%lX"
 msgstr "E1239: İkili nesne için geçersiz değer: 0x%lX"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "E1239: Invalid value for blob: %d"
+msgstr "E1239: İkili geniş nesne için geçersiz değer: %d"
+=======
+msgid "E1239: Invalid value for blob: %d"
+msgstr "E1239: İkili nesne için geçersiz değer: %d"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "E1240: Resulting text too long"
 msgstr "E1240: Ortaya çıkan metin pek uzun"
@@ -8932,6 +8981,7 @@ msgid "E1514: 'findfunc' did not return a List type"
 msgstr "E1514: 'findfunc' bir liste türü döndürmedi"
 
 #, c-format
+<<<<<<< HEAD
 msgid "E1515: Unable to convert from '%s' encoding"
 msgstr "E1515: '%s' kodlamasından dönüştürülemiyor"
 
@@ -9130,6 +9180,125 @@ msgstr ""
 
 msgid "E1571: Must specify at least one callback for redraw_listener_add"
 msgstr "E1571: redraw_listener_add için en az bir geri çağrı belirtilmelidir"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "E1515: Unable to convert %s '%s' encoding"
+msgstr "E1515: %s '%s' kodlamasına dönüştürülemiyor"
+=======
+msgid "E1515: Unable to convert from '%s' encoding"
+msgstr "E1515: '%s' kodlamasından dönüştürülemiyor"
+
+#, c-format
+msgid "E1516: Unable to convert to '%s' encoding"
+msgstr "E1516: '%s' kodlamasına dönüştürülemiyor"
+
+msgid "E1517: Can only compare Tuple with Tuple"
+msgstr ""
+"E1517: Bir tuple yalnızca kendinden bir başkası ile karşılaştırılabilir"
+
+msgid "E1518: Invalid operation for Tuple"
+msgstr "E1518: Tuple için geçersiz işlem"
+
+#, c-format
+msgid "E1519: Tuple index out of range: %ld"
+msgstr "E1519: Tuple sırası erimin dışında: %ld"
+
+msgid "E1520: Using a Tuple as a Number"
+msgstr "E1520: Bir tuple, bir sayı olarak kullanılıyor"
+
+msgid "E1521: Using a Tuple as a Float"
+msgstr "E1521: Bir tuple, bir kayan noktalı değer olarak kullanılıyor"
+
+msgid "E1522: Using a Tuple as a String"
+msgstr "E1522: Bir tuple, bir dizi olarak kullanılıyor"
+
+msgid "E1523: String, List, Tuple or Blob required"
+msgstr "E1523: Dizi, liste, tuple veya ikili nesne gerekiyor"
+
+#, c-format
+msgid "E1524: Cannot use a tuple with function %s"
+msgstr "E1524: %s işlevi ile bir tuple kullanılamaz"
+
+#, c-format
+msgid "E1525: Argument of %s must be a List, Tuple, String, Dictionary or Blob"
+msgstr "E1525: %s argümanı bir liste, sözlük, tuple veya ikili nesne olmalıdır"
+
+#, c-format
+msgid "E1526: Missing end of Tuple ')': %s"
+msgstr "E1526: Tuple sonunda ')' eksik: %s"
+
+#, c-format
+msgid "E1527: Missing comma in Tuple: %s"
+msgstr "E1527: Tuplede virgül eksik: %s"
+
+#, c-format
+msgid "E1528: List or Tuple or Blob required for argument %d"
+msgstr "E1528: %d argümanı için liste, tuple veya ikili nesne gerekiyor"
+
+#, c-format
+msgid "E1529: List or Tuple required for argument %d"
+msgstr "E1529: %d argümanı için liste veya tuple gerekiyor"
+
+#, c-format
+msgid "E1530: List or Tuple or Dictionary required for argument %d"
+msgstr "E1530: %d argümanı için liste, tuple veya sözlük gerekiyor"
+
+#, c-format
+msgid "E1531: Argument of %s must be a List, Tuple, Dictionary or Blob"
+msgstr "E1531: %s argümanı bir liste, sözlük, tuple veya ikili nesne olmalıdır"
+
+msgid "E1532: Cannot modify a tuple"
+msgstr "E1532: Bir tuplede değişiklik yapılamaz"
+
+msgid "E1533: Cannot slice a tuple"
+msgstr "E1533: Bir tuple dilimlenemiyor"
+
+#, c-format
+msgid "E1534: Tuple required for argument %d"
+msgstr "E1534: %d argümanı için tuple gerekiyor"
+
+msgid "E1535: List or Tuple required"
+msgstr "E1535: Liste veya tuple gerekiyor"
+
+msgid "E1536: Tuple required"
+msgstr "E1536: Tuple gerekiyor"
+
+msgid "E1537: Less targets than Tuple items"
+msgstr "E1537: Tuple ögelerinden daha az hedef var"
+
+msgid "E1538: More targets than Tuple items"
+msgstr "E1538: Tuple ögelerinden daha fazla hedef var"
+
+#, c-format
+msgid "E1539: Variadic tuple must end with a list type: %s"
+msgstr "E1539: Değişken tuple bir liste türüyle bitmelidir: %s"
+
+msgid "E1540: Cannot use a variadic tuple in concatenation"
+msgstr "E1540: Birbirine katarken bir değişken tuple kullanılamaz"
+
+msgid "E1541: Value too large, max Unicode codepoint is U+10FFFF"
+msgstr "E1541: Değer pek büyük, en büyük Unicode kod noktası U+10FFFF"
+
+msgid "E1542: Cannot have a negative or zero number of quickfix/location lists"
+msgstr "E1542: Tez düzelt/konum listelerinde negatif veya sıfır sayısı olamaz"
+
+msgid "E1543: Cannot have more than a hundred quickfix/location lists"
+msgstr "E1543: Yüz taneden çok tez düzelt/konum listesi olamaz"
+
+msgid "E1544: Failed resizing the quickfix/location list stack"
+msgstr "E1544: Tez düzelt/konum listesi yığını yeniden boyutlandırılamadı"
+
+msgid "E1545: Quickfix list stack unavailable"
+msgstr "E1545: Tez düzelt listesi yığını kullanılamıyor"
+
+msgid "E1546: Cannot switch to a closing buffer"
+msgstr "E1546: Kapatılan bir arabelleğe geçilemez"
+
+msgid "E1547: This version of Vim does support :redrawtabpanel"
+msgstr "E1547: Vim'in bu sürümü :redrawtabpanel'i desteklemiyor"
+
+msgid "E1548: Wayland connection is unavailable"
+msgstr "E1548: Wayland bağlantısı kullanılabilir değil"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "--No lines in buffer--"
 msgstr "--Arabellek içinde satır yok--"
@@ -9732,6 +9901,7 @@ msgstr ""
 "yazdırılamayan karakterleri onaltılık olarak göstermek için\n"
 "\"uhex\" içer"
 
+<<<<<<< HEAD
 msgid ""
 "characters to use for the status line, folds, diffs,\n"
 "buffer text, filler lines and truncation in the completion menu"
@@ -9739,6 +9909,17 @@ msgstr ""
 "tamamlama menüsünde durum satırı, kıvırmalar,\n"
 "diff'ler, arabellek metni, doldurucular ve sondan\n"
 "kısaltma için kullanılan karakterler"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "characters to use for the status line, folds and filler lines"
+msgstr "durum satırı, kıvırma ve doldurucular için kullanılan karakterler"
+=======
+msgid ""
+"characters to use for the status line, folds, diffs, buffer text, filler "
+"lines and truncation in the completion menu"
+msgstr ""
+"tamamlama menüsünde durum satırı, kıvırmalar, diff'ler, arabellek metni, "
+"doldurucular ve sondan kısaltma için kullanılan karakterler"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "number of lines used for the command-line"
 msgstr "komut satırı için kullanılan satırların sayısı"
@@ -10313,6 +10494,7 @@ msgstr ""
 "Ekleme kipi tamamlamasının CTRL-N ve CTRL-P için nice çalıştığını\n"
 "belirler"
 
+<<<<<<< HEAD
 msgid "automatic completion in insert mode"
 msgstr "ekleme kipinde kendiliğinden tamamlama"
 
@@ -10337,6 +10519,12 @@ msgstr ""
 " \n"
 "yazım sonrası menü görünmesinin msan gecikmesi"
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "use fuzzy collection for specific completion modes"
+msgstr "belirli tamamlama kipleri için bulanık koleksiyon kullan"
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "whether to use a popup menu for Insert mode completion"
 msgstr "Ekleme kipi tamamlaması için açılır menü kullanımı"
 
@@ -10356,12 +10544,19 @@ msgstr "açılır menünün en çok yüksekliği"
 msgid "minimum width of the popup menu"
 msgstr "açılır menünün en çok genişliği"
 
+<<<<<<< HEAD
 msgid "maximum width of the popup menu"
 msgstr "açılır menünün en çok genişliği"
 
 msgid "popup border style"
 msgstr "açılır pencere kenarlık biçemi"
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "maximum width of the popup menu"
+msgstr "açılır menünün en çok genişliği"
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "user defined function for Insert mode completion"
 msgstr "Ekleme kipi tamamlaması için kullanıcı tanımlı işlev"
 
@@ -10789,12 +10984,20 @@ msgstr "'grepprg' çıktısı için kullanılan biçimlerin listesi"
 msgid "encoding of the \":make\" and \":grep\" output"
 msgstr "\":make\" ve \":grep\" çıktılarının kodlaması"
 
+<<<<<<< HEAD
 msgid ""
 " \n"
 "function to display text in the quickfix window"
 msgstr ""
 " \n"
 "tez düzelt içinde metin görüntülemek için işlev"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "function to display text in the quickfix window"
+msgstr "hızlı düzelt içinde metin düzenlemek için işlev"
+=======
+msgid "function to display text in the quickfix window"
+msgstr "tez düzelt içinde metin düzenlemek için işlev"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "system specific"
 msgstr "sisteme özel"
@@ -10813,6 +11016,9 @@ msgstr "bir dosya adındaki karakterleri belirtir"
 
 msgid "specifies the characters in an identifier"
 msgstr "bir tanımlayıcıdaki karakterleri belirler"
+
+msgid "defines trigger strings for complete_match()"
+msgstr "complete_match() için tetik dizilerini tanımlar"
 
 msgid "specifies the characters in a keyword"
 msgstr "bir anahtar sözcükteki karakterleri belirler"

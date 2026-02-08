@@ -9,9 +9,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Vim(Serbian)\n"
+<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2026-01-14 13:59+0400\n"
 "PO-Revision-Date: 2026-01-14 14:44+0400\n"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-03-10 11:46+0400\n"
+"PO-Revision-Date: 2025-03-10 11:51+0400\n"
+=======
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-23 10:00+0400\n"
+"PO-Revision-Date: 2025-09-23 13:02+0400\n"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "Last-Translator: Ivan Pešić <ivan.pesic@gmail.com>\n"
 "Language-Team: Serbian\n"
 "Language: sr\n"
@@ -161,12 +171,24 @@ msgid "Top"
 msgstr "Врх"
 
 #, c-format
+<<<<<<< HEAD
 msgid "%d%%"
 msgstr "%d%%"
 
 #, c-format
 msgid "%3s"
 msgstr "%3s"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "%s%d%%"
+msgstr "%s%d%%"
+=======
+msgid "%d%%"
+msgstr "%d%%"
+
+#, c-format
+msgid "%2s"
+msgstr "%2s"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 #, c-format
 msgid " (%d of %d)"
@@ -1757,6 +1779,7 @@ msgstr "-display <дисплеј>\tПовежи Vim на овај X-сервер
 msgid "-X\t\t\tDo not connect to X server"
 msgstr "-X\t\t\tНе повезуј се на X сервер"
 
+<<<<<<< HEAD
 msgid "-Y\t\t\tDo not connect to Wayland compositor"
 msgstr "-X\t\t\tНе повезуј се на Wayland композитор"
 
@@ -1764,6 +1787,15 @@ msgid "--clientserver <socket|x11> Backend for clientserver communication"
 msgstr ""
 "--clientserver <socket|x11> Позадински механизам за clientserver комуникацију"
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "-Y\t\t\tDo not connect to Wayland compositor"
+msgstr "-X\t\t\tНе повезуј се на Wayland композитор"
+
+msgid "--clientserver <socket|x11> Backend for clientserver communication"
+msgstr "--clientserver <socket|x11> Позадински механизам за clientserver комуникацију"
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "--remote <files>\tEdit <files> in a Vim server if possible"
 msgstr "--remote <фајлови>\tУређуј <фајлови> у Vim серверу ако је могуће"
 
@@ -2331,11 +2363,17 @@ msgstr "-- Још --"
 msgid " SPACE/d/j: screen/page/line down, b/u/k: up, q: quit "
 msgstr " РАЗМАКНИЦА/d/j: екран/страна/линија наниже, b/u/k: навише, q: излаз "
 
+msgid "W24: Clipboard register not available. See :h W24"
+msgstr "W24: Клипборд регистар није доступан. Погледајте :h W24"
+
 msgid "W23: Clipboard register not available, using register 0"
 msgstr "W23: Клипборд регистар није доступан, користи се регистар 0"
 
-msgid "W24: Clipboard register not available. See :h W24"
-msgstr "W24: Клипборд регистар није доступан. Погледајте :h W24"
+msgid "W23: Clipboard register + not available, using register 0"
+msgstr "W23: Клипборд регистар + није доступан, користи се регистар 0"
+
+msgid "W23: Clipboard register * not available, using register 0"
+msgstr "W23: Клипборд регистар * није доступан, користи се регистар 0"
 
 msgid "Question"
 msgstr "Питање"
@@ -8898,6 +8936,7 @@ msgstr ""
 "E1431: Апстрактној методи „%s” у класи „%s” не може директно да се приступи"
 
 #, c-format
+<<<<<<< HEAD
 msgid ""
 "E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
 "method"
@@ -8929,6 +8968,37 @@ msgid "E1437: Can only compare Object with Object"
 msgstr "E1437: Објекат може да се пореди само са Објекат"
 
 #, c-format
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid ""
+"E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
+"method"
+msgstr ""
+"E1432: Генеричка метода „%s” у класи „%s” се преиначује конкретном методом"
+
+#, c-format
+msgid ""
+"E1433: Overriding concrete method \"%s\" in class \"%s\" with a generic "
+"method"
+msgstr ""
+"E1433: Конкретна метода „%s” у класи „%s” се преиначује са генеричком методом"
+
+#, c-format
+msgid ""
+"E1434: Mismatched number of type variables for generic method  \"%s\" in "
+"class \"%s\""
+msgstr ""
+"E1434: Неодговарајући број променљивих типа за генеричку методу „%s” у класи "
+"„%s”"
+
+msgid "E1435: Enum can only be used in a script"
+msgstr "E1435: Набрајање може да се употреби само у скрипти"
+
+msgid "E1436: Interface can only be used in a script"
+msgstr "E1436: Интерфејс може да се користи само у скрипти"
+
+#, c-format
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "E1500: Cannot mix positional and non-positional arguments: %s"
 msgstr "E1500: Не могу да се мешају позициони и непозициони аргументи: %s"
 
@@ -8989,6 +9059,7 @@ msgid "E1514: 'findfunc' did not return a List type"
 msgstr "E1514: 'findfunc' није вратила тип Листа"
 
 #, c-format
+<<<<<<< HEAD
 msgid "E1515: Unable to convert from '%s' encoding"
 msgstr "E1515: Не може да се конвертује из кодирања ’%s’"
 
@@ -9192,6 +9263,203 @@ msgid "E1571: Must specify at least one callback for redraw_listener_add"
 msgstr ""
 "E1571: Мора да се наведе барем једна функција повратног позива за "
 "redraw_listener_add"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "E1515: Unable to convert %s '%s' encoding"
+msgstr "E1515: Кодирање %s ’%s’ не може да се конвертује"
+=======
+msgid "E1515: Unable to convert from '%s' encoding"
+msgstr "E1515: Не може да се конвертује из кодирања ’%s’"
+
+#, c-format
+msgid "E1516: Unable to convert to '%s' encoding"
+msgstr "E1516: Не може да се конвертује у кодирање ’%s’"
+
+msgid "E1517: Can only compare Tuple with Tuple"
+msgstr "E1517: Н-торка може да се пореди само са Н-торком"
+
+msgid "E1518: Invalid operation for Tuple"
+msgstr "E1518: Неважећа операција за Н-торку"
+
+#, c-format
+msgid "E1519: Tuple index out of range: %ld"
+msgstr "E1519: Индекс Н-торке је ван опсега: %ld"
+
+msgid "E1520: Using a Tuple as a Number"
+msgstr "E1520: Н-торка се користи као Број"
+
+msgid "E1521: Using a Tuple as a Float"
+msgstr "E1521: Н-торка се користи као Покретни"
+
+msgid "E1522: Using a Tuple as a String"
+msgstr "E1522: Н-торка се користи као Стринг"
+
+msgid "E1523: String, List, Tuple or Blob required"
+msgstr "E1523: Захтева се Стринг Листа, Н-торка или Блоб"
+
+#, c-format
+msgid "E1524: Cannot use a tuple with function %s"
+msgstr "E1524: Н-торка не не може да се користи са функцијом %s"
+
+#, c-format
+msgid "E1525: Argument of %s must be a List, Tuple, String, Dictionary or Blob"
+msgstr ""
+"E1525: Аргумент за %s мора да буде Листа, Н-торка, Стринг, Речник или Блоб"
+
+#, c-format
+msgid "E1526: Missing end of Tuple ')': %s"
+msgstr "E1526: Недостаје крај Н-торке ’)’: %s"
+
+#, c-format
+msgid "E1527: Missing comma in Tuple: %s"
+msgstr "E1527: У Н-торци недостаје запета: %s"
+
+#, c-format
+msgid "E1528: List or Tuple or Blob required for argument %d"
+msgstr "E1528: За аргумент %d се захтева Листа или Н-торка или Блоб"
+
+#, c-format
+msgid "E1529: List or Tuple required for argument %d"
+msgstr "E1529: За аргумент %d се захтева Листа или Н-торка"
+
+#, c-format
+msgid "E1530: List or Tuple or Dictionary required for argument %d"
+msgstr "E1530: За аргумент %d се захтева Листа или Н-торка или Речник"
+
+#, c-format
+msgid "E1531: Argument of %s must be a List, Tuple, Dictionary or Blob"
+msgstr ""
+"E1531: Аргумент за %s мора да буде Листа, Н-торка, Стринг, Речник или Блоб"
+
+msgid "E1532: Cannot modify a tuple"
+msgstr "E1532: Н-торка не може да се измени"
+
+msgid "E1533: Cannot slice a tuple"
+msgstr "E1533: Н-торка не може да се сече"
+
+#, c-format
+msgid "E1534: Tuple required for argument %d"
+msgstr "E1534: За аргумент %d је неопходна Н-торка"
+
+msgid "E1535: List or Tuple required"
+msgstr "E1535: Захтева се Листа или Н-торка"
+
+msgid "E1536: Tuple required"
+msgstr "E1536: Захтева се Н-торка"
+
+msgid "E1537: Less targets than Tuple items"
+msgstr "E1537: Мање одредишта него ставки Н-торке"
+
+msgid "E1538: More targets than Tuple items"
+msgstr "E1538: Више одредишта него ставки Н-торке"
+
+#, c-format
+msgid "E1539: Variadic tuple must end with a list type: %s"
+msgstr "E1539: Варијадична н-торка мора да се заврши типом листе: %s"
+
+msgid "E1540: Cannot use a variadic tuple in concatenation"
+msgstr "E1540: У спајању не може да се користи варијадична н-торка"
+
+msgid "E1541: Value too large, max Unicode codepoint is U+10FFFF"
+msgstr "E1541: Вредност је превелика, макс Уникод кодна тачка је U+10FFFF"
+
+msgid "E1542: Cannot have a negative or zero number of quickfix/location lists"
+msgstr ""
+"E1542: Не може да се има негативни или нулти број quickfix/листи локација"
+
+msgid "E1543: Cannot have more than a hundred quickfix/location lists"
+msgstr "E1543: Не може да се има више од стотину quickfix/листи локација"
+
+msgid "E1544: Failed resizing the quickfix/location list stack"
+msgstr "E1544: Није успела промена величине стека quickfix/листи локација"
+
+msgid "E1545: Quickfix list stack unavailable"
+msgstr "E1545: Стек Quickfix листе није доступан"
+
+msgid "E1546: Cannot switch to a closing buffer"
+msgstr "E1546: Не може да се пређе на бафер који се затвара"
+
+msgid "E1547: This version of Vim does support :redrawtabpanel"
+msgstr "E1547: Ова верзија Vim едитора не подржава :redrawtabpanel"
+
+msgid "E1548: Wayland connection is unavailable"
+msgstr "E1548: Није доступна Wayland веза"
+
+#, c-format
+msgid "E1549: Cannot have more than %d diff anchors"
+msgstr "E1549: Не може да се ма више од %d diff сидра"
+
+msgid "E1550: Failed to find all diff anchors"
+msgstr "E1550: Нису успели да се пронађу сва diff сидра"
+
+msgid "E1551: Cannot open a popup window to a closing buffer"
+msgstr "E1551: Не може да се отвори искачући прозор на бафер који се затвара"
+
+#, c-format
+msgid "E1552: Type variable name must start with an uppercase letter: %s"
+msgstr "E1552: Име променљиве типа мора да почне великим словом: %s"
+
+#, c-format
+msgid "E1553: Missing comma after type in generic function: %s"
+msgstr "E1553: Недостаје запета након генеричке функције: %s"
+
+#, c-format
+msgid "E1554: Missing '>' in generic function: %s"
+msgstr "E1554: Недостаје ’>’ у генеричкој функцији: %s"
+
+#, c-format
+msgid "E1555: Empty type list specified for generic function '%s'"
+msgstr "E1555: За генеричку функцију ’%s’ је наведена празна листа типова"
+
+#, c-format
+msgid "E1556: Too many types specified for generic function '%s'"
+msgstr "E1556: Наведено је превише типова за генеричку функцију ’%s’"
+
+#, c-format
+msgid "E1557: Not enough types specified for generic function '%s'"
+msgstr "E1557: Није наведено довољно типова за генеричку функцију ’%s’"
+
+#, c-format
+msgid "E1558: Unknown generic function: %s"
+msgstr "E1558: Непозната генеричка функција: %s"
+
+#, c-format
+msgid "E1559: Type arguments missing for generic function '%s'"
+msgstr "E1559: Недостају аргументи типа за генеричку функцију ’%s’"
+
+#, c-format
+msgid "E1560: Not a generic function: %s"
+msgstr "E1560: Није генеричка функција: %s"
+
+#, c-format
+msgid "E1561: Duplicate type variable name: %s"
+msgstr "E1561: Дуплирано име променљиве типа: %s"
+
+msgid "E1562: Diff anchors cannot be used with hidden diff windows"
+msgstr "E1562: Diff не могу да се користе са скривеним diff прозорима"
+
+msgid "E1563: Socket path is too big"
+msgstr "E1563: Путања до сокета је сувише дугачка"
+
+msgid "E1564: Socket name cannot have slashes in it without being a path"
+msgstr "E1564: Име сокета не сме да са садржи косе црте осим ако није путања"
+
+msgid "E1565: Socket server is not online, call remote_startserver() first"
+msgstr "E1565: Сокет сервер није на мрежи, најпре позовите remote_startserver()"
+
+#, c-format
+msgid "E1566: Failed connecting to socket %s: %s"
+msgstr "E1566: Није успело повезивање на сокет: %s: %s"
+
+msgid "E1567: Cannot start socket server, socket path is unavailable"
+msgstr "E1567: Не може да се покрене сокет сервер, није доступна путања сокета"
+
+#, c-format
+msgid "E1568: OSC command response timed out: %.*s"
+msgstr "E1568: Истекло је време чекања на одговор OSC команде: %.*s"
+
+msgid "E1569: Cannot use listener_add in a listener callback"
+msgstr "E1569: У listener повратном позиву не може да се користи listener_add"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "--No lines in buffer--"
 msgstr "--У баферу нема линија--"
@@ -9807,12 +10075,28 @@ msgstr ""
 "укључује „uhex” за приказ карактера који се не штампају као хекс\n"
 "броја"
 
+<<<<<<< HEAD
 msgid ""
 "characters to use for the status line, folds, diffs,\n"
 "buffer text, filler lines and truncation in the completion menu"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "characters to use for the status line, folds and filler lines"
+=======
+msgid ""
+"characters to use for the status line, folds, diffs, buffer text, filler "
+"lines and truncation in the completion menu"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgstr ""
+<<<<<<< HEAD
 "карактери који се користе за статусну линију, свијутке,\n"
 "дифове, текст бафера, линије испуне и одсецање у менију довршавања"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"карактери који се користе за статусну линију, свијутке и линије\n"
+"испуне"
+=======
+"карактери који се користе за статусну линију, свијутке, дифове, текст "
+"бафера, линије испуне и одсецање у менију довршавања "
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "number of lines used for the command-line"
 msgstr "број линија резервисаних за командну-линију"
@@ -10400,6 +10684,7 @@ msgstr "израз који „gq” користи да форматира ли
 msgid "specifies how Insert mode completion works for CTRL-N and CTRL-P"
 msgstr "наводи како ради довршавање у режиму Уметање за CTRL-N и CTRL-P"
 
+<<<<<<< HEAD
 msgid "automatic completion in insert mode"
 msgstr "аутоматско довршавање у режиму Уметање"
 
@@ -10423,6 +10708,22 @@ msgid ""
 msgstr ""
 " \n"
 "кашњење у милисекундама пре појављивања менија након куцања"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "use fuzzy collection for specific completion modes"
+msgstr "за одређене режиме довршавања се користи фази колекција"
+=======
+msgid "automatic completion in insert mode"
+msgstr "аутоматско довршавање у режиму Уметање"
+
+msgid "initial decay timeout for 'autocomplete' algorithm"
+msgstr "почетни тајмаут опадања за 'autocomplete' алгоритам"
+
+msgid "initial decay timeout for CTRL-N and CTRL-P completion"
+msgstr "почетни тајмаут опадања за CTRL-N у CTRL-P довршавање"
+
+msgid "delay in msec before menu appears after typing"
+msgstr "кашњење у милисекундама пре појављивања менија након куцања"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "whether to use a popup menu for Insert mode completion"
 msgstr "да ли се за довршавање у режиму Уметање користи искачући мени"
@@ -10434,6 +10735,9 @@ msgstr ""
 " \n"
 "редослед поравнања ставки искачућег менија"
 
+msgid "use fuzzy collection for specific completion modes"
+msgstr "за одређене режиме довршавања се користи фази колекција"
+
 msgid "options for the Insert mode completion info popup"
 msgstr "опције за искачући мени за довршавање у режиму Уметање"
 
@@ -10443,12 +10747,19 @@ msgstr "максимална висина искачућег менија"
 msgid "minimum width of the popup menu"
 msgstr "минимална ширина искачућег менија"
 
+<<<<<<< HEAD
 msgid "maximum width of the popup menu"
 msgstr "максимална ширина искачућег менија"
 
 msgid "popup border style"
 msgstr "стил оквира искачућег прозора"
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "maximum width of the popup menu"
+msgstr "максимална ширина искачућег менија"
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "user defined function for Insert mode completion"
 msgstr "кориснички дефинисана функција за довршавање у режиму Уметање"
 
@@ -10909,6 +11220,9 @@ msgstr "наводи карактере у имену фајла"
 
 msgid "specifies the characters in an identifier"
 msgstr "наводи карактере у идентификатору"
+
+msgid "defines trigger strings for complete_match()"
+msgstr "дефинише стрингове који окидају complete_match()"
 
 msgid "specifies the characters in a keyword"
 msgstr "наводи карактере у кључној речи"

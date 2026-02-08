@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 *pi_vimball.txt*	For Vim version 9.1.  Last change: 2026 Jan 30
+||||||| parent of 2ea917e02 (updated to match vim/master)
+*pi_vimball.txt*	For Vim version 9.1.  Last change: 2016 Apr 11
+=======
+*pi_vimball.txt*	For Vim version 9.1.  Last change: 2025 Aug 06
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 			       ----------------
 			       Vimball Archiver
@@ -247,9 +253,19 @@ WINDOWS							*vimball-windows*
 	14 : May 26, 2006 * bugfixes
 	13 : May 01, 2006 * exists("&acd") used to determine if the acd
 			    option exists
+<<<<<<< HEAD
 	12 : May 01, 2006 * bugfix - the 'acd' option is not always defined
 	11 : Apr 27, 2006 * VimballList would create missing subdirectories
 			    that the vimball specified were needed.  Fixed.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	12 : May 01, 2006 * bugfix - the |'acd'| option is not always defined
+	11 : Apr 27, 2006 * VimballList would create missing subdirectories that
+			    the vimball specified were needed.  Fixed.
+=======
+	12 : May 01, 2006 * bugfix - the 'acd' option is not always defined
+	11 : Apr 27, 2006 * VimballList would create missing subdirectories that
+			    the vimball specified were needed.  Fixed.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	10 : Apr 27, 2006 * moved all setting saving/restoration to a pair of
 			    functions.  Included some more settings in them
 			    which frequently cause trouble.

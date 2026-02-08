@@ -4664,6 +4664,7 @@ E1427	vim9class.txt	/*E1427*
 E1428	vim9class.txt	/*E1428*
 E1429	vim9class.txt	/*E1429*
 E143	autocmd.txt	/*E143*
+<<<<<<< HEAD
 E1430	vim9class.txt	/*E1430*
 E1431	vim9class.txt	/*E1431*
 E1432	vim9.txt	/*E1432*
@@ -4672,6 +4673,16 @@ E1434	vim9.txt	/*E1434*
 E1435	vim9class.txt	/*E1435*
 E1436	vim9class.txt	/*E1436*
 E1437	eval.txt	/*E1437*
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+E1430	vim9class.txt	/*E1430*
+E1431	vim9class.txt	/*E1431*
+E1432	vim9.txt	/*E1432*
+E1433	vim9.txt	/*E1433*
+E1434	vim9.txt	/*E1434*
+E1435	vim9class.txt	/*E1435*
+E1436	vim9class.txt	/*E1436*
+>>>>>>> 2ea917e02 (updated to match vim/master)
 E144	various.txt	/*E144*
 E145	starting.txt	/*E145*
 E146	change.txt	/*E146*
@@ -6699,6 +6710,7 @@ clipboard-autoselectml	options.txt	/*clipboard-autoselectml*
 clipboard-autoselectplus	options.txt	/*clipboard-autoselectplus*
 clipboard-exclude	options.txt	/*clipboard-exclude*
 clipboard-html	options.txt	/*clipboard-html*
+<<<<<<< HEAD
 clipboard-providers	eval.txt	/*clipboard-providers*
 clipboard-providers-available	eval.txt	/*clipboard-providers-available*
 clipboard-providers-clipboard	eval.txt	/*clipboard-providers-clipboard*
@@ -6709,6 +6721,18 @@ clipboard-providers-no-clipboard	eval.txt	/*clipboard-providers-no-clipboard*
 clipboard-providers-paste	eval.txt	/*clipboard-providers-paste*
 clipboard-providers-plus	eval.txt	/*clipboard-providers-plus*
 clipboard-providers-textlock	eval.txt	/*clipboard-providers-textlock*
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+clipboard-providers	eval.txt	/*clipboard-providers*
+clipboard-providers-available	eval.txt	/*clipboard-providers-available*
+clipboard-providers-clipmethod	eval.txt	/*clipboard-providers-clipmethod*
+clipboard-providers-copy	eval.txt	/*clipboard-providers-copy*
+clipboard-providers-define	eval.txt	/*clipboard-providers-define*
+clipboard-providers-no-clipboard	eval.txt	/*clipboard-providers-no-clipboard*
+clipboard-providers-paste	eval.txt	/*clipboard-providers-paste*
+clipboard-providers-plus	eval.txt	/*clipboard-providers-plus*
+clipboard-providers-textlock	eval.txt	/*clipboard-providers-textlock*
+>>>>>>> 2ea917e02 (updated to match vim/master)
 clipboard-unnamed	options.txt	/*clipboard-unnamed*
 clipboard-unnamedplus	options.txt	/*clipboard-unnamedplus*
 clojure-indent	indent.txt	/*clojure-indent*
@@ -7822,6 +7846,12 @@ g:hare_indent_match_switch	ft_hare.txt	/*g:hare_indent_match_switch*
 g:hare_makeprg_params	ft_hare.txt	/*g:hare_makeprg_params*
 g:hare_recommended_style	ft_hare.txt	/*g:hare_recommended_style*
 g:hare_space_error	ft_hare.txt	/*g:hare_space_error*
+<<<<<<< HEAD
+||||||| parent of 2ea917e02 (updated to match vim/master)
+g:haredoc_search_depth	ft_hare.txt	/*g:haredoc_search_depth*
+=======
+g:hare_symbol_operators	ft_hare.txt	/*g:hare_symbol_operators*
+>>>>>>> 2ea917e02 (updated to match vim/master)
 g:help_example_languages	helphelp.txt	/*g:help_example_languages*
 g:html_charset_override	syntax.txt	/*g:html_charset_override*
 g:html_diff_one_file	syntax.txt	/*g:html_diff_one_file*
@@ -8316,9 +8346,17 @@ haiku-vimdir	os_haiku.txt	/*haiku-vimdir*
 hangul	hangulin.txt	/*hangul*
 hangulin.txt	hangulin.txt	/*hangulin.txt*
 hare	ft_hare.txt	/*hare*
+<<<<<<< HEAD
 hare-folding	ft_hare.txt	/*hare-folding*
 hare-symbol-operators	ft_hare.txt	/*hare-symbol-operators*
 hare.vim	ft_hare.txt	/*hare.vim*
+||||||| parent of 2ea917e02 (updated to match vim/master)
+hare-intro	ft_hare.txt	/*hare-intro*
+hare-plugin	ft_hare.txt	/*hare-plugin*
+hare-settings	ft_hare.txt	/*hare-settings*
+=======
+hare.vim	ft_hare.txt	/*hare.vim*
+>>>>>>> 2ea917e02 (updated to match vim/master)
 has()	builtin.txt	/*has()*
 has-patch	builtin.txt	/*has-patch*
 has-python	if_pyth.txt	/*has-python*
@@ -10981,8 +11019,13 @@ termcap-cursor-color	term.txt	/*termcap-cursor-color*
 termcap-cursor-shape	term.txt	/*termcap-cursor-shape*
 termcap-options	term.txt	/*termcap-options*
 termcap-title	term.txt	/*termcap-title*
+<<<<<<< HEAD
 termda1-variable	eval.txt	/*termda1-variable*
 termdebug	terminal.txt	/*termdebug*
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+termda1-variable	eval.txt	/*termda1-variable*
+>>>>>>> 2ea917e02 (updated to match vim/master)
 termdebug-commands	terminal.txt	/*termdebug-commands*
 termdebug-communication	terminal.txt	/*termdebug-communication*
 termdebug-customizing	terminal.txt	/*termdebug-customizing*

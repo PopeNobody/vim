@@ -146,6 +146,7 @@ gui_start(char_u *arg UNUSED)
 	    emsg(msg);
 #endif
     }
+<<<<<<< HEAD
 #ifdef HAVE_CLIPMETHOD
     else
 	// Reset clipmethod to CLIPMETHOD_NONE
@@ -163,6 +164,20 @@ gui_start(char_u *arg UNUSED)
     if (vim_strchr(p_go, GO_FULLSCREEN) != NULL)
        gui_mch_set_fullscreen(TRUE);
 #endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef HAVE_CLIPMETHOD
+    else
+	// Reset clipmethod to CLIPMETHOD_NONE
+	choose_clipmethod();
+#endif
+
+#ifdef FEAT_SOCKETSERVER
+    // Install socket server listening socket if we are running it
+    if (socket_server_valid())
+	gui_gtk_init_socket_server();
+#endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
     vim_free(old_term);
 
@@ -3501,6 +3516,7 @@ gui_init_which_components(char_u *oldval UNUSED)
 #ifdef FEAT_GUI_TABLINE
     int		using_tabline;
 #endif
+<<<<<<< HEAD
 #ifdef FEAT_GUI_MSWIN
     static int	prev_titlebar = FALSE;
     int		using_titlebar = FALSE;
@@ -3508,6 +3524,13 @@ gui_init_which_components(char_u *oldval UNUSED)
     static int	prev_fullscreen = FALSE;
     int		using_fullscreen = FALSE;
 #endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef FEAT_GUI_MSWIN
+    static int	prev_titlebar = FALSE;
+    int		using_titlebar = FALSE;
+#endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #if defined(FEAT_MENU)
     static int	prev_tearoff = -1;
     int		using_tearoff = FALSE;
@@ -3577,6 +3600,7 @@ gui_init_which_components(char_u *oldval UNUSED)
 	    case GO_GREY:
 		// make menu's have grey items, ignored here
 		break;
+<<<<<<< HEAD
 #ifdef FEAT_GUI_MSWIN
 	    case GO_TITLEBAR:
 		using_titlebar = TRUE;
@@ -3585,6 +3609,14 @@ gui_init_which_components(char_u *oldval UNUSED)
 		using_fullscreen = TRUE;
 		break;
 #endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef FEAT_GUI_MSWIN
+	    case GO_TITLEBAR:
+		using_titlebar = TRUE;
+		break;
+#endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #ifdef FEAT_TOOLBAR
 	    case GO_TOOLBAR:
 		using_toolbar = TRUE;
@@ -3606,6 +3638,7 @@ gui_init_which_components(char_u *oldval UNUSED)
     need_set_size = 0;
     fix_size = FALSE;
 
+<<<<<<< HEAD
 #ifdef FEAT_GUI_MSWIN
     if (using_titlebar != prev_titlebar)
     {
@@ -3620,6 +3653,17 @@ gui_init_which_components(char_u *oldval UNUSED)
     }
 #endif
 
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef FEAT_GUI_MSWIN
+    if (using_titlebar != prev_titlebar)
+    {
+	gui_mch_set_titlebar_colors();
+	prev_titlebar = using_titlebar;
+    }
+#endif
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 #ifdef FEAT_GUI_DARKTHEME
     if (using_dark_theme != prev_dark_theme)
     {

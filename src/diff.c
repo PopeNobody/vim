@@ -25,6 +25,7 @@ static int diff_busy = FALSE;	    // using diff structs, don't change them
 static int diff_need_update = FALSE; // ex_diffupdate needs to be called
 
 // flags obtained from the 'diffopt' option
+<<<<<<< HEAD
 # define DIFF_FILLER	0x001	// display filler lines
 # define DIFF_IBLANK	0x002	// ignore empty lines
 # define DIFF_ICASE	0x004	// ignore case
@@ -47,6 +48,52 @@ static int diff_need_update = FALSE; // ex_diffupdate needs to be called
 # define ALL_INLINE (DIFF_INLINE_NONE | DIFF_INLINE_SIMPLE | DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
 # define ALL_INLINE_DIFF (DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
 static int	diff_flags = DIFF_INTERNAL | DIFF_FILLER | DIFF_CLOSE_OFF | DIFF_INLINE_CHAR;
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#define DIFF_FILLER	0x001	// display filler lines
+#define DIFF_IBLANK	0x002	// ignore empty lines
+#define DIFF_ICASE	0x004	// ignore case
+#define DIFF_IWHITE	0x008	// ignore change in white space
+#define DIFF_IWHITEALL	0x010	// ignore all white space changes
+#define DIFF_IWHITEEOL	0x020	// ignore change in white space at EOL
+#define DIFF_HORIZONTAL	0x040	// horizontal splits
+#define DIFF_VERTICAL	0x080	// vertical splits
+#define DIFF_HIDDEN_OFF	0x100	// diffoff when hidden
+#define DIFF_INTERNAL	0x200	// use internal xdiff algorithm
+#define DIFF_CLOSE_OFF	0x400	// diffoff when closing window
+#define DIFF_FOLLOWWRAP	0x800	// follow the wrap option
+#define DIFF_LINEMATCH  0x1000  // match most similar lines within diff
+#define DIFF_INLINE_NONE    0x2000  // no inline highlight
+#define DIFF_INLINE_SIMPLE  0x4000  // inline highlight with simple algorithm
+#define DIFF_INLINE_CHAR    0x8000  // inline highlight with character diff
+#define DIFF_INLINE_WORD    0x10000 // inline highlight with word diff
+#define ALL_WHITE_DIFF (DIFF_IWHITE | DIFF_IWHITEALL | DIFF_IWHITEEOL)
+#define ALL_INLINE (DIFF_INLINE_NONE | DIFF_INLINE_SIMPLE | DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
+#define ALL_INLINE_DIFF (DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
+static int	diff_flags = DIFF_INTERNAL | DIFF_FILLER | DIFF_CLOSE_OFF;
+=======
+#define DIFF_FILLER	0x001	// display filler lines
+#define DIFF_IBLANK	0x002	// ignore empty lines
+#define DIFF_ICASE	0x004	// ignore case
+#define DIFF_IWHITE	0x008	// ignore change in white space
+#define DIFF_IWHITEALL	0x010	// ignore all white space changes
+#define DIFF_IWHITEEOL	0x020	// ignore change in white space at EOL
+#define DIFF_HORIZONTAL	0x040	// horizontal splits
+#define DIFF_VERTICAL	0x080	// vertical splits
+#define DIFF_HIDDEN_OFF	0x100	// diffoff when hidden
+#define DIFF_INTERNAL	0x200	// use internal xdiff algorithm
+#define DIFF_CLOSE_OFF	0x400	// diffoff when closing window
+#define DIFF_FOLLOWWRAP	0x800	// follow the wrap option
+#define DIFF_LINEMATCH  0x1000  // match most similar lines within diff
+#define DIFF_INLINE_NONE    0x2000  // no inline highlight
+#define DIFF_INLINE_SIMPLE  0x4000  // inline highlight with simple algorithm
+#define DIFF_INLINE_CHAR    0x8000  // inline highlight with character diff
+#define DIFF_INLINE_WORD    0x10000 // inline highlight with word diff
+#define DIFF_ANCHOR	0x20000	// use 'diffanchors' to anchor the diff
+#define ALL_WHITE_DIFF (DIFF_IWHITE | DIFF_IWHITEALL | DIFF_IWHITEEOL)
+#define ALL_INLINE (DIFF_INLINE_NONE | DIFF_INLINE_SIMPLE | DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
+#define ALL_INLINE_DIFF (DIFF_INLINE_CHAR | DIFF_INLINE_WORD)
+static int	diff_flags = DIFF_INTERNAL | DIFF_FILLER | DIFF_CLOSE_OFF | DIFF_INLINE_CHAR;
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 static long diff_algorithm = XDF_INDENT_HEURISTIC;
 
@@ -55,6 +102,10 @@ static long diff_algorithm = XDF_INDENT_HEURISTIC;
 // Max file size xdiff is equipped to deal with. The value (1GB - 1MB) comes
 // from Git's implementation.
 # define MAX_XDIFF_SIZE (1024L * 1024 * 1023)
+
+// Max file size xdiff is eqipped to deal with. The value (1GB - 1MB) comes
+// from Git's implementation.
+#define MAX_XDIFF_SIZE (1024L * 1024 * 1023)
 
 static int diff_a_works = MAYBE; // TRUE when "diff -a" works, FALSE when it
 				 // doesn't work, MAYBE when not checked yet
@@ -65,6 +116,8 @@ static int diff_bin_works = MAYBE; // TRUE when "diff --binary" works, FALSE
 # endif
 
 # define MAX_DIFF_ANCHORS 20
+
+#define MAX_DIFF_ANCHORS 20
 
 // used for diff input
 typedef struct {
@@ -896,6 +949,7 @@ diff_write(buf_T *buf, diffin_T *din, linenr_T start, linenr_T end)
     int		save_cmod_flags;
 
     if (din->din_fname == NULL)
+<<<<<<< HEAD
 	return diff_write_buffer(buf, din, start, end);
 
     // Writing the diff buffers may trigger changes in the window structure
@@ -907,6 +961,14 @@ diff_write(buf_T *buf, diffin_T *din, linenr_T start, linenr_T end)
 
     if (end < 0)
 	end = buf->b_ml.ml_line_count;
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	return diff_write_buffer(buf, din, 1, -1);
+=======
+	return diff_write_buffer(buf, din, start, end);
+
+    if (end < 0)
+	end = buf->b_ml.ml_line_count;
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
     // Always use 'fileformat' set to "unix".
     save_ml_flags = buf->b_ml.ml_flags;
@@ -2872,6 +2934,111 @@ diffanchors_changed(int buflocal)
 }
 
 /*
+ * Parse the diff anchors. If "check_only" is set, will only make sure the
+ * syntax is correct.
+ */
+    static int
+parse_diffanchors(
+    int		check_only,
+    buf_T	*buf,
+    linenr_T	*anchors,
+    int		*num_anchors)
+{
+    int i;
+    char_u *dia = (*buf->b_p_dia == NUL) ? p_dia : buf->b_p_dia;
+
+    buf_T *orig_curbuf = curbuf;
+    win_T *orig_curwin = curwin;
+
+    win_T *bufwin = NULL;
+    if (check_only)
+	bufwin = curwin;
+    else
+    {
+	// Find the first window tied to this buffer and ignore the rest. Will
+	// only matter for window-specific addresses like `.` or `''`.
+	FOR_ALL_WINDOWS(bufwin)
+	    if (bufwin->w_buffer == buf && bufwin->w_p_diff)
+		break;
+	if (bufwin == NULL && *dia != NUL)
+	{
+	    // The buffer is hidden. Currently this is not supported due to the
+	    // edge cases of needing to decide if an address is window-specific
+	    // or not. We could add more checks in the future so we can detect
+	    // whether an address relies on curwin to make this more fleixble.
+	    emsg(_(e_diff_anchors_with_hidden_windows));
+	    return FAIL;
+	}
+    }
+
+    for (i = 0; i < MAX_DIFF_ANCHORS && *dia != NUL; i++)
+    {
+	if (*dia == ',') // don't allow empty values
+	    return FAIL;
+
+	curbuf = buf;
+	curwin = bufwin;
+	linenr_T lnum = get_address(NULL, &dia, ADDR_LINES, check_only, TRUE, FALSE, 1);
+	curbuf = orig_curbuf;
+	curwin = orig_curwin;
+
+	if (dia == NULL) // error detected
+	    return FAIL;
+	if (*dia != ',' && *dia != NUL)
+	    return FAIL;
+
+	if (!check_only
+		&& (lnum == MAXLNUM || lnum <= 0 || lnum > buf->b_ml.ml_line_count + 1))
+	{
+	    emsg(_(e_invalid_range));
+	    return FAIL;
+	}
+
+	if (anchors != NULL)
+	    anchors[i] = lnum;
+
+	if (*dia == ',')
+	    dia++;
+    }
+    if (i == MAX_DIFF_ANCHORS && *dia != NUL)
+    {
+	semsg(_(e_cannot_have_more_than_nr_diff_anchors), MAX_DIFF_ANCHORS);
+	return FAIL;
+    }
+    if (num_anchors != NULL)
+	*num_anchors = i;
+    return OK;
+}
+
+/*
+ * This is called when 'diffanchors' is changed.
+ */
+    int
+diffanchors_changed(int buflocal)
+{
+    int result = parse_diffanchors(TRUE, curbuf, NULL, NULL);
+    if (result == OK && (diff_flags & DIFF_ANCHOR))
+    {
+	tabpage_T	*tp;
+	FOR_ALL_TABPAGES(tp)
+	{
+	    if (!buflocal)
+		tp->tp_diff_invalid = TRUE;
+	    else
+	    {
+		for (int idx = 0; idx < DB_COUNT; ++idx)
+		    if (tp->tp_diffbuf[idx] == curbuf)
+		    {
+			tp->tp_diff_invalid = TRUE;
+			break;
+		    }
+	    }
+	}
+    }
+    return result;
+}
+
+/*
  * This is called when 'diffopt' is changed.
  */
     int
@@ -3839,7 +4006,13 @@ diff_find_change(
     return added;
 }
 
+<<<<<<< HEAD
 # if defined(FEAT_FOLDING)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+#if defined(FEAT_FOLDING) || defined(PROTO)
+=======
+#if defined(FEAT_FOLDING)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 /*
  * Return TRUE if line "lnum" is not close to a diff block, this line should
  * be in a fold.

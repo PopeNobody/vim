@@ -13,9 +13,19 @@
 #
 msgid ""
 msgstr ""
+<<<<<<< HEAD
 "Report-Msgid-Bugs-To: vim-dev@vim.org\n"
 "POT-Creation-Date: 2026-01-01 09:46+0100\n"
 "PO-Revision-Date: 2026-01-01 23:30+0100\n"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-28 22:25+0100\n"
+"PO-Revision-Date: 2025-02-28 22:50+0100\n"
+=======
+"Report-Msgid-Bugs-To: vim-dev@vim.org\n"
+"POT-Creation-Date: 2025-11-16 09:16+0100\n"
+"PO-Revision-Date: 2025-11-16 09:22+0100\n"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 "Last-Translator: Antonio Colombo <azc100@gmail.com>\n"
 "Language-Team: Italian\n"
 "Language: it\n"
@@ -165,11 +175,19 @@ msgstr "Cim"
 msgid "%d%%"
 msgstr "%d%%"
 
+<<<<<<< HEAD
 #, c-format
 msgid "%3s"
 msgstr "%3s"
 
 #, c-format
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+msgid "%3s"
+msgstr "%3s"
+
+#, c-format
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid " (%d of %d)"
 msgstr "(%d di %d)"
 
@@ -2367,11 +2385,17 @@ msgstr "-- Ancora --"
 msgid " SPACE/d/j: screen/page/line down, b/u/k: up, q: quit "
 msgstr " SPAZIO/d/j: schermo/pagina/riga giù, b/u/k: su, q: abbandona "
 
+msgid "W24: Clipboard register not available. See :h W24"
+msgstr "W24: Registro clipboard non disponibile. Vedere :h W24"
+
 msgid "W23: Clipboard register not available, using register 0"
 msgstr "W23: Registro clipboard non disponibile, uso registro 0"
 
-msgid "W24: Clipboard register not available. See :h W24"
-msgstr "W24: Registro clipboard non disponibile. Vedere :h W24"
+msgid "W23: Clipboard register + not available, using register 0"
+msgstr "W23: Registro clipboard + non disponibile, uso registro 0"
+
+msgid "W23: Clipboard register * not available, using register 0"
+msgstr "W23: Registro clipboard * non disponibile, uso registro 0"
 
 msgid "Question"
 msgstr "Domanda"
@@ -8286,9 +8310,18 @@ msgstr "E1237: Questo comando utente non c'è nel buffer corrente: %s"
 msgid "E1238: Blob required for argument %d"
 msgstr "E1238: Blob richiesto per argomento %d"
 
+<<<<<<< HEAD
 #, c-format
 msgid "E1239: Invalid value for blob: 0x%lX"
 msgstr "E1239: Valore non valido per blob: 0x%lX"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "E1239: Invalid value for blob: %d"
+msgstr "E1239: Valore non valido per blob: %d"
+=======
+#, c-format
+msgid "E1239: Invalid value for blob: %d"
+msgstr "E1239: Valore non valido per blob: %d"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "E1240: Resulting text too long"
 msgstr "E1240: Testo risultante troppo lungo"
@@ -8999,6 +9032,7 @@ msgstr ""
 "E1431: Il Metodo astratto \"%s\" nella Classe \"%s\" non può essere acceduto "
 "direttamente"
 
+<<<<<<< HEAD
 #, c-format
 msgid ""
 "E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
@@ -9033,6 +9067,40 @@ msgid "E1437: Can only compare Object with Object"
 msgstr "E1437: Si può solo confrontare compare Object con Object"
 
 #, c-format
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#, c-format
+msgid ""
+"E1432: Overriding generic method \"%s\" in class \"%s\" with a concrete "
+"method"
+msgstr ""
+"E1432: Il Metodo generico \"%s\" nella Classe \"%s\" è sostituito da un "
+"metodo concreto"
+
+#, c-format
+msgid ""
+"E1433: Overriding concrete method \"%s\" in class \"%s\" with a generic "
+"method"
+msgstr ""
+"E1433: Il metodo concreto \"%s\" nella Classe \"%s\" è sostituito con un "
+"metodo generico"
+
+#, c-format
+msgid ""
+"E1434: Mismatched number of type variables for generic method  \"%s\" in "
+"class \"%s\""
+msgstr ""
+"E1434: Numero dei tipi di variabili non corrispondente per il metodo "
+"generico \"%s\" nella Classe \"%s\""
+
+msgid "E1435: Enum can only be used in a script"
+msgstr "E1435: Enum può solo essere usato in uno script"
+
+msgid "E1436: Interface can only be used in a script"
+msgstr "E1436: Interface può solo essere usato in uno script"
+
+#, c-format
+>>>>>>> 2ea917e02 (updated to match vim/master)
 msgid "E1500: Cannot mix positional and non-positional arguments: %s"
 msgstr ""
 "E1500: Non si possono mischiare argomenti posizionali e non posizionali: %s"
@@ -9095,6 +9163,7 @@ msgstr ""
 msgid "E1514: 'findfunc' did not return a List type"
 msgstr "E1514: 'findfunc' non ha restituito un tipo Lista"
 
+<<<<<<< HEAD
 #, c-format
 msgid "E1515: Unable to convert from '%s' encoding"
 msgstr "E1515: Impossibile convertire da codifica '%s'"
@@ -9306,6 +9375,216 @@ msgstr "E1570: Non posso usare redraw_listener_add in una callback listener"
 
 msgid "E1571: Must specify at least one callback for redraw_listener_add"
 msgstr "E1571: Va specificata almeno una callback per redraw_listener_add"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "E1515: Unable to convert %s '%s' encoding"
+msgstr "E1515: Impossibile convertire codifica %s '%s'"
+=======
+#, c-format
+msgid "E1515: Unable to convert from '%s' encoding"
+msgstr "E1515: Impossibile convertire da codifica '%s'"
+
+#, c-format
+msgid "E1516: Unable to convert to '%s' encoding"
+msgstr "E1516: Impossibile convertire a codifica '%s'"
+
+msgid "E1517: Can only compare Tuple with Tuple"
+msgstr "E1517: Posso confrontre una Tupla solo con un'altra Tupla"
+
+msgid "E1518: Invalid operation for Tuple"
+msgstr "E1518: Operazione non valida per Tupla"
+
+#, c-format
+msgid "E1519: Tuple index out of range: %ld"
+msgstr "E1519: Indice di Tupla fuori intervallo: %ld"
+
+msgid "E1520: Using a Tuple as a Number"
+msgstr "E1520: Uso di una Tupla come un Numero"
+
+msgid "E1521: Using a Tuple as a Float"
+msgstr "E1521: Uso di una Tupla come un Numero-a-virgola-mobile"
+
+msgid "E1522: Using a Tuple as a String"
+msgstr "E1522: Uso di una Tupla come una Stringa"
+
+msgid "E1523: String, List, Tuple or Blob required"
+msgstr "E1523: Stringa, Lista, Tuple o Blob richiesto"
+
+#, c-format
+msgid "E1524: Cannot use a tuple with function %s"
+msgstr "E1524: Impossibile usare una Tupla con la funzione %s"
+
+#, c-format
+msgid "E1525: Argument of %s must be a List, Tuple, String, Dictionary or Blob"
+msgstr ""
+"E1525: L'argomento di %s dev'essere una Lista, Tupla, Stringa, Dizionario o "
+"Blob"
+
+#, c-format
+msgid "E1526: Missing end of Tuple ')': %s"
+msgstr "E1526: Manca fine Tupla ')': %s"
+
+#, c-format
+msgid "E1527: Missing comma in Tuple: %s"
+msgstr "E1527: Manca virgola nella Tupla: %s"
+
+#, c-format
+msgid "E1528: List or Tuple or Blob required for argument %d"
+msgstr "E1528: Lista o Tupla o Blob richiesto per argomento %d"
+
+#, c-format
+msgid "E1529: List or Tuple required for argument %d"
+msgstr "E1529: Lista o Tupla richiesto per argomento %d"
+
+#, c-format
+msgid "E1530: List or Tuple or Dictionary required for argument %d"
+msgstr "E1530: Lista o Tupla o Dizionario richiesto per argomento %d"
+
+#, c-format
+msgid "E1531: Argument of %s must be a List, Tuple, Dictionary or Blob"
+msgstr ""
+"E1531: L'argomento di %s dev'essere una Lista, Tupla, Dizionario o Blob"
+
+msgid "E1532: Cannot modify a tuple"
+msgstr "E1532: Cannot modify una Tupla"
+
+msgid "E1533: Cannot slice a tuple"
+msgstr "E1533: Non posso suddividere una Tupla"
+
+#, c-format
+msgid "E1534: Tuple required for argument %d"
+msgstr "E1534: Tupla richiesta per argomento %d"
+
+msgid "E1535: List or Tuple required"
+msgstr "E1535: Lista o Tupla richiesta"
+
+msgid "E1536: Tuple required"
+msgstr "E1536: Tupla richiesta"
+
+msgid "E1537: Less targets than Tuple items"
+msgstr "E1537: Destinazioni meno numerose degli elementi della Tupla"
+
+msgid "E1538: More targets than Tuple items"
+msgstr "E1538: Destinazioni più numerose degli elementi della Tupla"
+
+#, c-format
+msgid "E1539: Variadic tuple must end with a list type: %s"
+msgstr "E1539: Una Tupla variadica deve terminare con un tipo Lista: %s"
+
+msgid "E1540: Cannot use a variadic tuple in concatenation"
+msgstr "E1540: Impossibile usare una Tupla variadica in concatenazione"
+
+msgid "E1541: Value too large, max Unicode codepoint is U+10FFFF"
+msgstr ""
+"E1541: Valore troppo grande, il massimo punto di codice Unicode è U+10FFFF"
+
+msgid "E1542: Cannot have a negative or zero number of quickfix/location lists"
+msgstr ""
+"E1542: Non può essere negativo o zero il numero di Lista quickfix o di "
+"locazione"
+
+msgid "E1543: Cannot have more than a hundred quickfix/location lists"
+msgstr "E1543: Non possono esserci più di cento Liste quickfix o di locazione"
+
+msgid "E1544: Failed resizing the quickfix/location list stack"
+msgstr "E1544: Fallito ridimensionamento dello stack quickfix o di locazione"
+
+msgid "E1545: Quickfix list stack unavailable"
+msgstr "E1545: Stack delle Liste quickfix non disponibile"
+
+msgid "E1546: Cannot switch to a closing buffer"
+msgstr "E1546: Non posso passare a un buffer che si sta chiudendo"
+
+msgid "E1547: This version of Vim does support :redrawtabpanel"
+msgstr "E1547: Questa versione di Vim supporta :redrawtabpanel"
+
+msgid "E1548: Wayland connection is unavailable"
+msgstr "E1548: Connession a Wayland non disponibile"
+
+#, c-format
+msgid "E1549: Cannot have more than %d diff anchors"
+msgstr "E1549: Non posso avere più di %d punti di ancoraggio Diff"
+
+msgid "E1550: Failed to find all diff anchors"
+msgstr "E1550: Non ho trovato tutti i punti di ancoraggio Diff"
+
+msgid "E1551: Cannot open a popup window to a closing buffer"
+msgstr ""
+"E1551: Non posso aprire una finestra dinamica per un buffer che è in fase di "
+"chiusura"
+
+#, c-format
+msgid "E1552: Type variable name must start with an uppercase letter: %s"
+msgstr ""
+"E1552: Il nome del tipo di variabile deve iniziare con una lettera "
+"maiuscola: %s"
+
+#, c-format
+msgid "E1553: Missing comma after type in generic function: %s"
+msgstr "E1553: Manca virgola dopo il tipo nella funzione generica: %s"
+
+#, c-format
+msgid "E1554: Missing '>' in generic function: %s"
+msgstr "E1554: Manca '>' nella funzione generica: %s"
+
+#, c-format
+msgid "E1555: Empty type list specified for generic function '%s'"
+msgstr "E1555: Lista di tipo vuoto specificata per la funzione generica '%s'"
+
+#, c-format
+msgid "E1556: Too many types specified for generic function '%s'"
+msgstr "E1556: Troppi tipi specificati per la funzione generica '%s'"
+
+#, c-format
+msgid "E1557: Not enough types specified for generic function '%s'"
+msgstr ""
+"E1557: Numero insufficiente di tipi specificato per la funzione generica '%s'"
+
+#, c-format
+msgid "E1558: Unknown generic function: %s"
+msgstr "E1558: Funzione generica sconosciuta: %s"
+
+#, c-format
+msgid "E1559: Type arguments missing for generic function '%s'"
+msgstr "E1559: Tipo degli argomenti mancante per la funzione generica '%s'"
+
+#, c-format
+msgid "E1560: Not a generic function: %s"
+msgstr "E1560: Not è una funzione generica: %s"
+
+#, c-format
+msgid "E1561: Duplicate type variable name: %s"
+msgstr "E1561: Nome del tipo della variabile duplicato: %s"
+
+msgid "E1562: Diff anchors cannot be used with hidden diff windows"
+msgstr ""
+"E1562: Punti di ancoraggio Diff non disponibili per finestre Diff nascoste"
+
+msgid "E1563: Socket path is too big"
+msgstr "E1563: Il percorso al socket è troppo lungo"
+
+msgid "E1564: Socket name cannot have slashes in it without being a path"
+msgstr "E1564: Il nome del socket non può contenere barre se non è un percorso"
+
+msgid "E1565: Socket server is not online, call remote_startserver() first"
+msgstr ""
+"E1565: Il server di socket non è online, chiamare prima remote_startserver()"
+
+#, c-format
+msgid "E1566: Failed connecting to socket %s: %s"
+msgstr "E1566: Connessione al socket %s: %s fallita"
+
+msgid "E1567: Cannot start socket server, socket path is unavailable"
+msgstr ""
+"E1567: Non posso far partire il server di socket, percorso di socket non "
+"disponibile"
+
+#, c-format
+msgid "E1568: OSC command response timed out: %.*s"
+msgstr "E1568: tempo di risposta a comando OSC terminato: %.*s"
+
+msgid "E1569: Cannot use listener_add in a listener callback"
+msgstr "E1569: Non posso usare listener_add in una callback listener"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 #. type of cmdline window or 0
 #. result of cmdline window or 0
@@ -10612,12 +10891,31 @@ msgstr ""
 msgid "whether to use a popup menu for Insert mode completion"
 msgstr "se usare un menù dinamico per il completamento in modo Insert"
 
+<<<<<<< HEAD
 msgid ""
 " \n"
 "popup menu item align order"
 msgstr ""
 " \n"
 "ordine di allineamento elemento menù dinamico (popup)"
+||||||| parent of 2ea917e02 (updated to match vim/master)
+msgid "popup menu item align order"
+msgstr "ordine di allineamento elemento menù bolla (popup)"
+=======
+msgid ""
+" \n"
+"popup menu item align order"
+msgstr ""
+" \n"
+"ordine di allineamento elemento menù dinamico (popup)"
+
+msgid ""
+" \n"
+"use fuzzy collection for specific completion modes"
+msgstr ""
+" \n"
+"usare raccolta approssimata per modi di completamento specificati"
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 msgid "options for the Insert mode completion info popup"
 msgstr ""
@@ -11144,6 +11442,9 @@ msgstr "lista dei caratteri contenuti in un nome di file"
 
 msgid "specifies the characters in an identifier"
 msgstr "lista dei caratteri contenuti in un identificativo"
+
+msgid "defines trigger strings for complete_match()"
+msgstr "lista stringhe che innescano complete_match()"
 
 msgid "specifies the characters in a keyword"
 msgstr "lista dei caratteri contenuti in una parola"

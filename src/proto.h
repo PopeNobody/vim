@@ -177,9 +177,16 @@ void mbyte_im_set_active(int active_arg);
 #  include "profiler.pro"
 # endif
 # include "quickfix.pro"
+<<<<<<< HEAD
 # ifdef FEAT_WAYLAND
 #  include "wayland.pro"
 # endif
+||||||| parent of 2ea917e02 (updated to match vim/master)
+=======
+#ifdef FEAT_WAYLAND
+# include "wayland.pro"
+#endif
+>>>>>>> 2ea917e02 (updated to match vim/master)
 # include "regexp.pro"
 # include "register.pro"
 # include "scriptfile.pro"

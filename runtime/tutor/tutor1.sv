@@ -1,49 +1,149 @@
 ===============================================================================
+<<<<<<< HEAD
 = V √§ l k o m m e n  t i l l  V I M - h a n d l e d n i n g e n  - Ver. 1.7  =
 ===============================================================================
 =			    K A P I T E L   E T T			      =
+||||||| parent of 2ea917e02 (updated to match vim/master)
+= V ‰ l k o m m e n  t i l l  h a n d l e d n i n g e n  i  V i m  - Ver. 1.5 =
+=======
+= V √§ l k o m m e n  t i l l  h a n d l e d n i n g e n  i  V i m  - Ver. 1.5 =
+>>>>>>> 2ea917e02 (updated to match vim/master)
 ===============================================================================
 
+<<<<<<< HEAD
      Vim √§r en v√§ldigt kraftfull redigerare som har m√•nga kommandon, alltf√∂r
      m√•nga att f√∂rklara i en handledning som denna. Den h√§r handledningen √§r
      gjord f√∂r att beskriva tillr√§ckligt m√•nga kommandon s√• att du enkelt ska
      kunna anv√§nda Vim som en redigerare f√∂r alla √§ndam√•l.
      Den ber√§knade tiden f√∂r att slutf√∂ra denna handledning √§r 30 minuter,
      beroende p√• hur mycket tid som l√§ggs ned p√• experimentering.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     Vim ‰r en v‰ldigt kraftfull redigerare som har mÂnga kommandon, alltfˆr
+     mÂnga att fˆrklara i en handledning som denna. Den h‰r handledningen ‰r
+     gjord fˆr att fˆrklara tillr‰ckligt mÂnga kommandon sÂ att du enkelt ska
+     kunna anv‰nda Vim som en redigerare fˆr alla ‰ndamÂl.
+=======
+     Vim √§r en v√§ldigt kraftfull redigerare som har m√•nga kommandon, alltf√∂r
+     m√•nga att f√∂rklara i en handledning som denna. Den h√§r handledningen √§r
+     gjord f√∂r att f√∂rklara tillr√§ckligt m√•nga kommandon s√• att du enkelt ska
+     kunna anv√§nda Vim som en redigerare f√∂r alla √§ndam√•l.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
      OBSERVERA:
      Kommandona i lektionerna kommer att modifiera texten. G√∂r en kopia av den
      h√§r filen att √∂va p√• (om du startade "vimtutor" √§r det h√§r redan en kopia).
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     Den ber‰knade tiden fˆr att slutfˆra denna handledning ‰r 25-30 minuter,
+     beroende pÂ hur mycket tid som l‰ggs ned pÂ experimentering.
+=======
+     Den ber√§knade tiden f√∂r att slutf√∂ra denna handledning √§r 25-30 minuter,
+     beroende p√• hur mycket tid som l√§ggs ned p√• experimentering.
+>>>>>>> 2ea917e02 (updated to match vim/master)
+
+<<<<<<< HEAD
+     Det √§r viktigt att komma ih√•g att den h√§r handledningen √§r konstruerad
+     att l√§ra vid anv√§ndning. Det betyder att du m√•ste k√∂ra kommandona f√∂r att
+     l√§ra dig dem ordentligt. Om du bara l√§ser texten s√• kommer du att gl√∂mma
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     Kommandona i lektionerna kommer att modifiera texten. Gˆr en kopia av den
+     h‰r filen att ˆva pÂ (om du startade "vimtutor ‰r det h‰r redan en kopia).
+
+     Det ‰r viktigt att komma ihÂg att den h‰r handledningen ‰r konstruerad
+     att l‰ra vid anv‰ndning. Det betyder att du mÂste kˆra kommandona fˆr att
+     l‰ra dig dem ordentligt. Om du bara l‰ser texten sÂ kommer du att glˆmma
+=======
+     Kommandona i lektionerna kommer att modifiera texten. G√∂r en kopia av den
+     h√§r filen att √∂va p√• (om du startade "vimtutor √§r det h√§r redan en kopia).
 
      Det √§r viktigt att komma ih√•g att den h√§r handledningen √§r konstruerad
      att l√§ra vid anv√§ndning. Det betyder att du m√•ste k√∂ra kommandona f√∂r att
      l√§ra dig dem ordentligt. Om du bara l√§ser texten s√• kommer du att gl√∂mma
+>>>>>>> 2ea917e02 (updated to match vim/master)
      kommandona!
+<<<<<<< HEAD
      F√∂rs√§kra dig nu om att din Caps-Lock-tangent INTE √§r aktiv och tryck p√•
      j-tangenten tillr√§ckligt m√•nga g√•nger f√∂r att f√∂rflytta mark√∂ren s√• att
      Lektion 1.1.1 fyller sk√§rmen helt.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+
+     Fˆrs‰kra dig nu om att din Caps-Lock tangent INTE ‰r aktiv och tryck pÂ
+     j-tangenten tillr‰ckligt mÂnga gÂnger fˆr att fˆrflytta markˆren sÂ att
+     Lektion 1.1.1 fyller sk‰rmen helt.
+=======
+
+     F√∂rs√§kra dig nu om att din Caps-Lock tangent INTE √§r aktiv och tryck p√•
+     j-tangenten tillr√§ckligt m√•nga g√•nger f√∂r att f√∂rflytta mark√∂ren s√• att
+     Lektion 1.1.1 fyller sk√§rmen helt.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 			Lektion 1.1.1: FLYTTA MARK√ñREN
 
 
    ** F√∂r att flytta mark√∂ren, tryck p√• tangenterna h,j,k,l som indikerat. **
 	     ^
+<<<<<<< HEAD
 	     k		Tips:  h-tangenten √§r till v√§nster och flyttar v√§nster.
        < h	 l >	       l-tangenten √§r till h√∂ger och flyttar h√∂ger.
 	     j		       j-tangenten ser ut som en pil ned.
 	     v
   1. Flytta runt mark√∂ren p√• sk√§rmen tills du k√§nner dig bekv√§m.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	     k		Tips:
+       < h	 l >	h-tangenten ‰r till v‰nster och flyttar till v‰nster.
+	     j		l-tangenten ‰r till hˆger och flyttar till hˆger.
+	     v		j-tangenten ser ut som en pil ned.
+  1. Flytta runt markˆren pÂ sk‰rmen tills du k‰nner dig bekv‰m.
+=======
+	     k		Tips:
+       < h	 l >	h-tangenten √§r till v√§nster och flyttar till v√§nster.
+	     j		l-tangenten √§r till h√∂ger och flyttar till h√∂ger.
+	     v		j-tangenten ser ut som en pil ned.
+  1. Flytta runt mark√∂ren p√• sk√§rmen tills du k√§nner dig bekv√§m.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. H√•ll ned tangenten (j) tills den repeterar.
      Nu vet du hur du tar dig till n√§sta lektion.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. HÂll ned tangenten pil ned (j) tills att den repeterar.
+---> Nu vet du hur du tar dig till n‰sta lektion.
+=======
+  2. H√•ll ned tangenten pil ned (j) tills att den repeterar.
+---> Nu vet du hur du tar dig till n√§sta lektion.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Flytta till Lektion 1.1.2, med hj√§lp av ned-tangenten.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta till Lektion 1.1.2, med hj‰lp av ned tangenten.
+=======
+  3. Flytta till Lektion 1.1.2, med hj√§lp av ned tangenten.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: Om du √§r os√§ker p√• n√•gonting du skrev, tryck <ESC> f√∂r att placera
 	dig i Normall√§ge. Skriv sedan om kommandot du ville anv√§nda.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Notera: Om du ‰r os‰ker pÂ nÂgonting du skrev, tryck <ESC> fˆr att placera dig
+	dig i Normal-l‰ge. Skriv sedan om kommandot.
+=======
+Notera: Om du √§r os√§ker p√• n√•gonting du skrev, tryck <ESC> f√∂r att placera dig
+	dig i Normal-l√§ge. Skriv sedan om kommandot.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: Piltangenterna borde ocks√• fungera. Men om du anv√§nder hjkl s√• kommer
 	du att kunna flytta runt mycket snabbare, n√§r du v√§l vant dig vid det.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Notera: Piltangenterna borde ocksÂ fungera.  Men om du anv‰nder hjkl sÂ kommer
+	du att kunna flytta omkring mycket snabbare, n‰r du v‰l vant dig vid
+	det.
+=======
+Notera: Piltangenterna borde ocks√• fungera.  Men om du anv√§nder hjkl s√• kommer
+	du att kunna flytta omkring mycket snabbare, n√§r du v√§l vant dig vid
+	det.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 			    Lektion 1.1.2: AVSLUTA VIM
@@ -51,14 +151,31 @@ NOTERA: Piltangenterna borde ocks√• fungera. Men om du anv√§nder hjkl s√• kommer
 
   !! NOTERA: Innan du utf√∂r n√•gon av punkterna nedan, l√§s hela lektionen!!
 
+<<<<<<< HEAD
   1. Tryck <ESC>-tangenten (f√∂r att se till att du √§r i Normall√§ge).
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Tryck <ESC>-tangenten (fˆr att se till att du ‰r i Normal-l‰ge).
+=======
+  1. Tryck <ESC>-tangenten (f√∂r att se till att du √§r i Normal-l√§ge).
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   2. Skriv:	:q! <ENTER>.
      Detta avslutar redigeraren UTAN att spara n√•gra √§ndringar.
 
+<<<<<<< HEAD
   3. Kom tillbaka hit genom att k√∂ra kommandot som tog dig till den h√§r
      handledningen. Det kan vara:  vimtutor <ENTER>
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Detta avslutar redigeraren UTAN att spara nÂgra ‰ndringar du gjort.
+     Om du vill spara ‰ndringarna och avsluta skriv:
+				:wq  <ENTER>
+=======
+---> Detta avslutar redigeraren UTAN att spara n√•gra √§ndringar du gjort.
+     Om du vill spara √§ndringarna och avsluta skriv:
+				:wq  <ENTER>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Om du har memorerat dessa steg och k√§nner dig s√§ker, k√∂r steg 1 till 3
      f√∂r att avsluta och starta om redigeraren.
 
@@ -66,20 +183,71 @@ NOTERA: :q! <ENTER> kastar alla √§ndringar du gjort. Om n√•gra lektioner l√§r
 	du dig hur du sparar √§ndringar till en fil.
 
   5. Flytta ned mark√∂ren till Lektion 1.1.3.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. N‰r du ser skal-prompten, skriv kommandot som tog dig in i den h‰r
+     handledningen.  Det kan vara:	vimtutor <ENTER>
+     Normalt vill du anv‰nda:		vim tutor <ENTER>
+=======
+  3. N√§r du ser skal-prompten, skriv kommandot som tog dig in i den h√§r
+     handledningen.  Det kan vara:	vimtutor <ENTER>
+     Normalt vill du anv√§nda:		vim tutor <ENTER>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> 'vim' betyder ˆppna redigeraren vim, 'tutor' ‰r filen du vill redigera.
+=======
+---> 'vim' betyder √∂ppna redigeraren vim, 'tutor' √§r filen du vill redigera.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Om du har memorerat dessa steg och k‰nner dig sj‰lvs‰ker, kˆr dÂ stegen
+     1 till 3 fˆr att avsluta och starta om redigeraren. Flytta sedan ned
+     markˆren till Lektion 1.1.3.
+=======
+  4. Om du har memorerat dessa steg och k√§nner dig sj√§lvs√§ker, k√∂r d√• stegen
+     1 till 3 f√∂r att avsluta och starta om redigeraren. Flytta sedan ned
+     mark√∂ren till Lektion 1.1.3.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 		     Lektion 1.1.3: TEXTREDIGERING - BORTTAGNING
 
 
+<<<<<<< HEAD
 	   ** Tryck  x  f√∂r att ta bort tecknet under mark√∂ren. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+** N‰r du ‰r i Normal-l‰ge tryck  x  fˆr att ta bort tecknet under markˆren. **
+=======
+** N√§r du √§r i Normal-l√§ge tryck  x  f√∂r att ta bort tecknet under mark√∂ren. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till raden nedan med markeringen --->.
+=======
+  1. Flytta mark√∂ren till raden nedan med markeringen --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. F√∂r att r√§tta felen, flytta mark√∂ren tills den st√•r p√• tecknet som ska
      tas bort.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Fˆr att r‰tta felen, flytta markˆren tills den stÂr pÂ tecknet som ska
+     tas bort. fix the errors, move the cursor until it is on top of the
+=======
+  2. F√∂r att r√§tta felen, flytta mark√∂ren tills den st√•r p√• tecknet som ska
+     tas bort. fix the errors, move the cursor until it is on top of the
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Tryck p√•  x-tangenten f√∂r att ta bort det o√∂nskade tecknet.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Tryck pÂ	x-tangenten fˆr att ta bort det felaktiga tecknet.
+=======
+  3. Tryck p√•	x-tangenten f√∂r att ta bort det felaktiga tecknet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   4. Upprepa steg 2 till 4 tills meningen √§r korrekt.
 
@@ -87,8 +255,16 @@ NOTERA: :q! <ENTER> kastar alla √§ndringar du gjort. Om n√•gra lektioner l√§r
 
   5. Nu n√§r raden √§r korrekt, g√• till Lektion 1.1.4.
 
+<<<<<<< HEAD
 NOTERA: N√§r du g√•r igenom den h√§r handledningen, f√∂rs√∂k inte memorera, l√§r
 	genom anv√§ndning.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+NOTERA: N‰r du gÂr igenom den h‰r handledningen, fˆrsˆk inte att memorera, l‰r
+	genom anv‰ndning.
+=======
+NOTERA: N√§r du g√•r igenom den h√§r handledningen, f√∂rs√∂k inte att memorera, l√§r
+	genom anv√§ndning.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -96,22 +272,66 @@ NOTERA: N√§r du g√•r igenom den h√§r handledningen, f√∂rs√∂k inte memorera, l√§r
 		      Lektion 1.1.4: TEXTREDIGERING - INFOGNING
 
 
+<<<<<<< HEAD
 		    ** Tryck  i  f√∂r att infoga text. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	 ** N‰r du ‰r i Normal-l‰ge tryck  i  fˆr att infoga text. **
+=======
+	 ** N√§r du √§r i Normal-l√§ge tryck  i  f√∂r att infoga text. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till f√∂rsta raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den fˆrsta raden nedan med markeringen --->.
+=======
+  1. Flytta mark√∂ren till den f√∂rsta raden nedan med markeringen --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. F√∂r att g√∂ra f√∂rsta raden likadan som den andra, flytta mark√∂ren till
      tecknet F√ñRE vilket texten ska infogas.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Fˆr att gˆra den fˆrsta raden likadan som den andra, flytta markˆren till
+     det fˆrsta tecknet EFTER d‰r text ska infogas.
+=======
+  2. F√∂r att g√∂ra den f√∂rsta raden likadan som den andra, flytta mark√∂ren till
+     det f√∂rsta tecknet EFTER d√§r text ska infogas.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   3. Tryck  i  och skriv in de n√∂dv√§ndiga till√§ggen.
 
+<<<<<<< HEAD
   4. N√§r varje fel √§r r√§ttat, tryck <ESC> f√∂r att √•terg√• till Normall√§ge.
      Upprepa steg 2 till 4 f√∂r att r√§tta meningen.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. N‰r du r‰ttat ett fel tryck <ESC> fˆr att ÂtergÂ till Normal-l‰ge.
+     Upprepa steg 2 till 4 fˆr att r‰tta meningen.
+=======
+  4. N√§r du r√§ttat ett fel tryck <ESC> f√∂r att √•terg√• till Normal-l√§ge.
+     Upprepa steg 2 till 4 f√∂r att r√§tta meningen.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> Det saknas lit fr√•n den h√§r .
 ---> Det saknas lite text fr√•n den h√§r raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Det sakns h‰r .
+---> Det saknas lite text frÂn den h‰r raden.
+=======
+---> Det sakns h√§r .
+---> Det saknas lite text fr√•n den h√§r raden.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. N√§r du k√§nner dig bekv√§m med att infoga text, g√• till Lektion 1.1.5.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. N‰r du k‰nner dig bekv‰m med att infoga text, gÂ till sammanfattningen
+     nedan.
+=======
+  5. N√§r du k√§nner dig bekv√§m med att infoga text, g√• till sammanfattningen
+     nedan.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -119,24 +339,74 @@ NOTERA: N√§r du g√•r igenom den h√§r handledningen, f√∂rs√∂k inte memorera, l√§r
 		     Lektion 1.1.5: TEXTREDIGERING - L√ÑGGA TILL
 
 
+<<<<<<< HEAD
 		    ** Tryck  A  f√∂r att l√§gga till text. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Markˆren flyttas genom att anv‰nda piltangenterna eller hjkl-tangenterna.
+	 h (v‰nster)	j (ned)       k (upp)	    l (hˆger)
+=======
+  1. Mark√∂ren flyttas genom att anv√§nda piltangenterna eller hjkl-tangenterna.
+	 h (v√§nster)	j (ned)       k (upp)	    l (h√∂ger)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till f√∂rsta raden nedan markerad med --->.
      Det spelar ingen roll p√• vilket tecken mark√∂ren √§r p√• den raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Fˆr att starta Vim (frÂn %-prompten) skriv:  vim FILNAMN <ENTER>
+=======
+  2. F√∂r att starta Vim (fr√•n %-prompten) skriv:  vim FILNAMN <ENTER>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Tryck  A  och skriv in de n√∂dv√§ndiga till√§ggen.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Fˆr att avsluta Vim skriv:  <ESC>  :q!  <ENTER>  fˆr att kasta ‰ndringar.
+		   ELLER skriv:  <ESC>	:wq  <ENTER>  fˆr att spara ‰ndringar.
+=======
+  3. F√∂r att avsluta Vim skriv:  <ESC>  :q!  <ENTER>  f√∂r att kasta √§ndringar.
+		   ELLER skriv:  <ESC>	:wq  <ENTER>  f√∂r att spara √§ndringar.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. N√§r texten har lagts till, tryck <ESC> f√∂r att √•terg√• till Normall√§ge.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Fˆr att ta bort tecknet under markˆren i Normal-l‰ge skriv:  x
+=======
+  4. F√∂r att ta bort tecknet under mark√∂ren i Normal-l√§ge skriv:  x
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Flytta mark√∂ren till den andra raden markerad ---> och upprepa
      steg 2 och 3 f√∂r att r√§tta denna mening.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Fˆr att infoga text vid markˆren i Normal-l‰ge skriv:
+	 i     skriv in text	<ESC>
+=======
+  5. F√∂r att infoga text vid mark√∂ren i Normal-l√§ge skriv:
+	 i     skriv in text	<ESC>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> Det saknas lite text fr√•n de
      Det saknas lite text fr√•n den h√§r raden.
 ---> Det saknas ocks√• lite tex
      Det saknas ocks√• lite text h√§r.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+NOTERA: Genom att trycka <ESC> kommer du att placeras i Normal-l‰ge eller
+	avbryta ett delvis f‰rdigskrivet kommando.
+=======
+NOTERA: Genom att trycka <ESC> kommer du att placeras i Normal-l√§ge eller
+	avbryta ett delvis f√§rdigskrivet kommando.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. N√§r du k√§nner dig bekv√§m med att l√§gga till text, g√• till Lektion 1.1.6.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Forts‰tt nu med Lektion 1.2.
+=======
+Forts√§tt nu med Lektion 1.2.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 		     Lektion 1.1.6: REDIGERA EN FIL
@@ -189,21 +459,69 @@ Forts√§tt nu med Lektion 1.2.
 			Lektion 1.2.1: BORTTAGNINGSKOMMANDON
 
 
+<<<<<<< HEAD
 		       ** Skriv  dw  f√∂r att ta bort ett ord. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	    ** Skriv  dw  fˆr att radera till slutet av ett ord. **
+=======
+	    ** Skriv  dw  f√∂r att radera till slutet av ett ord. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Tryck  <ESC>  f√∂r att se till att du √§r i Normall√§ge.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Tryck  <ESC>  fˆr att fˆrs‰kra dig om att du ‰r i Normal-l‰ge.
+=======
+  1. Tryck  <ESC>  f√∂r att f√∂rs√§kra dig om att du √§r i Normal-l√§ge.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Flytta mark√∂ren till raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Flytta markˆren till raden nedan markerad --->.
+=======
+  2. Flytta mark√∂ren till raden nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Flytta mark√∂ren till b√∂rjan av ett ord som beh√∂ver tas bort.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta markˆren till bˆrjan av ett ord som mÂste raderas.
+=======
+  3. Flytta mark√∂ren till b√∂rjan av ett ord som m√•ste raderas.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Skriv   dw	 f√∂r att f√• ordet att f√∂rsvinna.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Skriv   dw	 fˆr att radera ordet.
+=======
+  4. Skriv   dw	 f√∂r att radera ordet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: Bokstaven  d  kommer att synas p√• sista raden p√• sk√§rmen n√§r du
 	skriver den. Vim v√§ntar p√• att du ska skriva  w . Om du ser ett annat
 	tecken √§n  d  skrev du fel; tryck <ESC> och b√∂rja om.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  NOTERA: Bokst‰verna dw kommer att synas pÂ den sista raden pÂ sk‰rmen n‰r
+	du skriver dem. Om du skrev nÂgot fel, tryck  <ESC>  och bˆrja om.
+=======
+  NOTERA: Bokst√§verna dw kommer att synas p√• den sista raden p√• sk√§rmen n√§r
+	du skriver dem. Om du skrev n√•got fel, tryck  <ESC>  och b√∂rja om.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> Det finns a n√•gra ord kul som inte h√∂r hemma papper i den h√§r meningen.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Det ‰r ett nÂgra ord roliga att som inte hˆr hemma i den h‰r meningen.
+
+  5. Upprepa stegen 3 och 4 tills meningen ‰r korrekt och gÂ till Lektion 1.2.2.
+=======
+---> Det √§r ett n√•gra ord roliga att som inte h√∂r hemma i den h√§r meningen.
+
+  5. Upprepa stegen 3 och 4 tills meningen √§r korrekt och g√• till Lektion 1.2.2.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   5. Upprepa steg 3 och 4 tills meningen √§r korrekt och g√• till Lektion 1.2.2.
 
@@ -212,20 +530,62 @@ NOTERA: Bokstaven  d  kommer att synas p√• sista raden p√• sk√§rmen n√§r du
 		      Lektion 1.2.2: FLER BORTTAGNINGSKOMMANDON
 
 
+<<<<<<< HEAD
 	   ** Skriv  d$  f√∂r att ta bort till slutet av raden. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	   ** Skriv  d$	fˆr att radera till slutet pÂ raden. **
+=======
+	   ** Skriv  d$	f√∂r att radera till slutet p√• raden. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Tryck  <ESC>  f√∂r att se till att du √§r i Normall√§ge.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Tryck  <ESC>  fˆr att fˆrs‰kra dig om att du ‰r i Normal-l‰ge.
+=======
+  1. Tryck  <ESC>  f√∂r att f√∂rs√§kra dig om att du √§r i Normal-l√§ge.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Flytta mark√∂ren till raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Flytta markˆren till raden nedan markerad --->.
+=======
+  2. Flytta mark√∂ren till raden nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Flytta mark√∂ren till slutet av den korrekta raden (EFTER den f√∂rsta . ).
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta markˆren till slutet pÂ den r‰tta raden (EFTER den fˆrsta . ).
+=======
+  3. Flytta mark√∂ren till slutet p√• den r√§tta raden (EFTER den f√∂rsta . ).
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Skriv    d$    f√∂r att ta bort till slutet av raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Skriv    d$    fˆr att radera till slutet pÂ raden.
+=======
+  4. Skriv    d$    f√∂r att radera till slutet p√• raden.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> N√•gon skrev slutet av denna rad tv√• g√•nger. slutet av denna rad tv√• g√•nger.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> NÂgon skrev slutet pÂ den h‰r raden tvÂ gÂnger. den h‰r raden tvÂ gÂnger.
+=======
+---> N√•gon skrev slutet p√• den h√§r raden tv√• g√•nger. den h√§r raden tv√• g√•nger.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
   5. G√• vidare till Lektion 1.2.3 f√∂r att f√∂rst√• vad som h√§nder.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. GÂ vidare till Lektion 1.2.3 fˆr att fˆrstÂ vad det ‰r som h‰nder.
+=======
+  5. G√• vidare till Lektion 1.2.3 f√∂r att f√∂rst√• vad det √§r som h√§nder.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -235,15 +595,48 @@ NOTERA: Bokstaven  d  kommer att synas p√• sista raden p√• sk√§rmen n√§r du
 		     Lektion 1.2.3: OM OPERATORER OCH R√ñRELSER
 
 
+<<<<<<< HEAD
   M√•nga kommandon som √§ndrar text √§r gjorda av en operator och en r√∂relse.
   Formatet f√∂r ett borttagningskommando med  d  borttagningsoperatorn √§r:
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Syntaxen fˆr  d  raderingskommandot ‰r fˆljande:
+=======
+  Syntaxen f√∂r  d  raderingskommandot √§r f√∂ljande:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   	d   r√∂relse
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	 [nummer]   d	objekt	    ELLER	     d	 [nummer]   objekt
+  Var:
+    nummer - ‰r antalet upprepningar av kommandot (valfritt, standard=1).
+    d - ‰r kommandot fˆr att radera.
+    objekt - ‰r vad kommandot kommer att operera pÂ (listade nedan).
+=======
+	 [nummer]   d	objekt	    ELLER	     d	 [nummer]   objekt
+  Var:
+    nummer - √§r antalet upprepningar av kommandot (valfritt, standard=1).
+    d - √§r kommandot f√∂r att radera.
+    objekt - √§r vad kommandot kommer att operera p√• (listade nedan).
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   D√§r:
     d      - √§r borttagningsoperatorn.
     r√∂relse - √§r vad operatorn ska operera p√• (listad nedan).
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  En kort lista ˆver objekt:
+    w - frÂn markˆren till slutet av ordet, inklusive blanksteget.
+    e - frÂn markˆren till slutet av ordet, EJ inklusive blanksteget.
+    $ - frÂn markˆren till slutet pÂ raden.
+=======
+  En kort lista √∂ver objekt:
+    w - fr√•n mark√∂ren till slutet av ordet, inklusive blanksteget.
+    e - fr√•n mark√∂ren till slutet av ordet, EJ inklusive blanksteget.
+    $ - fr√•n mark√∂ren till slutet p√• raden.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   En kort lista med r√∂relser:
     w - till b√∂rjan av n√§sta ord, EXKLUSIVE dess f√∂rsta tecken.
     e - till slutet av nuvarande ord, INKLUSIVE det sista tecknet.
@@ -273,6 +666,15 @@ NOTERA: Att bara trycka r√∂relsen i Normall√§ge utan operator kommer att flytta
 ---> Detta √§r bara en rad med ord som du kan flytta runt i.
 
   6. G√• vidare till Lektion 1.2.5.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+NOTERA:  Fˆr den ‰ventyrslystne, genom att bara trycka pÂ objektet i
+	 Normal-l‰ge (utan kommando) sÂ kommer markˆren att flyttas som
+	 angivet i objektlistan.
+=======
+NOTERA:  F√∂r den √§ventyrslystne, genom att bara trycka p√• objektet i
+	 Normal-l√§ge (utan kommando) s√• kommer mark√∂ren att flyttas som
+	 angivet i objektlistan.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -281,22 +683,98 @@ NOTERA: Att bara trycka r√∂relsen i Normall√§ge utan operator kommer att flytta
 		     Lektion 1.2.5: ANV√ÑNDA ANTAL F√ñR ATT TA BORT MER
 
 
+<<<<<<< HEAD
    ** Att skriva ett nummer med en operator repeterar den s√• m√•nga g√•nger. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	       ** Skriv	 dd   fˆr att radera hela raden. **
+=======
+	       ** Skriv	 dd   f√∂r att radera hela raden. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   I kombinationen av borttagningsoperatorn och en r√∂relse n√§mnd ovan kan du
   infoga ett antal f√∂re r√∂relsen f√∂r att ta bort mer:
 	 d   antal   r√∂relse
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  PÂ grund av hur vanligt det ‰r att ta bort hela rader, valde upphovsmannen
+  till Vi att det skulle vara enklare att bara trycka d tvÂ gÂnger i rad fˆr
+  att ta bort en rad.
+=======
+  P√• grund av hur vanligt det √§r att ta bort hela rader, valde upphovsmannen
+  till Vi att det skulle vara enklare att bara trycka d tv√• g√•nger i rad f√∂r
+  att ta bort en rad.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till det f√∂rsta VERSALA ordet p√• raden markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den andra raden i frasen nedan.
+  2. Skriv  dd  fˆr att radera raden.
+  3. Flytta nu till den fj‰rde raden.
+  4. Skriv   2dd   (kom ihÂg:  nummer-kommando-objekt) fˆr att radera de tvÂ
+     raderna.
+=======
+  1. Flytta mark√∂ren till den andra raden i frasen nedan.
+  2. Skriv  dd  f√∂r att radera raden.
+  3. Flytta nu till den fj√§rde raden.
+  4. Skriv   2dd   (kom ih√•g:  nummer-kommando-objekt) f√∂r att radera de tv√•
+     raderna.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   2. Skriv  d2w  f√∂r att ta bort de tv√• VERSALA orden.
 
   3. Upprepa steg 1 och 2 med olika antal f√∂r att ta bort de efterf√∂ljande
      VERSALA orden med ett kommando.
 
+<<<<<<< HEAD
 --->  denna ABC DE rad FGHI JK LMN OP av ord √§r Q RS TUV st√§dad.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			 Lektion 1.2.5: ≈NGRA-KOMMANDOT
+=======
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			 Lektion 1.2.5: √ÖNGRA-KOMMANDOT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
+||||||| parent of 2ea917e02 (updated to match vim/master)
+** Skriv  u fˆr att Ângra det senaste kommandona,  U fˆr att fixa en hel rad. **
+
+  1. Flytta markˆren till slutet av raden nedan markerad ---> och placera den
+     pÂ det fˆrsta felet.
+  2. Skriv  x  fˆr att radera den fˆrsta felaktiga tecknet.
+  3. Skriv nu  u  fˆr att Ângra det senaste kˆrda kommandot.
+  4. R‰tta den h‰r gÂngen alla felen pÂ raden med  x-kommandot.
+  5. Skriv nu  U  fˆr att Âterst‰lla raden till dess ursprungliga utseende.
+  6. Skriv nu  u  nÂgra gÂnger fˆr att Ângra  U  och tidigare kommandon.
+  7. Tryck nu CTRL-R (hÂll inne CTRL samtidigt som du trycker R) nÂgra gÂnger
+     fˆr att upprepa kommandona (Ângra Ângringarna).
+
+---> Fiixa felen ppÂ deen h‰‰r meningen och Âterskapa dem med Ângra.
+
+  8. Det h‰r ‰r v‰ldigt anv‰ndbara kommandon.  GÂ nu vidare till
+     Lektion 1.2 Sammanfattning.
+
+=======
+** Skriv  u f√∂r att √•ngra det senaste kommandona,  U f√∂r att fixa en hel rad. **
+
+  1. Flytta mark√∂ren till slutet av raden nedan markerad ---> och placera den
+     p√• det f√∂rsta felet.
+  2. Skriv  x  f√∂r att radera den f√∂rsta felaktiga tecknet.
+  3. Skriv nu  u  f√∂r att √•ngra det senaste k√∂rda kommandot.
+  4. R√§tta den h√§r g√•ngen alla felen p√• raden med  x-kommandot.
+  5. Skriv nu  U  f√∂r att √•terst√§lla raden till dess ursprungliga utseende.
+  6. Skriv nu  u  n√•gra g√•nger f√∂r att √•ngra  U  och tidigare kommandon.
+  7. Tryck nu CTRL-R (h√•ll inne CTRL samtidigt som du trycker R) n√•gra g√•nger
+     f√∂r att upprepa kommandona (√•ngra √•ngringarna).
+
+---> Fiixa felen pp√• deen h√§√§r meningen och √•terskapa dem med √•ngra.
+
+  8. Det h√§r √§r v√§ldigt anv√§ndbara kommandon.  G√• nu vidare till
+     Lektion 1.2 Sammanfattning.
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -304,17 +782,36 @@ NOTERA: Att bara trycka r√∂relsen i Normall√§ge utan operator kommer att flytta
 			 Lektion 1.2.6: OPERERA P√Ö RADER
 
 
+<<<<<<< HEAD
 		   ** Skriv  dd   f√∂r att ta bort en hel rad. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Fˆr att radera frÂn markˆren till slutet av ett ord skriv:    dw
+=======
+  1. F√∂r att radera fr√•n mark√∂ren till slutet av ett ord skriv:    dw
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   P√• grund av hur vanligt det √§r att ta bort hela rader, beslutade Vis
   konstrukt√∂rer att det skulle vara enklare att bara skriva tv√• d f√∂r att
   ta bort en rad.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Fˆr att radera frÂn markˆren till slutet av en rad skriv:    d$
+=======
+  2. F√∂r att radera fr√•n mark√∂ren till slutet av en rad skriv:    d$
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till den andra raden i frasen nedan.
   2. Skriv  dd  f√∂r att ta bort raden.
   3. Flytta nu till den fj√§rde raden.
   4. Skriv   2dd   f√∂r att ta bort tv√• rader.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Fˆr att radera en hel rad skriv:    dd
+=======
+  3. F√∂r att radera en hel rad skriv:    dd
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 --->  1)  Rosor √§r r√∂da,
 --->  2)  Lera √§r kul,
 --->  3)  Violer √§r bl√•,
@@ -322,11 +819,33 @@ NOTERA: Att bara trycka r√∂relsen i Normall√§ge utan operator kommer att flytta
 --->  5)  Klockor visar tid,
 --->  6)  Socker √§r s√∂tt
 --->  7)  Och det √§r du med.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Syntaxen fˆr ett kommando i Normal-l‰ge ‰r:
+=======
+  4. Syntaxen f√∂r ett kommando i Normal-l√§ge √§r:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 Att dubbla f√∂r att operera p√• en rad fungerar ocks√• f√∂r operatorer n√§mnda nedan.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 			 Lektion 1.2.7: √ÖNGRA-KOMMANDOT
+||||||| parent of 2ea917e02 (updated to match vim/master)
+       [nummer]   kommando   objekt   ELLER   kommando   [nummer]   objekt
+     d‰r:
+       nummer - ‰r hur mÂnga gÂnger kommandot kommandot ska repeteras
+       kommando - ‰r vad som ska gˆras, t.ex.  d  fˆr att radera
+       objekt - ‰r vad kommandot ska operera pÂ, som t.ex.  w (ord),
+		$ (till slutet av raden), etc.
+=======
+       [nummer]   kommando   objekt   ELLER   kommando   [nummer]   objekt
+     d√§r:
+       nummer - √§r hur m√•nga g√•nger kommandot kommandot ska repeteras
+       kommando - √§r vad som ska g√∂ras, t.ex.  d  f√∂r att radera
+       objekt - √§r vad kommandot ska operera p√•, som t.ex.  w (ord),
+		$ (till slutet av raden), etc.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 
    ** Tryck  u  f√∂r att √•ngra senaste kommandot,  U  f√∂r att fixa en hel rad. **
 
@@ -369,72 +888,238 @@ Att dubbla f√∂r att operera p√• en rad fungerar ocks√• f√∂r operatorer n√§mnda n
   8. F√∂r att √•ngra tidigare handlingar, skriv:         u  (litet u)
      F√∂r att √•ngra alla √§ndringar p√• en rad, skriv:    U  (stort U)
      F√∂r att √•ngra √•ngringarna, skriv:                 CTRL-R
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Fˆr att Ângra tidigare kommandon, skriv:  u (litet u)
+     Fˆr att Ângra alla tidigare ‰ndringar pÂ en rad skriv:  U (stort U)
+     Fˆr att Ângra Ângringar tryck:  CTRL-R
+=======
+  5. F√∂r att √•ngra tidigare kommandon, skriv:  u (litet u)
+     F√∂r att √•ngra alla tidigare √§ndringar p√• en rad skriv:  U (stort U)
+     F√∂r att √•ngra √•ngringar tryck:  CTRL-R
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 			 Lektion 1.3.1: KLISTRA IN-KOMMANDOT
 
 
+<<<<<<< HEAD
        ** Skriv  p  f√∂r att klistra in tidigare borttagen text efter mark√∂ren. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+   ** Skriv  p  fˆr att klistra in den senaste raderingen efter markˆren. **
+=======
+   ** Skriv  p  f√∂r att klistra in den senaste raderingen efter mark√∂ren. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den fˆrsta raden i listan nedan.
+=======
+  1. Flytta mark√∂ren till den f√∂rsta raden i listan nedan.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Skriv  dd  f√∂r att ta bort raden och lagra den i ett Vim-register.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Skriv  dd  fˆr att radera raden och lagra den i Vims buffert.
+=======
+  2. Skriv  dd  f√∂r att radera raden och lagra den i Vims buffert.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Flytta mark√∂ren till rad c), OVANF√ñR d√§r den borttagna raden ska vara.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta markˆren till raden OVANF÷R d‰r den raderade raden borde vara.
+=======
+  3. Flytta mark√∂ren till raden OVANF√ñR d√§r den raderade raden borde vara.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Skriv   p   f√∂r att l√§gga raden under mark√∂ren.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. N‰r du ‰r i Normal-l‰ge, skriv    p	 fˆr att byta ut raden.
+=======
+  4. N√§r du √§r i Normal-l√§ge, skriv    p	 f√∂r att byta ut raden.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. Upprepa steg 2 till 4 f√∂r att l√§gga alla rader i korrekt ordning.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Repetera stegen 2 till 4 fˆr att klistra in alla rader i r‰tt ordning.
+=======
+  5. Repetera stegen 2 till 4 f√∂r att klistra in alla rader i r√§tt ordning.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> d) Kan du ocks√• l√§ra dig?
 ---> b) Violer √§r bl√•,
 ---> c) Intelligens √§r l√§rt,
 ---> a) Rosor √§r r√∂da,
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     d) Kan du l‰ra dig ocksÂ?
+     b) Violetter ‰r blÂ,
+     c) Intelligens fÂs genom l‰rdom,
+     a) Rosor ‰r rˆda,
+=======
+     d) Kan du l√§ra dig ocks√•?
+     b) Violetter √§r bl√•,
+     c) Intelligens f√•s genom l√§rdom,
+     a) Rosor √§r r√∂da,
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 		       Lektion 1.3.2: ERS√ÑTT-KOMMANDOT
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		       Lesson 1.3.2: ERSƒTT-KOMMANDOT
+=======
+		       Lesson 1.3.2: ERS√ÑTT-KOMMANDOT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
        ** Skriv  rx  f√∂r att ers√§tta tecknet vid mark√∂ren med  x . **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  ** Skriv  r  och ett tecken fˆr att ers‰tta tecknet under markˆren. **
+=======
+  ** Skriv  r  och ett tecken f√∂r att ers√§tta tecknet under mark√∂ren. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den fˆrsta raden nedan markerad --->.
+=======
+  1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Flytta mark√∂ren s√• att den √§r ovanp√• det f√∂rsta felet.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Flytta markˆren sÂ att den stÂr pÂ det fˆrsta felet.
+=======
+  2. Flytta mark√∂ren s√• att den st√•r p√• det f√∂rsta felet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv   r	och sedan tecknet som borde vara d√§r.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Skriv   r	och sedan det tecken som borde ers‰tta felet.
+=======
+  3. Skriv   r	och sedan det tecken som borde ers√§tta felet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Upprepa steg 2 och 3 tills den f√∂rsta raden √§r lika som den andra.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Repetera steg 2 och 3 tills den fˆrsta raden ‰r korrekt.
+=======
+  4. Repetera steg 2 och 3 tills den f√∂rsta raden √§r korrekt.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 --->  N√§e danne rad skrevs in, tryckte n√•gpn n√•gra felaktiga tangenter!
 --->  N√§r denna rad skrevs in, tryckte n√•gon n√•gra felaktiga tangenter!
+||||||| parent of 2ea917e02 (updated to match vim/master)
+--->  N‰r drn h‰r ruden skrevs, trickte nÂgon pÂ fil knappar!
+--->  N‰r den h‰r raden skrevs, tryckte nÂgon pÂ fel knappar!
+=======
+--->  N√§r drn h√§r ruden skrevs, trickte n√•gon p√• fil knappar!
+--->  N√§r den h√§r raden skrevs, tryckte n√•gon p√• fel knappar!
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. G√• nu vidare till Lektion 1.3.3.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. GÂ nu vidare till Lektion 1.3.2.
+=======
+  5. G√• nu vidare till Lektion 1.3.2.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: Kom ih√•g att du b√∂r l√§ra dig genom att g√∂ra, inte genom att memorera.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+NOTERA: Kom ihÂg att du skall l‰ra dig genom anv‰ndning, inte genom memorering.
+=======
+NOTERA: Kom ih√•g att du skall l√§ra dig genom anv√§ndning, inte genom memorering.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 			Lektion 1.3.3: √ÑNDRA-OPERATORN
+||||||| parent of 2ea917e02 (updated to match vim/master)
+			Lektion 1.3.3: ƒNDRA-KOMMANDOT
+=======
+			Lektion 1.3.3: √ÑNDRA-KOMMANDOT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
 	   ** F√∂r att √§ndra till slutet av ett ord, skriv  ce . **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	   ** Fˆr att ‰ndra en del eller ett helt ord, skriv  cw . **
+=======
+	   ** F√∂r att √§ndra en del eller ett helt ord, skriv  cw . **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den fˆrsta redan nedan markerad --->.
+=======
+  1. Flytta mark√∂ren till den f√∂rsta redan nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Placera mark√∂ren p√•  u  i  kubw.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Placera markˆren pÂ d i rdrtn.
+=======
+  2. Placera mark√∂ren p√• d i rdrtn.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv  ce  och det korrekta ordet (i detta fall, skriv  ine ).
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Skriv  cw  och det r‰tta ordet (i det h‰r fallet, skriv "aden".)
+=======
+  3. Skriv  cw  och det r√§tta ordet (i det h√§r fallet, skriv "aden".)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Tryck <ESC> och flytta till n√§sta tecken som beh√∂ver √§ndras.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Tryck <ESC> och flytta markˆren till n‰sta fel (det fˆrsta tecknet som
+     ska ‰ndras.)
+=======
+  4. Tryck <ESC> och flytta mark√∂ren till n√§sta fel (det f√∂rsta tecknet som
+     ska √§ndras.)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. Upprepa steg 3 och 4 tills den f√∂rsta meningen √§r likadan som den andra.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Repetera steg 3 och 4 tills den fˆrsta raden ‰r likadan som den andra.
+=======
+  5. Repetera steg 3 och 4 tills den f√∂rsta raden √§r likadan som den andra.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> Denna kubw har n√•gra otf som mfpr √§ndras anef √§ndra-operatorn.
 ---> Denna rad har n√•gra ord som beh√∂ver √§ndras med √§ndra-operatorn.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Den h‰r rdrtn har nÂgra otf som brhotrt ‰ndras mrf ‰ndra-komjendit.
+---> Den h‰r raden har nÂgra ord som behˆver ‰ndras med ‰ndra-kommandot.
+=======
+---> Den h√§r rdrtn har n√•gra otf som brhotrt √§ndras mrf √§ndra-komjendit.
+---> Den h√§r raden har n√•gra ord som beh√∂ver √§ndras med √§ndra-kommandot.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 Observera att  ce  tar bort ordet och placerar dig i Infogningsl√§ge.
                cc  g√∂r samma sak f√∂r hela raden.
 
@@ -482,10 +1167,16 @@ NOTERA: Du kan anv√§nda Backsteg-tangenten f√∂r att r√§tta misstag n√§r du skriv
 	 c   [antal]   r√∂relse
 
 G√• nu vidare till n√§sta lektion.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Notera att  cw  inte bara ‰ndrar ordet, utan ‰ven placerar dig i infogningsl‰ge.
+=======
+Notera att  cw  inte bara √§ndrar ordet, utan √§ven placerar dig i infogningsl√§ge.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 		  Lektion 1.4.1: MARK√ñRPOSITION OCH FILSTATUS
 
   ** Skriv CTRL-G f√∂r att visa din position i filen och filstatus.
@@ -510,26 +1201,70 @@ NOTERA: Du kanske ser mark√∂rpositionen i nedre h√∂gra h√∂rnet av sk√§rmen.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 			Lektion 1.4.2: S√ñK-KOMMANDOT
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		       Lektion 1.3.4: FLER ƒNDRINGAR MED c
+=======
+		       Lektion 1.3.4: FLER √ÑNDRINGAR MED c
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
      ** Skriv  /  f√∂ljt av en fras f√∂r att s√∂ka efter frasen. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     ** ƒndra-kommandot anv‰nds pÂ samma objekt som radera. **
+=======
+     ** √Ñndra-kommandot anv√§nds p√• samma objekt som radera. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. I Normall√§ge, skriv  /  tecknet. L√§gg m√§rke till att det och mark√∂ren
      visas l√§ngst ned p√• sk√§rmen som med  :  kommandot.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. ƒndra-kommandot fungerar pÂ samma s‰tt som radera. Syntaxen ‰r:
+=======
+  1. √Ñndra-kommandot fungerar p√• samma s√§tt som radera. Syntaxen √§r:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   2. Skriv nu 'feeeel' <ENTER>. Detta √§r ordet du vill s√∂ka efter.
 
+<<<<<<< HEAD
   3. F√∂r att s√∂ka efter samma fras igen, skriv helt enkelt  n .
      F√∂r att s√∂ka efter samma fras i motsatt riktning, skriv  N .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Objekten ‰r ocksÂ de samma, som t.ex.   w (ord), $ (slutet av raden), etc.
+=======
+  2. Objekten √§r ocks√• de samma, som t.ex.   w (ord), $ (slutet av raden), etc.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. F√∂r att s√∂ka efter en fras bakl√§nges, anv√§nd  ?  ist√§llet f√∂r  / .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta till den fˆrsta raden nedan markerad -->.
+=======
+  3. Flytta till den f√∂rsta raden nedan markerad -->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. F√∂r att g√• tillbaka dit du kom ifr√•n, tryck  CTRL-O  (h√•ll Ctrl nedtryckt
      medan du trycker bokstaven o). Upprepa f√∂r att g√• l√§ngre tillbaka. CTRL-I
      g√•r fram√•t.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Flytta markˆren till det fˆrsta felet.
+=======
+  4. Flytta mark√∂ren till det f√∂rsta felet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 ---> "feeeel" √§r inte hur man stavar feel; feeeel √§r ett fel.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. Skriv  c$  fˆr att gˆra resten av raden likadan som den andra och tryck
+     <ESC>.
+=======
+  5. Skriv  c$  f√∂r att g√∂ra resten av raden likadan som den andra och tryck
+     <ESC>.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: N√§r s√∂kningen n√•r slutet av filen forts√§tter den fr√•n b√∂rjan, s√•vida
 	inte 'wrapscan'-alternativet har √•terst√§llts.
 
@@ -554,6 +1289,13 @@ NOTERA: N√§r s√∂kningen n√•r slutet av filen forts√§tter den fr√•n b√∂rjan, s√•v
 
 NOTERA: Detta √§r v√§ldigt anv√§ndbart vid fels√∂kning av ett program med
 	omatchade parenteser!
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Slutet pÂ den h‰r raden behˆver hj‰lp med att fÂ den att likna den andra.
+---> Slutet pÂ den h‰r raden behˆver r‰ttas till med  c$-kommandot.
+=======
+---> Slutet p√• den h√§r raden beh√∂ver hj√§lp med att f√• den att likna den andra.
+---> Slutet p√• den h√§r raden beh√∂ver r√§ttas till med  c$-kommandot.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 
@@ -561,15 +1303,57 @@ NOTERA: Detta √§r v√§ldigt anv√§ndbart vid fels√∂kning av ett program med
 		      Lektion 1.4.4: ERS√ÑTT-KOMMANDOT
 
 
+<<<<<<< HEAD
 	** Skriv  :s/gammalt/nytt/g  f√∂r att ers√§tta 'gammalt' med 'nytt'. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Fˆr att ers‰tta text som redan har blivit raderad, skriv   p .
+     Detta klistrar in den raderade texten EFTER markˆren (om en rad raderades
+     kommer den att hamna pÂ raden under markˆren.
+=======
+  1. F√∂r att ers√§tta text som redan har blivit raderad, skriv   p .
+     Detta klistrar in den raderade texten EFTER mark√∂ren (om en rad raderades
+     kommer den att hamna p√• raden under mark√∂ren.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Fˆr att ers‰tta tecknet under markˆren, skriv   r   och sedan tecknet som
+     kommer att ers‰tta orginalet.
+=======
+  2. F√∂r att ers√§tta tecknet under mark√∂ren, skriv   r   och sedan tecknet som
+     kommer att ers√§tta orginalet.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Skriv  :s/denn/den/ <ENTER> . Notera att detta kommando bara √§ndrar den
      f√∂rsta f√∂rekomsten av "denn" p√• raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. ƒndra-kommandot lÂter dig ‰ndra det angivna objektet frÂn markˆren till
+     slutet pÂ objektet. eg. Skriv  cw  fˆr att ‰ndra frÂn markˆren till slutet
+     pÂ ordet, c$	fˆr att ‰ndra till slutet pÂ en rad.
+=======
+  3. √Ñndra-kommandot l√•ter dig √§ndra det angivna objektet fr√•n mark√∂ren till
+     slutet p√• objektet. eg. Skriv  cw  f√∂r att √§ndra fr√•n mark√∂ren till slutet
+     p√• ordet, c$	f√∂r att √§ndra till slutet p√• en rad.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv nu  :s/denn/den/g . Att l√§gga till  g  flaggan betyder att ers√§tta
      globalt p√• raden, och √§ndrar alla f√∂rekomster av "denn" p√• raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Syntaxen fˆr ‰ndra-kommandot ‰r:
+
+	 [nummer]   c	objekt	      ELLER	c   [nummer]   objekt
+
+GÂ nu till n‰sta lektion.
+=======
+  4. Syntaxen f√∂r √§ndra-kommandot √§r:
+
+	 [nummer]   c	objekt	      ELLER	c   [nummer]   objekt
+
+G√• nu till n√§sta lektion.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ---> denn b√§sta tiden att se denn blomman √§r under denn sommarn.
 
@@ -584,41 +1368,311 @@ NOTERA: Detta √§r v√§ldigt anv√§ndbart vid fels√∂kning av ett program med
 			       Lektion 1.4 SAMMANFATTNING
 
 
+<<<<<<< HEAD
   1. CTRL-G  visar din position i filen och filstatus.
 	     G  flyttar till slutet av filen.
      antal  G  flyttar till det radnumret.
 	    gg  flyttar till f√∂rsta raden.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  ** Tryck CTRL-g fˆr att visa din position i filen och filstatusen.
+     Tryck SHIFT-G fˆr att flytta till en rad i filen. **
+=======
+  ** Tryck CTRL-g f√∂r att visa din position i filen och filstatusen.
+     Tryck SHIFT-G f√∂r att flytta till en rad i filen. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Att skriva  /  f√∂ljt av en fras s√∂ker FRAM√ÖT efter frasen.
      Att skriva  ?  f√∂ljt av en fras s√∂ker BAK√ÖT efter frasen.
      Efter en s√∂kning, skriv  n  f√∂r att hitta n√§sta f√∂rekomst i samma
      riktning eller  N  f√∂r att s√∂ka i motsatt riktning.
      CTRL-O tar dig tillbaka till √§ldre positioner, CTRL-I till nyare positioner.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Notera: L‰sa hela den lektion innan du utfˆr nÂgot av stegen!!
+=======
+  Notera: L√§sa hela den lektion innan du utf√∂r n√•got av stegen!!
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Att skriva  %  medan mark√∂ren √§r p√• en (, ), [, ], { eller } hittar dess
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. HÂll ned Ctrl-tangenten och tryck  g . En statusrad med filnamn och raden
+     du befinner dig pÂ kommer att synas. Kom ihÂg radnummret till Steg 3.
+
+  2. Tryck shift-G fˆr att flytta markˆren till slutet pÂ filen.
+
+  3. Skriv in nummret pÂ raden du var pÂ och tryck sedan shift-G. Detta kommer
+     att ta dig tillbaka till raden du var pÂ n‰r du fˆrst tryckte Ctrl-g.
+     (N‰r du skriver in nummren, kommer de INTE att visas pÂ sk‰rmen.)
+
+  4. Om du k‰nner dig s‰ker pÂ det h‰r, utfˆr steg 1 till 3.
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			Lektion 1.4.2: S÷K-KOMMANDOT
+
+
+     ** Skriv  /  fˆljt av en fras fˆr att sˆka efter frasen. **
+
+  1. I Normal-l‰ge skriv /-tecknet. Notera att det och markˆren blir synlig
+     l‰ngst ned pÂ sk‰rmen precis som med :-kommandot.
+
+  2. Skriv nu "feeel" <ENTER>. Det h‰r ‰r ordet du vill sˆka efter.
+
+  3. Fˆr att sˆka efter samma fras igen, tryck helt enkelt  n .
+     Fˆr att sˆka efter samma fras igen i motsatt riktning, tryck  Shift-N .
+
+  4. Om du vill sˆka efter en fras bakÂt i filen, anv‰nd kommandot  ?  ist‰llet
+     fˆr /.
+
+---> "feeel" ‰r inte r‰tt s‰tt att stava fel: feeel ‰r ett fel.
+
+Notera: N‰r sˆkningen nÂr slutet pÂ filen kommer den att forts‰tta vid bˆrjan.
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		   Lektion 1.4.3: S÷KNING EFTER MATCHANDE PARENTESER
+
+
+	      ** Skriv  %  fˆr att hitta en matchande ),], or } . **
+
+  1. Placera markˆren pÂ nÂgon av (, [, or { pÂ raden nedan markerad --->.
+
+  2. Skriv nu %-tecknet.
+
+  3. Markˆren borde vara pÂ den matchande parentesen eller hakparentesen.
+
+  4. Skriv  %  fˆr att flytta markˆren tillbaka till den fˆrsta hakparentesen
+     (med matchning).
+
+---> Det ( h‰r ‰r en testrad med (, [ ] och { } i den. ))
+
+Notera: Det h‰r ‰r v‰ldigt anv‰ndbart vid avlusning av ett program med icke
+	matchande parenteser!
+
+
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		      Lektion 1.4.4: ETT SƒTT ATT ƒNDRA FEL
+
+
+	** Skriv  :s/gammalt/nytt/g  fˆr att ers‰tta "gammalt" med "nytt". **
+
+  1. Flytta markˆren till raden nedan markerad --->.
+
+  2. Skriv  :s/denn/den <ENTER> . Notera att det h‰r kommandot bara ‰ndrar den
+     fˆrsta fˆrekomsten pÂ raden.
+
+  3. Skriv nu	 :s/denn/den/g	   vilket betyder ers‰tt globalt pÂ raden.
+     Det ‰ndrar alla fˆrekomster pÂ raden.
+
+---> denn b‰sta tiden att se blommor blomma ‰r denn pÂ vÂren.
+
+  4. Fˆr att ‰ndra alla fˆrekomster av en teckenstr‰ng mellan tvÂ rader,
+     skriv  :#,#s/gammalt/nytt/g    d‰r #,# ‰r de tvÂ radernas radnummer.
+     Skriv  :%s/gammtl/nytt/g    fˆr att ‰ndra varje fˆrekomst i hela filen.
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.4 SAMMANFATTNING
+
+
+  1. Ctrl-g  visar din position i filen och filstatusen.
+     Shift-G  flyttar till slutet av filen. Ett radnummer fˆljt  Shift-G
+     flyttar till det radnummret.
+
+  2. Skriver man  /	fˆljt av en fras sˆks det FRAMM≈T efter frasen.
+     Skriver man  ?	fˆljt av en fras sˆks det BAK≈T efter frasen.
+     Efter en sˆkning skriv  n  fˆr att hitta n‰sta fˆrekomst i samma riktning
+     eller  Shift-N  fˆr att sˆka i den motsatta riktningen.
+
+  3. Skriver man  %	n‰r markˆren ‰r pÂ ett  (,),[,],{, eller }  hittas dess
+=======
+  1. H√•ll ned Ctrl-tangenten och tryck  g . En statusrad med filnamn och raden
+     du befinner dig p√• kommer att synas. Kom ih√•g radnummret till Steg 3.
+
+  2. Tryck shift-G f√∂r att flytta mark√∂ren till slutet p√• filen.
+
+  3. Skriv in nummret p√• raden du var p√• och tryck sedan shift-G. Detta kommer
+     att ta dig tillbaka till raden du var p√• n√§r du f√∂rst tryckte Ctrl-g.
+     (N√§r du skriver in nummren, kommer de INTE att visas p√• sk√§rmen.)
+
+  4. Om du k√§nner dig s√§ker p√• det h√§r, utf√∂r steg 1 till 3.
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			Lektion 1.4.2: S√ñK-KOMMANDOT
+
+
+     ** Skriv  /  f√∂ljt av en fras f√∂r att s√∂ka efter frasen. **
+
+  1. I Normal-l√§ge skriv /-tecknet. Notera att det och mark√∂ren blir synlig
+     l√§ngst ned p√• sk√§rmen precis som med :-kommandot.
+
+  2. Skriv nu "feeel" <ENTER>. Det h√§r √§r ordet du vill s√∂ka efter.
+
+  3. F√∂r att s√∂ka efter samma fras igen, tryck helt enkelt  n .
+     F√∂r att s√∂ka efter samma fras igen i motsatt riktning, tryck  Shift-N .
+
+  4. Om du vill s√∂ka efter en fras bak√•t i filen, anv√§nd kommandot  ?  ist√§llet
+     f√∂r /.
+
+---> "feeel" √§r inte r√§tt s√§tt att stava fel: feeel √§r ett fel.
+
+Notera: N√§r s√∂kningen n√•r slutet p√• filen kommer den att forts√§tta vid b√∂rjan.
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		   Lektion 1.4.3: S√ñKNING EFTER MATCHANDE PARENTESER
+
+
+	      ** Skriv  %  f√∂r att hitta en matchande ),], or } . **
+
+  1. Placera mark√∂ren p√• n√•gon av (, [, or { p√• raden nedan markerad --->.
+
+  2. Skriv nu %-tecknet.
+
+  3. Mark√∂ren borde vara p√• den matchande parentesen eller hakparentesen.
+
+  4. Skriv  %  f√∂r att flytta mark√∂ren tillbaka till den f√∂rsta hakparentesen
+     (med matchning).
+
+---> Det ( h√§r √§r en testrad med (, [ ] och { } i den. ))
+
+Notera: Det h√§r √§r v√§ldigt anv√§ndbart vid avlusning av ett program med icke
+	matchande parenteser!
+
+
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		      Lektion 1.4.4: ETT S√ÑTT ATT √ÑNDRA FEL
+
+
+	** Skriv  :s/gammalt/nytt/g  f√∂r att ers√§tta "gammalt" med "nytt". **
+
+  1. Flytta mark√∂ren till raden nedan markerad --->.
+
+  2. Skriv  :s/denn/den <ENTER> . Notera att det h√§r kommandot bara √§ndrar den
+     f√∂rsta f√∂rekomsten p√• raden.
+
+  3. Skriv nu	 :s/denn/den/g	   vilket betyder ers√§tt globalt p√• raden.
+     Det √§ndrar alla f√∂rekomster p√• raden.
+
+---> denn b√§sta tiden att se blommor blomma √§r denn p√• v√•ren.
+
+  4. F√∂r att √§ndra alla f√∂rekomster av en teckenstr√§ng mellan tv√• rader,
+     skriv  :#,#s/gammalt/nytt/g    d√§r #,# √§r de tv√• radernas radnummer.
+     Skriv  :%s/gammtl/nytt/g    f√∂r att √§ndra varje f√∂rekomst i hela filen.
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.4 SAMMANFATTNING
+
+
+  1. Ctrl-g  visar din position i filen och filstatusen.
+     Shift-G  flyttar till slutet av filen. Ett radnummer f√∂ljt  Shift-G
+     flyttar till det radnummret.
+
+  2. Skriver man  /	f√∂ljt av en fras s√∂ks det FRAMM√ÖT efter frasen.
+     Skriver man  ?	f√∂ljt av en fras s√∂ks det BAK√ÖT efter frasen.
+     Efter en s√∂kning skriv  n  f√∂r att hitta n√§sta f√∂rekomst i samma riktning
+     eller  Shift-N  f√∂r att s√∂ka i den motsatta riktningen.
+
+  3. Skriver man  %	n√§r mark√∂ren √§r p√• ett  (,),[,],{, eller }  hittas dess
+>>>>>>> 2ea917e02 (updated to match vim/master)
      matchande par.
 
+<<<<<<< HEAD
   4. F√∂r att ers√§tta ny f√∂r den f√∂rsta gammalt p√• en rad, skriv    :s/gammalt/nytt
      F√∂r att ers√§tta ny f√∂r alla gammalt p√• en rad, skriv          :s/gammalt/nytt/g
      F√∂r att ers√§tta fraser mellan tv√• radnummer, skriv            :#,#s/gammalt/nytt/g
      F√∂r att ers√§tta alla f√∂rekomster i filen, skriv               :%s/gammalt/nytt/g
      F√∂r att f√• fr√•ga om bekr√§ftelse varje g√•ng, l√§gg till 'c'     :%s/gammalt/nytt/gc
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Fˆr att ers‰tta den fˆrsta gammalt med nytt pÂ en rad skriv  :s/gammlt/nytt
+     Fˆr att ers‰tta alla gammlt med nytt pÂ en rad skriv  :s/gammlt/nytt/g
+     Fˆr att ers‰tta fraser mellan rad # och rad # skriv  :#,#s/gammlt/nytt/g
+     Fˆr att ers‰tta alla fˆrekomster i filen skriv  :%s/gammlt/nytt/g
+     Fˆr att bekr‰fta varje gÂng l‰gg till "c"  :%s/gammlt/nytt/gc
+
+=======
+  4. F√∂r att ers√§tta den f√∂rsta gammalt med nytt p√• en rad skriv  :s/gammlt/nytt
+     F√∂r att ers√§tta alla gammlt med nytt p√• en rad skriv  :s/gammlt/nytt/g
+     F√∂r att ers√§tta fraser mellan rad # och rad # skriv  :#,#s/gammlt/nytt/g
+     F√∂r att ers√§tta alla f√∂rekomster i filen skriv  :%s/gammlt/nytt/g
+     F√∂r att bekr√§fta varje g√•ng l√§gg till "c"  :%s/gammlt/nytt/gc
+
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 		Lektion 1.5.1: HUR MAN K√ñR ETT EXTERNT KOMMANDO
 
 
+<<<<<<< HEAD
    ** Skriv  :!  f√∂ljt av ett externt kommando f√∂r att k√∂ra det kommandot. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+   ** Skriv  :!	fˆljt av ett externt kommando fˆr att kˆra det kommandot. **
+=======
+   ** Skriv  :!	f√∂ljt av ett externt kommando f√∂r att k√∂ra det kommandot. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Skriv det v√§lbekanta kommandot  :  f√∂r att placera mark√∂ren l√§ngst ned
      p√• sk√§rmen. Detta l√•ter dig skriva ett kommandorads-kommando.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Skriv det v‰lbekanta kommandot	:  fˆr att placera markˆren l‰ngst ned
+     pÂ sk‰rmen pÂ sk‰rmen. Detta lÂter dig skriva in ett kommando.
+=======
+  1. Skriv det v√§lbekanta kommandot	:  f√∂r att placera mark√∂ren l√§ngst ned
+     p√• sk√§rmen p√• sk√§rmen. Detta l√•ter dig skriva in ett kommando.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Skriv nu  !  (utropstecken). Detta l√•ter dig k√∂ra vilket externt
      skalkommando som helst.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Skriv nu  !  (utropstecken).  Detta lÂter dig kˆra ett godtyckligt externt
+     skalkommando.
+=======
+  2. Skriv nu  !  (utropstecken).  Detta l√•ter dig k√∂ra ett godtyckligt externt
+     skalkommando.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Som ett exempel, skriv   ls   efter ! och tryck sedan <ENTER>. Detta
      kommer att visa dig en lista √∂ver din katalog, precis som om du var vid
      en skalprompt. Eller anv√§nd  :!dir  om  ls  inte fungerar.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Som ett exempel skriv   ls   efter ! och tryck sedan <ENTER>. Detta kommer
+     att visa dig en listning av din katalog, precis som om du kˆrt det vid
+     skalprompten. Anv‰nd  :!dir  om ls inte fungerar.
+
+Notera:  Det ‰r mˆjligt att kˆra vilket externt kommando som helst pÂ det h‰r
+	 s‰ttet.
+
+Notera:  Alla  :-kommandon mÂste avslutas med att trycka pÂ <ENTER>
+=======
+  3. Som ett exempel skriv   ls   efter ! och tryck sedan <ENTER>. Detta kommer
+     att visa dig en listning av din katalog, precis som om du k√∂rt det vid
+     skalprompten. Anv√§nd  :!dir  om ls inte fungerar.
+
+Notera:  Det √§r m√∂jligt att k√∂ra vilket externt kommando som helst p√• det h√§r
+	 s√§ttet.
+
+Notera:  Alla  :-kommandon m√•ste avslutas med att trycka p√• <ENTER>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 NOTERA: Det √§r m√∂jligt att k√∂ra vilket externt kommando som helst p√• detta s√§tt,
 	ocks√• med argument.
@@ -631,21 +1685,63 @@ NOTERA: Alla  :  kommandon m√•ste avslutas genom att trycka <ENTER>
 		      Lektion 1.5.2: MER OM ATT SPARA FILER
 
 
+<<<<<<< HEAD
 	** F√∂r att spara √§ndringarna i filen, skriv  :w FILNAMN . **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+     ** Fˆr att spara ‰ndringar gjorda i en fil, skriv  :w FILNAMN. **
+=======
+     ** F√∂r att spara √§ndringar gjorda i en fil, skriv  :w FILNAMN. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Skriv  :!ls  eller  :!dir  f√∂r att f√• en lista √∂ver din katalog.
      Du vet redan att du m√•ste trycka <ENTER> efter detta.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Skriv  :!dir  eller  :!ls  fˆr att fÂ en listning av din katalog.
+     Du vet redan att du mÂste trycka <ENTER> efter det h‰r.
+=======
+  1. Skriv  :!dir  eller  :!ls  f√∂r att f√• en listning av din katalog.
+     Du vet redan att du m√•ste trycka <ENTER> efter det h√§r.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. V√§lj ett filnamn som inte finns √§nnu, s√•som TEST.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. V‰lj ett filnamn som inte redan existerar, som t.ex. TEST.
+=======
+  2. V√§lj ett filnamn som inte redan existerar, som t.ex. TEST.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv nu:	 :w TEST   (d√§r TEST √§r filnamnet du valde.)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Skriv nu:	 :w TEST   (d‰r TEST ‰r filnamnet du valt.)
+=======
+  3. Skriv nu:	 :w TEST   (d√§r TEST √§r filnamnet du valt.)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Detta sparar hela filen (Vim Tutor) under namnet TEST.
      F√∂r att verifiera detta, skriv   :!ls   eller  :!dir  igen f√∂r att se
      din katalog.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Det h‰r sparar hela filen	(Vim handledningen)  under namnet TEST.
+     Fˆr att verifiera detta, skriv    :!dir   igen fˆr att se din katalog
+=======
+  4. Det h√§r sparar hela filen	(Vim handledningen)  under namnet TEST.
+     F√∂r att verifiera detta, skriv    :!dir   igen f√∂r att se din katalog
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
 NOTERA: Om du skulle avsluta Vim och starta igen med  vim TEST , skulle filen
 	vara en exakt kopia av handledningen n√§r du sparade den.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Notera: Om du skulle avsluta Vim och sedan ˆppna igen med filnamnet TEST sÂ
+	skulle filen vara en exakt kopia av handledningen n‰r du sparade den.
+=======
+Notera: Om du skulle avsluta Vim och sedan √∂ppna igen med filnamnet TEST s√•
+	skulle filen vara en exakt kopia av handledningen n√§r du sparade den.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   5. Ta nu bort filen genom att skriva (MS-DOS):    :!del TEST
 				   eller (Unix):    :!rm TEST
@@ -655,18 +1751,59 @@ NOTERA: Om du skulle avsluta Vim och starta igen med  vim TEST , skulle filen
 		    Lektion 1.5.3: V√ÑLJA TEXT ATT SPARA
 
 
+<<<<<<< HEAD
 	** F√∂r att spara del av filen, skriv  v  r√∂relse  :w FILNAMN **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	** Fˆr att spara en del av en fil, skriv   :#,# w FILNAMN **
+=======
+	** F√∂r att spara en del av en fil, skriv   :#,# w FILNAMN **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till denna rad.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. ƒnnu en gÂng, skriv  :!dir  eller  :!ls  fˆr att fÂ en listning av din
+     katalog och v‰lj ett passande filnamn som t.ex. TEST.
+=======
+  1. √Ñnnu en g√•ng, skriv  :!dir  eller  :!ls  f√∂r att f√• en listning av din
+     katalog och v√§lj ett passande filnamn som t.ex. TEST.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Tryck  v  och flytta mark√∂ren till det femte objektet nedan. L√§gg m√§rke
      till att texten markeras.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Flytta markˆren hˆgst upp pÂ den h‰r sidan och tryck  Ctrl-g  fˆr att fÂ
+     reda pÂ radnumret pÂ den raden. KOM IH≈G DET NUMMRET!
+=======
+  2. Flytta mark√∂ren h√∂gst upp p√• den h√§r sidan och tryck  Ctrl-g  f√∂r att f√•
+     reda p√• radnumret p√• den raden. KOM IH√ÖG DET NUMMRET!
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Tryck  :  tecknet. L√§ngst ned p√• sk√§rmen visas  :'<,'>  .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Flytta nu l‰ngst ned pÂ sidan och skriv  Ctrl-g igen.
+     KOM IH≈G DET RADNUMMRET OCKS≈!
+=======
+  3. Flytta nu l√§ngst ned p√• sidan och skriv  Ctrl-g igen.
+     KOM IH√ÖG DET RADNUMMRET OCKS√Ö!
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Skriv  w TEST  , d√§r TEST √§r ett filnamn som inte finns √§nnu. Verifiera
      att du ser  :'<,'>w TEST  innan du trycker <ENTER>.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Fˆr att BARA spara en sektion till en fil, skriv   :#,# w TEST
+     d‰r #,# ‰r de tvÂ nummren du kom ihÂg (toppen, botten) och TEST ‰r
+     ditt filnamn.
+=======
+  4. F√∂r att BARA spara en sektion till en fil, skriv   :#,# w TEST
+     d√§r #,# √§r de tv√• nummren du kom ih√•g (toppen, botten) och TEST √§r
+     ditt filnamn.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. Vim kommer att skriva de markerade raderna till filen TEST. Anv√§nd  :!ls
      eller  :!dir  f√∂r att se den. Ta inte bort den √§nnu! Vi kommer att
      anv√§nda den i n√§sta lektion.
@@ -677,6 +1814,11 @@ NOTERA: Att trycka  v  startar Visuell markering. Du kan flytta mark√∂ren runt
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 		   Lektion 1.5.4: H√ÑMTA OCH SAMMANFOGA FILER
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  5. ƒnnu en gÂng, kolla sÂ att filen ‰r d‰r med  :!dir  men radera den INTE.
+=======
+  5. √Ñnnu en g√•ng, kolla s√• att filen √§r d√§r med  :!dir  men radera den INTE.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
        ** F√∂r att infoga inneh√•llet av en fil, skriv  :r FILNAMN  **
@@ -699,12 +1841,78 @@ NOTERA: Du kan ocks√• l√§sa utdata fr√•n ett externt kommando. Till exempel,
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 			       Lektion 1.5 SAMMANFATTNING
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		   Lektion 1.5.4: TA EMOT OCH F÷RENA FILER
+=======
+		   Lektion 1.5.4: TA EMOT OCH F√ñRENA FILER
+>>>>>>> 2ea917e02 (updated to match vim/master)
+
+
+<<<<<<< HEAD
+  1.  :!kommando  k√∂r ett externt kommando.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+       ** Fˆr att infoga innehÂllet av en fil, skriv   :r FILNAMN **
+=======
+       ** F√∂r att infoga inneh√•llet av en fil, skriv   :r FILNAMN **
+>>>>>>> 2ea917e02 (updated to match vim/master)
+
+<<<<<<< HEAD
+      N√•gra anv√§ndbara exempel √§r:
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Skriv   :!dir   fˆr att fˆrs‰kra dig om att TEST-filen frÂn tidigare
+     fortfarande ‰r kvar.
+
+  2. Placera markˆren hˆgst upp pÂ den h‰r sidan.
+
+NOTERA:  Efter att du kˆrt Steg 3 kommer du att se Lektion 1.5.3.
+	 Flytta dÂ NED till den h‰r lektionen igen.
+
+  3. Ta nu emot din TEST-fil med kommandot   :r TEST   d‰r TEST ‰r namnet pÂ
+     filen.
+
+NOTERA:  Filen du tar emot placeras d‰r markˆren ‰r placerad.
+
+  4. Fˆr att verifiera att filen togs emot, gÂ tillbaka och notera att det nu
+     finns tvÂ kopior av Lektion 1.5.3, orginalet och filversionen.
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.5 SAMMANFATTNING
+
+
+  1.  :!kommando  kˆr ett externt kommando.
+
+      NÂgra anv‰ndbara exempel ‰r:
+=======
+  1. Skriv   :!dir   f√∂r att f√∂rs√§kra dig om att TEST-filen fr√•n tidigare
+     fortfarande √§r kvar.
+
+  2. Placera mark√∂ren h√∂gst upp p√• den h√§r sidan.
+
+NOTERA:  Efter att du k√∂rt Steg 3 kommer du att se Lektion 1.5.3.
+	 Flytta d√• NED till den h√§r lektionen igen.
+
+  3. Ta nu emot din TEST-fil med kommandot   :r TEST   d√§r TEST √§r namnet p√•
+     filen.
+
+NOTERA:  Filen du tar emot placeras d√§r mark√∂ren √§r placerad.
+
+  4. F√∂r att verifiera att filen togs emot, g√• tillbaka och notera att det nu
+     finns tv√• kopior av Lektion 1.5.3, orginalet och filversionen.
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.5 SAMMANFATTNING
 
 
   1.  :!kommando  k√∂r ett externt kommando.
 
       N√•gra anv√§ndbara exempel √§r:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	 (MS-DOS)	  (Unix)
 	  :!dir		   :!ls		   -  visar en kataloglista.
 	  :!del FILNAMN	   :!rm FILNAMN    -  tar bort filen FILNAMN.
@@ -714,11 +1922,19 @@ NOTERA: Du kan ocks√• l√§sa utdata fr√•n ett externt kommando. Till exempel,
   3.  v  r√∂relse  :w FILNAMN  sparar de Visuellt markerade raderna i filen
       FILNAMN.
 
+<<<<<<< HEAD
   4.  :r FILNAMN  h√§mtar diskfilen FILNAMN och l√§gger den under mark√∂rens
       position.
 
   5.  :r !ls  l√§ser utdata fr√•n ls kommandot och l√§gger det under mark√∂rens
       position.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4.  :r FILNAMN  tar emot filen FILNAMN och infogar den i den aktuella filen
+      efter markˆren.
+=======
+  4.  :r FILNAMN  tar emot filen FILNAMN och infogar den i den aktuella filen
+      efter mark√∂ren.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -747,16 +1963,64 @@ NOTERA: Du kan ocks√• l√§sa utdata fr√•n ett externt kommando. Till exempel,
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 			Lektion 1.6.2: L√ÑGG TILL-KOMMANDOT
+||||||| parent of 2ea917e02 (updated to match vim/master)
+			 Lektion 1.6.1: ÷PPNA-KOMMANDOT
+=======
+			 Lektion 1.6.1: √ñPPNA-KOMMANDOT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
 	    ** Skriv  a  f√∂r att infoga text EFTER mark√∂ren. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+ ** Skriv  o  fˆr att ˆppna en rad under markˆren och placera dig i
+    Infoga-l‰ge. **
+=======
+ ** Skriv  o  f√∂r att √∂ppna en rad under mark√∂ren och placera dig i
+    Infoga-l√§ge. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till b√∂rjan av raden nedan markerad med --->.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till raden nedan markerad --->.
+=======
+  1. Flytta mark√∂ren till raden nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Tryck  e  tills mark√∂ren √§r p√• slutet av  ra .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Skriv  o (litet o) fˆr att ˆppna upp en rad NEDANF÷R markˆren och placera
+     dig i Infoga-mode.
+=======
+  2. Skriv  o (litet o) f√∂r att √∂ppna upp en rad NEDANF√ñR mark√∂ren och placera
+     dig i Infoga-mode.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv ett  a  (litet) f√∂r att l√§gga till text EFTER mark√∂ren.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Kopiera nu raden markerad ---> och tryck <ESC> fˆr att avsluta
+     Infoga-l‰get.
+
+---> Efter du skrivit  o  placerad markˆren pÂ en ˆppen rad i Infoga-l‰ge.
+
+  4. Fˆr att ˆppna upp en rad OVANF÷R markˆren, skriv ett stort  O , ist‰llet
+     fˆr ett litet  o. Prˆva detta pÂ raden nedan.
+÷ppna upp en rad ovanfˆr denna genom att trycka Shift-O n‰r markˆren stÂr h‰r.
+=======
+  3. Kopiera nu raden markerad ---> och tryck <ESC> f√∂r att avsluta
+     Infoga-l√§get.
+
+---> Efter du skrivit  o  placerad mark√∂ren p√• en √∂ppen rad i Infoga-l√§ge.
+
+  4. F√∂r att √∂ppna upp en rad OVANF√ñR mark√∂ren, skriv ett stort  O , ist√§llet
+     f√∂r ett litet  o. Pr√∂va detta p√• raden nedan.
+√ñppna upp en rad ovanf√∂r denna genom att trycka Shift-O n√§r mark√∂ren st√•r h√§r.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
   4. Slutf√∂r ordet som p√• raden under det. Tryck <ESC> f√∂r att avsluta
      Infogningsl√§ge.
@@ -771,21 +2035,73 @@ NOTERA: a, i och A g√•r alla till samma Infogningsl√§ge, den enda skillnaden √§r
 	var tecknen infogas.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 		    Lektion 1.6.3: ETT ANNAT S√ÑTT ATT ERS√ÑTTA
+||||||| parent of 2ea917e02 (updated to match vim/master)
+			Lektion 1.6.2: LƒGG TILL-KOMMANDOT
+=======
+			Lektion 1.6.2: L√ÑGG TILL-KOMMANDOT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
       ** Skriv ett stort  R  f√∂r att ers√§tta fler √§n ett tecken. **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	     ** Skriv  a  fˆr att infoga text EFTER markˆren. **
+=======
+	     ** Skriv  a  f√∂r att infoga text EFTER mark√∂ren. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad med --->. Flytta
      mark√∂ren till b√∂rjan av det f√∂rsta  xxx .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till slutet av den fˆrsta raden nedan markerad ---> genom
+     att skriv  $	i Normal-l‰ge.
+=======
+  1. Flytta mark√∂ren till slutet av den f√∂rsta raden nedan markerad ---> genom
+     att skriv  $	i Normal-l√§ge.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Tryck nu  R  och skriv numret nedan det p√• den andra raden, s√• att det
      ers√§tter xxx .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Skriv ett  a  (litet a) fˆr att l‰gga till text EFTER tecknet under
+     markˆren.  (Stort  A  l‰gger till i slutet av raden.)
+=======
+  2. Skriv ett  a  (litet a) f√∂r att l√§gga till text EFTER tecknet under
+     mark√∂ren.  (Stort  A  l√§gger till i slutet av raden.)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Tryck <ESC> f√∂r att l√§mna Ers√§ttningsl√§ge. L√§gg m√§rke till att resten
      av raden f√∂rblir of√∂r√§ndrad.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+Notera: Detta undviker att behˆva skriva  i , det sista tecknet, texten att
+	infoga, <ESC>, hˆgerpil, och slutligen, x, bara fˆr att l‰gga till i
+	slutet pÂ en rad!
+=======
+Notera: Detta undviker att beh√∂va skriva  i , det sista tecknet, texten att
+	infoga, <ESC>, h√∂gerpil, och slutligen, x, bara f√∂r att l√§gga till i
+	slutet p√• en rad!
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Upprepa stegen f√∂r att ers√§tta det √•terst√•ende xxx .
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Gˆr nu f‰rdigt den fˆrsta raden. Notera ocksÂ att l‰gga till ‰r likadant
+      som Infoga-l‰ge, enda skillnaden ‰r positionen d‰r texten blir infogad.
+
+---> H‰r kan du tr‰na
+---> H‰r kan du tr‰na pÂ att l‰gga till text i slutet pÂ en rad.
+=======
+  3. G√∂r nu f√§rdigt den f√∂rsta raden. Notera ocks√• att l√§gga till √§r likadant
+      som Infoga-l√§ge, enda skillnaden √§r positionen d√§r texten blir infogad.
+
+---> H√§r kan du tr√§na
+---> H√§r kan du tr√§na p√• att l√§gga till text i slutet p√• en rad.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ---> Att l√§gga 123 till xxx ger dig xxx.
 ---> Att l√§gga 123 till 456 ger dig 579.
@@ -794,19 +2110,64 @@ NOTERA: Ers√§ttningsl√§ge √§r som Infogningsl√§ge, men varje skrivet tecken tar
 	bort ett existerande tecken.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 		    Lektion 1.6.4: KOPIERA OCH KLISTRA IN TEXT
+||||||| parent of 2ea917e02 (updated to match vim/master)
+		    Lektion 1.6.3: EN ANNAN VERSION AV ERSƒTT
+=======
+		    Lektion 1.6.3: EN ANNAN VERSION AV ERS√ÑTT
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
   ** Anv√§nd  y  operatorn f√∂r att kopiera text och  p  f√∂r att klistra in den **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+      ** Skriv ett stort  R  fˆr att ers‰tta fler ‰n ett tecken. **
+=======
+      ** Skriv ett stort  R  f√∂r att ers√§tta fler √§n ett tecken. **
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   1. G√• till raden nedan markerad med ---> och placera mark√∂ren efter "a)".
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Flytta markˆren till den fˆrsta raden nedan markerad --->.
+=======
+  1. Flytta mark√∂ren till den f√∂rsta raden nedan markerad --->.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   2. Starta Visuellt l√§ge med  v  och flytta mark√∂ren till precis f√∂re "f√∂rsta".
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Placera markˆren vid bˆrjan av det fˆrsta ordet som ‰r annorlunda j‰mfˆrt
+     med den andra raden markerad ---> (ordet "sista").
+=======
+  2. Placera mark√∂ren vid b√∂rjan av det f√∂rsta ordet som √§r annorlunda j√§mf√∂rt
+     med den andra raden markerad ---> (ordet "sista").
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   3. Skriv  y  f√∂r att kopiera (yank) den markerade texten.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  3. Skriv nu  R  och ers‰tt resten av texten pÂ den fˆrsta raden genom att
+     skriva ˆver den gamla texten sÂ att den fˆrsta raden blir likadan som
+     den andra.
+=======
+  3. Skriv nu  R  och ers√§tt resten av texten p√• den f√∂rsta raden genom att
+     skriva √∂ver den gamla texten s√• att den f√∂rsta raden blir likadan som
+     den andra.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   4. Flytta mark√∂ren till slutet av n√§sta rad:  j$
+||||||| parent of 2ea917e02 (updated to match vim/master)
+---> Fˆr att fÂ den fˆrsta raden lika som den sista, anv‰nd tangenterna.
+---> Fˆr att fÂ den fˆrsta raden lika som den andra, skriv R och den nya texten.
+=======
+---> F√∂r att f√• den f√∂rsta raden lika som den sista, anv√§nd tangenterna.
+---> F√∂r att f√• den f√∂rsta raden lika som den andra, skriv R och den nya texten.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   5. Skriv  p  f√∂r att klistra in texten. Skriv sedan:  ett andra <ESC> .
 
   6. Anv√§nd Visuellt l√§ge f√∂r att markera " objekt.", kopiera det med  y ,
@@ -818,6 +2179,13 @@ NOTERA: Ers√§ttningsl√§ge √§r som Infogningsl√§ge, men varje skrivet tecken tar
 NOTERA: du kan ocks√• anv√§nda  y  som en operator;  yw  kopierar ett ord.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 		    Lektion 1.6.5: ST√ÑLLA IN ALTERNATIV
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  4. Notera att n‰r du trycker <ESC> fˆr att avsluta, sÂ blir eventuell
+     ofˆr‰ndrad text kvar.
+=======
+  4. Notera att n√§r du trycker <ESC> f√∂r att avsluta, s√• blir eventuell
+     of√∂r√§ndrad text kvar.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
   ** St√§ll in ett alternativ s√• s√∂kningar och ers√§ttningar ignorerar skiftl√§ge **
@@ -863,23 +2231,159 @@ NOTERA: Om du vill ignorera skiftl√§ge f√∂r bara en s√∂kning, anv√§nd  \c
   7. S√§tt "no" f√∂re ett alternativnamn f√∂r att st√§nga av det:  :set noic
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<<<<<<< HEAD
 			      Lektion 1.7: ONLINE-HJ√ÑLP
+||||||| parent of 2ea917e02 (updated to match vim/master)
+			    Lektion 1.6.4: SƒTT FLAGGOR
+
+  ** S‰tt en flagga sÂ att en sˆkning eller ers‰ttning ignorerar storlek **
+
+  1. Sˆk efter "ignore" genom att skriva:
+     /ignore
+     Repetera flera gÂnger genom att trycka pÂ n-tangenten
+
+  2. S‰tt 'ic' (Ignore Case) flaggan genom att skriva:
+     :set ic
+
+  3. Sˆk nu efter "ignore" igen genom att trycka: n
+     Repeat search several more times by hitting the n key
+
+  4. S‰tt 'hlsearch' and 'incsearch' flaggorna:
+     :set hls is
+
+  5. Skriv nu in sˆk-kommandot igen, och se vad som h‰nder:
+     /ignore
+
+  6. Fˆr att ta bort framh‰vningen av tr‰ffar, skriv
+     :nohlsearch
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.6 SAMMANFATTNING
+=======
+			    Lektion 1.6.4: S√ÑTT FLAGGOR
+
+  ** S√§tt en flagga s√• att en s√∂kning eller ers√§ttning ignorerar storlek **
+
+  1. S√∂k efter "ignore" genom att skriva:
+     /ignore
+     Repetera flera g√•nger genom att trycka p√• n-tangenten
+
+  2. S√§tt 'ic' (Ignore Case) flaggan genom att skriva:
+     :set ic
+
+  3. S√∂k nu efter "ignore" igen genom att trycka: n
+     Repeat search several more times by hitting the n key
+
+  4. S√§tt 'hlsearch' and 'incsearch' flaggorna:
+     :set hls is
+
+  5. Skriv nu in s√∂k-kommandot igen, och se vad som h√§nder:
+     /ignore
+
+  6. F√∂r att ta bort framh√§vningen av tr√§ffar, skriv
+     :nohlsearch
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+			       LEKTION 1.6 SAMMANFATTNING
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 
+<<<<<<< HEAD
 		       ** Anv√§nd online-hj√§lpsystemet **
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  1. Genom att skriva  o  ˆpnnas en rad NEDANF÷R markˆren och markˆren placeras
+     pÂ den ˆppna raden i Infoga-l‰ge.
+     Genom att skriva ett stort  O  ˆppnas raden OVANF÷R raden som markˆren ‰r
+     pÂ.
+=======
+  1. Genom att skriva  o  √∂pnnas en rad NEDANF√ñR mark√∂ren och mark√∂ren placeras
+     p√• den √∂ppna raden i Infoga-l√§ge.
+     Genom att skriva ett stort  O  √∂ppnas raden OVANF√ñR raden som mark√∂ren √§r
+     p√•.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   Vim har ett omfattande online-hj√§lpsystem. F√∂r att komma ig√•ng, prova en
   av dessa tre:
 	- tryck <HJ√ÑLP>-tangenten (om du har en)
 	- tryck <F1>-tangenten (om du har en)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  2. Skriv ett  a  fˆr att infoga text EFTER tecknet som markˆren stÂr pÂ.
+     Genom att skriva ett stort  A  l‰ggs text automatiskt till i slutet pÂ
+     raden.
+
+  3. Genom att skriva ett stort  R  hamnar du i Ers‰tt-l‰ge till  <ESC>  trycks
+     fˆr att avsluta.
+
+  4. Genom att skriva ":set xxx" s‰tts flaggan "xxx"
+
+
+
+
+
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		       LEKTION 1.7: ON-LINE HJƒLP-KOMMANDON
+
+
+		      ** Anv‰nd on-line hj‰lpsystemet **
+
+  Vim har ett omfattande on-line hj‰lpsystem. Fˆr att komma igÂng prˆva ett av
+  dessa tre:
+	- tryck <HELP> tangenten (om du har nÂgon)
+	- tryck <F1> tangenten (om du har nÂgon)
+=======
+  2. Skriv ett  a  f√∂r att infoga text EFTER tecknet som mark√∂ren st√•r p√•.
+     Genom att skriva ett stort  A  l√§ggs text automatiskt till i slutet p√•
+     raden.
+
+  3. Genom att skriva ett stort  R  hamnar du i Ers√§tt-l√§ge till  <ESC>  trycks
+     f√∂r att avsluta.
+
+  4. Genom att skriva ":set xxx" s√§tts flaggan "xxx"
+
+
+
+
+
+
+
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+		       LEKTION 1.7: ON-LINE HJ√ÑLP-KOMMANDON
+
+
+		      ** Anv√§nd on-line hj√§lpsystemet **
+
+  Vim har ett omfattande on-line hj√§lpsystem. F√∂r att komma ig√•ng pr√∂va ett av
+  dessa tre:
+	- tryck <HELP> tangenten (om du har n√•gon)
+	- tryck <F1> tangenten (om du har n√•gon)
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	- skriv   :help <ENTER>
 
+<<<<<<< HEAD
   L√§s texten i hj√§lpf√∂nstret f√∂r att ta reda p√• hur hj√§lpen fungerar.
   Skriv  CTRL-W CTRL-W   f√∂r att hoppa fr√•n ett f√∂nster till ett annat.
   Skriv    :q <ENTER>    f√∂r att st√§nga hj√§lpf√∂nstret.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Skriv   :q <ENTER>   fˆr att str‰nga hj‰lpfˆnstret.
+=======
+  Skriv   :q <ENTER>   f√∂r att str√§nga hj√§lpf√∂nstret.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   Du kan hitta hj√§lp om n√§stan allt genom att ge ett argument till
   ":help"-kommandot.  Prova dessa (gl√∂m inte att trycka <ENTER>):
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Du kan hitta hj‰lp om n‰stan allting, genom att ge ett argument till
+  ":help" kommandot. Prˆva dessa (glˆm inte att trycka <ENTER>):
+=======
+  Du kan hitta hj√§lp om n√§stan allting, genom att ge ett argument till
+  ":help" kommandot. Pr√∂va dessa (gl√∂m inte att trycka <ENTER>):
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 	:help w
 	:help c_CTRL-D
@@ -916,24 +2420,122 @@ NOTERA: Om du vill ignorera skiftl√§ge f√∂r bara en s√∂kning, anv√§nd  \c
   komplett eftersom Vim har m√•nga m√•nga fler kommandon. L√§s anv√§ndarhandboken
   h√§rn√§st: ":help user-manual".
 
+<<<<<<< HEAD
   F√∂r vidare l√§sning och studier rekommenderas denna bok:
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Vim har mÂnga fler funktioner ‰n Vi, men de flesta av dem ‰r inaktiverade som
+  standard. Fˆr att bˆrja anv‰nda fler funktioner mÂste du skapa en "vimrc"-fil.
+
+  1. Bˆrja redigera "vimrc"-filen, detta beror pÂ ditt system:
+	:edit ~/.vimrc		fˆr Unix
+	:edit ~/_vimrc		fˆr MS-Windows
+
+  2. L‰s nu texten i exempel "vimrc"-filen:
+
+	:read $VIMRUNTIME/vimrc_example.vim
+
+  3. Spara filen med:
+
+	:write
+
+  N‰sta gÂng du startar Vim kommer den att anv‰nda syntaxframh‰vning.
+  Du kan l‰gga till alla inst‰llningar du fˆredrar till den h‰r "vimrc"-filen.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Detta avslutar handledningen i Vim. Den var avsedd att ge en kort ˆversikt av
+  redigeraren Vim, bara tillr‰ckligt fˆr att du ska kunna anv‰nda redigeraren
+  relativt enkelt. Den ‰r lÂngt ifrÂn komplett eftersom Vim har mÂnga mÂnga fler
+  kommandon. L‰s anv‰ndarmanualen h‰rn‰st: ":help user-manual".
+
+  Fˆr vidare l‰sning rekommenderas den h‰r boken:
+=======
+  Vim har m√•nga fler funktioner √§n Vi, men de flesta av dem √§r inaktiverade som
+  standard. F√∂r att b√∂rja anv√§nda fler funktioner m√•ste du skapa en "vimrc"-fil.
+
+  1. B√∂rja redigera "vimrc"-filen, detta beror p√• ditt system:
+	:edit ~/.vimrc		f√∂r Unix
+	:edit ~/_vimrc		f√∂r MS-Windows
+
+  2. L√§s nu texten i exempel "vimrc"-filen:
+
+	:read $VIMRUNTIME/vimrc_example.vim
+
+  3. Spara filen med:
+
+	:write
+
+  N√§sta g√•ng du startar Vim kommer den att anv√§nda syntaxframh√§vning.
+  Du kan l√§gga till alla inst√§llningar du f√∂redrar till den h√§r "vimrc"-filen.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Detta avslutar handledningen i Vim. Den var avsedd att ge en kort √∂versikt av
+  redigeraren Vim, bara tillr√§ckligt f√∂r att du ska kunna anv√§nda redigeraren
+  relativt enkelt. Den √§r l√•ngt ifr√•n komplett eftersom Vim har m√•nga m√•nga fler
+  kommandon. L√§s anv√§ndarmanualen h√§rn√§st: ":help user-manual".
+
+  F√∂r vidare l√§sning rekommenderas den h√§r boken:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	Vim - Vi Improved - av Steve Oualline
+<<<<<<< HEAD
 	F√∂rl√§ggare: New Riders
   Den f√∂rsta boken helt till√§gnad Vim. S√§rskilt anv√§ndbar f√∂r nyb√∂rjare.
   Det finns m√•nga exempel och bilder.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	Fˆrlag: New Riders
+  Den fˆrsta boken som ‰r endast behandlar Vim. Speciellt anv‰ndbar fˆr
+  nybˆrjare. Det finns mÂnga exempel och bilder.
+=======
+	F√∂rlag: New Riders
+  Den f√∂rsta boken som √§r endast behandlar Vim. Speciellt anv√§ndbar f√∂r
+  nyb√∂rjare. Det finns m√•nga exempel och bilder.
+>>>>>>> 2ea917e02 (updated to match vim/master)
   Se https://iccf-holland.org/click5.html
 
+<<<<<<< HEAD
   Denna √§ldre bok handlar mer om Vi √§n Vim, men rekommenderas ocks√•:
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Den h‰r boken ‰r ‰ldre och behandlar mer Vi ‰n Vim, men rekommenderas ocksÂ:
+=======
+  Den h√§r boken √§r √§ldre och behandlar mer Vi √§n Vim, men rekommenderas ocks√•:
+>>>>>>> 2ea917e02 (updated to match vim/master)
 	Learning the Vi Editor - av Linda Lamb
+<<<<<<< HEAD
 	F√∂rl√§ggare: O'Reilly & Associates Inc.
   Det √§r en bra bok f√∂r att l√§ra sig n√§stan allt du vill g√∂ra med Vi.
   Den sj√§tte upplagan inkluderar ocks√• information om Vim.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+	Fˆrlag: O'Reilly & Associates Inc.
+  Det ‰r en bra bok fˆr att l‰ra sig n‰stan allt som du vill kunna gˆra med Vi.
+  Den sj‰tte upplagan inkluderar ocksÂ information om Vim.
+=======
+	F√∂rlag: O'Reilly & Associates Inc.
+  Det √§r en bra bok f√∂r att l√§ra sig n√§stan allt som du vill kunna g√∂ra med Vi.
+  Den sj√§tte upplagan inkluderar ocks√• information om Vim.
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
+<<<<<<< HEAD
   Denna handledning skrevs av Michael C. Pierce och Robert K. Ware,
   Colorado School of Mines med id√©er av Charles Smith,
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Den h‰r handledningen ‰r skriven av Michael C. Pierce och Robert K. Ware,
+  Colorado School of Mines med idÈer frÂn Charles Smith,
+=======
+  Den h√§r handledningen √§r skriven av Michael C. Pierce och Robert K. Ware,
+  Colorado School of Mines med id√©er fr√•n Charles Smith,
+>>>>>>> 2ea917e02 (updated to match vim/master)
   Colorado State University.  E-post: bware@mines.colorado.edu.
 
+<<<<<<< HEAD
   Modifierad f√∂r Vim av Bram Moolenaar.
   Svensk √∂vers√§ttning av Johan Svedberg och Daniel Nylander.
+||||||| parent of 2ea917e02 (updated to match vim/master)
+  Modifierad fˆr Vim av Bram Moolenaar.
+  ÷versatt av Johan Svedberg <johan@svedberg.com>
+=======
+  Modifierad f√∂r Vim av Bram Moolenaar.
+  √ñversatt av Johan Svedberg <johan@svedberg.com>
+>>>>>>> 2ea917e02 (updated to match vim/master)
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

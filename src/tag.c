@@ -188,7 +188,13 @@ did_set_tagfunc(optset_T *args)
 }
 #endif
 
+<<<<<<< HEAD
 #if defined(EXITFREE)
+||||||| parent of 2ea917e02 (updated to match vim/master)
+# if defined(EXITFREE) || defined(PROTO)
+=======
+# if defined(EXITFREE)
+>>>>>>> 2ea917e02 (updated to match vim/master)
     void
 free_tagfunc_option(void)
 {
